@@ -1,10 +1,14 @@
 // Додає теорії в напрямок: node tools/add-theories.js <patch.js>
 // patch.js: module.exports = { category: "space", subs: [{ id, title?, icon?, theories: [...] }] }
+//           або масив таких об'єктів — по одному на напрямок.
 // Існуючий підрівень (за id) — теорії дописуються в кінець; новий — створюється (потрібні title та icon).
 // Теорії з уже наявним id пропускаються. Файл напрямку переписується у тому ж форматі.
 const vm = require("vm"), fs = require("fs"), path = require("path");
 
-const patch = require(path.resolve(process.argv[2]));
+const loaded = require(path.resolve(process.argv[2]));
+for (const patch of Array.isArray(loaded) ? loaded : [loaded]) apply(patch);
+
+function apply(patch) {
 const file = path.join(__dirname, "..", "data", patch.category + ".js");
 const src = fs.readFileSync(file, "utf8");
 const ctx = { window: { CATALOG: [] } }; vm.createContext(ctx);
@@ -29,3 +33,4 @@ for (const ps of patch.subs) {
 const header = src.split("\n")[0];
 fs.writeFileSync(file, `${header}\nwindow.CATALOG.push(${JSON.stringify(cat, null, 2)});\n`);
 console.log(`${patch.category}: додано ${added}, пропущено ${skipped}, всього теорій ${[...existing].length}`);
+}
