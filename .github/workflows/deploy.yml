@@ -31,6 +31,20 @@ jobs:
           cp index.html styles.css app.js site/
           cp -r data site/
 
+      - name: Діагностика з'єднання з хостингом
+        env:
+          HOST: ${{ secrets.DEPLOY_HOST }}
+          PORT: ${{ secrets.DEPLOY_PORT }}
+        run: |
+          # Значення хоста не друкується — лише його форма і доступність портів.
+          case "$HOST" in *://*) echo "⚠️ хост містить протокол (://) — має бути лише ім'я сервера";; esac
+          case "$HOST" in */*) echo "⚠️ хост містить шлях (/) — шлях має бути в DEPLOY_DIR";; esac
+          case "$HOST" in *" "*) echo "⚠️ хост містить пробіл";; esac
+          if getent hosts "$HOST" > /dev/null; then echo "DNS: ім'я хоста визначається"; else echo "⚠️ DNS: ім'я хоста не визначається"; fi
+          for p in 21 990 22 ${PORT}; do
+            if timeout 6 bash -c "</dev/tcp/$HOST/$p" 2>/dev/null; then echo "порт $p: відкритий"; else echo "порт $p: закритий або не відповідає"; fi
+          done
+
       - name: Залити на хостинг
         env:
           PROTO: ${{ secrets.DEPLOY_PROTOCOL }}   # ftp, ftps або sftp
