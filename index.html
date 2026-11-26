@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог змов</title>
+  <script>
+    // Тема до першого рендеру, щоб не було спалаху
+    try { const t = localStorage.getItem("ct-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Playfair+Display:wght@400;600&subset=cyrillic&display=swap">
+  <link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+  <header class="top">
+    <button class="back" id="back" aria-label="Назад" hidden>
+      <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    </button>
+    <div class="heading">
+      <div class="crumbs" id="crumbs"></div>
+      <h1 id="title">Каталог змов</h1>
+    </div>
+    <button class="theme" id="theme" aria-label="Перемкнути тему">☀️</button>
+  </header>
+  <main id="view"></main>
+
+  <!-- Дані: _init першим, далі напрямки в порядку показу на головній -->
+  <script src="data/_init.js?v=9"></script>
+  <script src="data/ukraine.js?v=9"></script>
+  <script src="data/space.js?v=9"></script>
+  <script src="data/politics.js?v=9"></script>
+  <script src="data/history.js?v=9"></script>
+  <script src="data/science.js?v=9"></script>
+  <script src="data/health.js?v=9"></script>
+  <script src="data/religion.js?v=9"></script>
+  <script src="data/celebrities.js?v=9"></script>
+  <script src="data/nature.js?v=9"></script>
+  <script src="data/reality.js?v=9"></script>
+  <script src="data/money.js?v=9"></script>
+  <script src="app.js?v=9"></script>
+</body>
+</html>
