@@ -37,8 +37,9 @@ jobs:
           PORT: ${{ secrets.DEPLOY_PORT }}
         run: |
           # Значення хоста не друкується — лише його форма і доступність портів.
-          case "$HOST" in *://*) echo "⚠️ хост містить протокол (://) — має бути лише ім'я сервера";; esac
-          case "$HOST" in */*) echo "⚠️ хост містить шлях (/) — шлях має бути в DEPLOY_DIR";; esac
+          case "$HOST" in *://*|*/*) echo "ℹ️ у DEPLOY_HOST є протокол або шлях — workflow їх відріже";; esac
+          # Якщо в секреті вписано цілу адресу (ftp://сервер/шлях) — лишаємо тільки ім'я сервера.
+          HOST="${HOST#*://}"; HOST="${HOST%%/*}"; HOST="${HOST%%:*}"; HOST="$(echo "$HOST" | tr -d '[:space:]')"
           case "$HOST" in *" "*) echo "⚠️ хост містить пробіл";; esac
           if getent hosts "$HOST" > /dev/null; then echo "DNS: ім'я хоста визначається"; else echo "⚠️ DNS: ім'я хоста не визначається"; fi
           for p in 21 990 22 ${PORT}; do
@@ -54,6 +55,8 @@ jobs:
           LFTP_PASSWORD: ${{ secrets.DEPLOY_PASSWORD }}
           DIR: ${{ secrets.DEPLOY_DIR }}          # повний шлях до папки conspiracytheories на хостингу
         run: |
+          # Якщо в секреті вписано цілу адресу (ftp://сервер/шлях) — лишаємо тільки ім'я сервера.
+          HOST="${HOST#*://}"; HOST="${HOST%%/*}"; HOST="${HOST%%:*}"; HOST="$(echo "$HOST" | tr -d '[:space:]')"
           if [ -z "$HOST" ] || [ -z "$DIR" ]; then
             echo "::warning::Секрети хостингу ще не додані — пропускаю публікацію."
             exit 0
