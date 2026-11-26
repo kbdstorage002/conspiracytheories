@@ -45,7 +45,7 @@ a { color: inherit; }
   display: flex;
   align-items: flex-end;
   gap: 18px;
-  padding: 40px 48px 28px;
+  padding: 56px 48px 28px; /* зверху — місце для кнопки «на головну» calmnessuniverse.art */
 }
 .heading { flex: 1; min-width: 0; }
 .back, .theme {
@@ -321,7 +321,7 @@ main { padding: 0 48px 72px; }
 /* ---------- Mobile ---------- */
 @media (max-width: 640px) {
   :root { --cell: calc((100vw - 32px - var(--gap)) / 2); }
-  .top { padding: 24px 16px 18px; gap: 12px; }
+  .top { padding: 52px 16px 18px; gap: 12px; }
   main { padding: 0 16px 48px; }
   /* Компактні плитки: висота за вмістом, великі — на всю ширину, але в один ряд */
   .grid {
