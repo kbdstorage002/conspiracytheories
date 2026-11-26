@@ -51,9 +51,12 @@ jobs:
             *)    PROTO=ftp; SETTINGS="" ;;
           esac
           PORT_ARG=""; [ -n "$PORT" ] && PORT_ARG="-p $PORT"
-          lftp --env-password -u "$USER" $PORT_ARG "$PROTO://$HOST" -e "
+          echo "Протокол: $PROTO, порт: ${PORT:-стандартний}"
+          # Жорсткий ліміт і детальний журнал з'єднання (значення секретів GitHub маскує зірочками).
+          timeout 180 lftp --env-password -u "$USER" $PORT_ARG "$PROTO://$HOST" -e "
+            debug 3;
             $SETTINGS
-            set net:max-retries 3; set net:timeout 30;
+            set net:max-retries 2; set net:timeout 20; set net:reconnect-interval-base 5;
             mkdir -p -f $DIR;
             mirror --reverse --verbose --parallel=2 site $DIR;
             bye"
