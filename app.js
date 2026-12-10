@@ -47,9 +47,9 @@
     document.title = title === HOME_TITLE ? HOME_TITLE : `${title} — ${HOME_TITLE}`;
   };
 
-  const badge = (verdict) => {
+  const badge = (verdict, deep) => {
     const v = VERDICTS[verdict];
-    return `<span class="badge">${v.emoji} ${v.label}</span>`;
+    return `<span class="badge">${v.emoji} ${v.label}${deep ? " · 🤓 багато тексту" : ""}</span>`;
   };
 
   const tile = ({ href, size = "normal", icon, label, sub, extra = "", cls = "", i = 0 }) => `
@@ -68,7 +68,7 @@
     label: t.title,
     sub: t.short,
     cls: "theory",
-    extra: badge(t.verdict),
+    extra: badge(t.verdict, !!t.deep),
     i,
   });
 
