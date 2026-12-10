@@ -11,7 +11,8 @@ for (const m of html.matchAll(/src="(data\/[^"?]+)/g)) vm.runInContext(fs.readFi
 const all = ctx.window.CATALOG.flatMap((c) => c.subs.flatMap((s) => s.theories.map((t) => ({ c, s, t }))));
 
 const textOf = (t) => [t.title, t.short, ...(t.facts || []), ...(t.essence || []), t.origin && t.origin.text,
-  ...(t.claims || []).flatMap((c) => [c.claim, c.answer]), t.verdictNote, ...(t.culture || [])].filter(Boolean);
+  ...(t.claims || []).flatMap((c) => [c.claim, c.answer]), t.verdictNote, ...(t.culture || []),
+  ...(t.timeline || []).map((e) => e.text), ...(t.deep || []).flatMap((c) => [c.title, ...c.text]), ...(t.whyBelieve || [])].filter(Boolean);
 
 // ---------- 1. Лінт ----------
 let issues = 0;
