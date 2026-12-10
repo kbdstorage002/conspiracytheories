@@ -206,7 +206,7 @@
           <div class="icon">${sub.icon}</div>
           <div>
             <p>${esc(t.short)}</p>
-            <div class="verdict">Вердикт: <b>${v.emoji} ${v.label}</b>${readMin(t) >= 6 ? ` · ${readMin(t)} хв читання` : ""}</div>
+            <div class="verdict">Вердикт: <b>${v.emoji} ${v.label}</b>${t.deep ? ` · ${readMin(t)} хв читання` : ""}</div>
           </div>
         </div>
 
