@@ -172,6 +172,13 @@
     $view.innerHTML = `<div class="grid">${tiles.join("")}</div>`;
   }
 
+  // Час читання: ~180 слів на хвилину
+  function readMin(t) {
+    const words = JSON.stringify([t.essence, t.origin, t.timeline, t.deep, t.claims, t.whyBelieve, t.verdictNote, t.facts])
+      .split(/\s+/).length;
+    return Math.max(1, Math.round(words / 180));
+  }
+
   function renderTheory(cat, sub, t) {
     setHeader(t.title, [
       { label: "Каталог", href: "#/" },
@@ -199,7 +206,7 @@
           <div class="icon">${sub.icon}</div>
           <div>
             <p>${esc(t.short)}</p>
-            <div class="verdict">Вердикт: <b>${v.emoji} ${v.label}</b></div>
+            <div class="verdict">Вердикт: <b>${v.emoji} ${v.label}</b>${readMin(t) >= 6 ? ` · ${readMin(t)} хв читання` : ""}</div>
           </div>
         </div>
 
@@ -211,6 +218,17 @@
             <p>${esc(d.origin.text)}</p>
           </div>`) : ""}
 
+        ${d.timeline ? section("📅", "Хронологія", `
+          <ol class="timeline">${d.timeline.map((e, i) => `
+            <li style="--i:${i}"><div class="tl-year">${esc(e.year)}</div><p>${esc(e.text)}</p></li>`).join("")}
+          </ol>`) : ""}
+
+        ${d.deep ? section("🔬", "Розбір", d.deep.map((ch) => `
+          <div class="chapter">
+            <h3>${esc(ch.title)}</h3>
+            <div class="prose">${ch.text.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
+          </div>`).join("")) : ""}
+
         ${d.claims ? section("🗣️", "Кажуть — насправді", `
           <div class="claims">
             ${d.claims.map((c, i) => `
@@ -219,6 +237,9 @@
                 <div class="real"><small>насправді</small>${esc(c.answer)}</div>
               </div>`).join("")}
           </div>`) : ""}
+
+        ${d.whyBelieve ? section("🧠", "Чому в це вірять", `
+          <div class="prose">${d.whyBelieve.map((p) => `<p>${esc(p)}</p>`).join("")}</div>`) : ""}
 
         ${d.verdictNote ? `
           <div class="verdict-box">

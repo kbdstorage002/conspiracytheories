@@ -240,6 +240,27 @@ main { padding: 0 48px 72px; }
 }
 .origin p { max-width: 680px; }
 
+.timeline { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.timeline li {
+  display: grid;
+  grid-template-columns: var(--cell) 1fr;
+  gap: 28px;
+  align-items: baseline;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  animation: turnstile .45s cubic-bezier(.1,.9,.2,1) both;
+  animation-delay: calc(var(--i, 0) * 50ms);
+  transform-origin: 0 50%;
+}
+.tl-year { font-family: var(--display); font-size: 24px; line-height: 1.15; }
+.timeline p { margin: 0; max-width: 680px; font-size: 17px; line-height: 1.6; }
+
+.chapter + .chapter { margin-top: 30px; }
+.chapter h3 {
+  margin: 0 0 12px;
+  font-family: var(--display); font-weight: 400; font-size: 23px;
+}
+
 .claims { border-top: 1px solid var(--line); }
 .claim {
   display: grid;
@@ -346,11 +367,11 @@ main { padding: 0 48px 72px; }
   .hero { grid-template-columns: 1fr; gap: 16px; }
   .hero .icon { font-size: 48px; }
   .hero p { font-size: 19px; }
-  .origin, .claim { grid-template-columns: 1fr; gap: 10px; }
+  .origin, .claim, .timeline li { grid-template-columns: 1fr; gap: 6px; }
   .origin .year { border-right: 0; min-height: 0; }
   .verdict-box { grid-template-columns: 1fr; gap: 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .tile, .fact, .claim, .detail { animation: none; }
+  .tile, .fact, .claim, .detail, .timeline li { animation: none; }
 }
