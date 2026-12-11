@@ -192,6 +192,15 @@ main { padding: 0 48px 72px; }
 .about { max-width: 720px; margin-top: 36px; color: var(--muted); font-size: 15px; line-height: 1.6; }
 .about h2 { font-family: var(--display); font-weight: 400; font-size: 22px; color: var(--ink); margin: 0 0 8px; }
 .about p { margin: 0; }
+.about .more { margin-top: 10px; }
+.about .more a, .page-about .prose a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+.about .more a:hover, .page-about .prose a:hover { border-color: var(--ink); }
+.made-by { margin: 40px 0 0; color: var(--muted); font-size: 14px; font-style: italic; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-top: 32px; }
+.stats > div { border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.stats b { display: block; font-family: var(--display); font-weight: 400; font-size: 34px; line-height: 1.1; color: var(--ink); }
+.stats span { color: var(--muted); font-size: 14px; }
 
 /* ---------- Theory detail ---------- */
 .detail {

@@ -1,6 +1,7 @@
 // Перевірка даних каталогу: node tools/validate.js
 // Ловить: дублікати id, невідомі вердикти, биті related, напрямки, не підключені в index.html.
 const vm = require("vm"), fs = require("fs"), path = require("path");
+const { RESERVED } = require("../render.js");
 const root = path.join(__dirname, "..");
 const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const files = [...html.matchAll(/src="(data\/[^"?]+)/g)].map((m) => m[1]);
@@ -21,12 +22,14 @@ const seen = (kind, id, where) => {
 };
 for (const cat of CATALOG) {
   seen("cat", cat.id, cat.id);
+  if (RESERVED.includes(cat.id)) errors.push(`напрямок "${cat.id}": id зайнятий службовою сторінкою`);
   for (const sub of cat.subs) {
     seen("sub", `${cat.id}/${sub.id}`, cat.id);
     for (const t of sub.theories) {
       theories++;
       const where = `${cat.id}/${sub.id}/${t.id}`;
       seen("theory", t.id, where);
+      if (RESERVED.includes(t.id)) errors.push(`${where}: id "${t.id}" зайнятий службовою сторінкою`);
       if (!VERDICTS[t.verdict]) errors.push(`${where}: невідомий вердикт "${t.verdict}"`);
       if (!t.short) errors.push(`${where}: немає short`);
       if (!t.facts || !t.facts.length) errors.push(`${where}: немає facts`);

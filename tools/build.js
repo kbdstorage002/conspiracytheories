@@ -58,6 +58,7 @@ const breadcrumbs = (items) => ({
 // ---------- сторінки ----------
 const pages = [];
 pages.push({ rel: "", p: {}, desc: null, type: "website", modified: siteModified });
+pages.push({ rel: R.paths.about(), p: { about: true }, modified: siteModified });
 for (const cat of CATALOG) {
   pages.push({ rel: R.paths.cat(cat), p: { cat }, modified: dates[cat.id].modified });
   for (const sub of cat.subs) {
@@ -73,6 +74,14 @@ function meta({ rel, p }) {
   if (p.sub) crumbItems.push({ name: p.sub.title, url: SITE + R.paths.sub(p.cat, p.sub) });
   if (p.t) crumbItems.push({ name: p.t.title, url });
 
+  if (p.about) {
+    const description = "Хто і як робить «Каталог змов»: методологія вердиктів, вимоги до джерел, політика виправлень і незалежність проєкту.";
+    return { title: R.docTitle(p), ogTitle: `Про проєкт — ${R.HOME_TITLE}`, description, url, type: "website",
+      ld: { "@context": "https://schema.org", "@graph": [{
+        "@type": "AboutPage", name: "Про проєкт", description, url, inLanguage: "uk",
+        isPartOf: { "@type": "WebSite", name: R.HOME_TITLE, url: SITE }, publisher: ORG,
+      }, breadcrumbs([{ name: R.HOME_TITLE, url: SITE }, { name: "Про проєкт", url }])] } };
+  }
   if (p.t) {
     const t = p.t, v = VERDICTS[t.verdict];
     const description = clip(`${t.short} Вердикт: ${v.label}. ${t.verdictNote || ""}`);

@@ -74,10 +74,24 @@
     startLive();
   }
 
+  // ---------- аналітика (GoatCounter через /analytics.js) ----------
+  // count.js рахує лише перше завантаження, тож переходи всередині сайту рахуємо самі.
+  const gc = (opts) => { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count(opts); } catch (e) {} };
+
   function navigate(url, replace) {
     history[replace ? "replaceState" : "pushState"](null, "", url);
     render(false);
+    if (!replace) gc({ path: location.pathname });
   }
+
+  // Події: кліки по джерелах і по посиланнях з data-ev (власний атрибут, щоб count.js не рахував їх удруге)
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a");
+    if (!a) return;
+    const ev = a.dataset.ev || (a.closest(".sources") ? "ext-source" : "");
+    if (!ev) return;
+    gc({ path: ev, title: a.href, event: true });
+  }, true);
 
   $back.onclick = () => { if ($back.dataset.href) navigate($back.dataset.href); };
 

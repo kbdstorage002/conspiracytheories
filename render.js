@@ -20,7 +20,13 @@
     cat: (cat) => `${cat.id}/`,
     sub: (cat, sub) => `${cat.id}/${sub.id}/`,
     theory: (t) => `${t.id}/`,
+    about: () => "about/",
   };
+
+  // Адреси, які не можна брати як id теорії чи напрямку (перевіряє tools/validate.js)
+  const RESERVED = ["about"];
+  const REPO = "https://github.com/kbdstorage002/conspiracytheories";
+  const ISSUE = REPO + "/issues/new";
 
   function create(CATALOG, VERDICTS) {
     const all = CATALOG.flatMap((cat) =>
@@ -30,6 +36,7 @@
 
     // Розбір шляху (сегменти після бази) у сторінку
     function resolve(parts) {
+      if (parts.length === 1 && parts[0] === "about") return { about: true };
       if (parts.length === 1 && CATS[parts[0]]) return { cat: CATS[parts[0]] };
       if (parts.length === 1 && INDEX[parts[0]]) return INDEX[parts[0]];
       if (parts.length === 2 && CATS[parts[0]]) {
@@ -71,7 +78,11 @@
       <footer class="foot">
         <nav class="foot-cats" aria-label="Напрямки">${CATALOG.map((c) =>
           `<a href="${href(paths.cat(c))}">${c.icon} ${esc(c.title)}</a>`).join("")}</nav>
-        <a href="https://github.com/kbdstorage002/conspiracytheories" target="_blank" rel="noopener">🐙 Проєкт на GitHub</a>
+        <div class="foot-links">
+          <a href="${href(paths.about())}">ℹ️ Про проєкт і методологія</a>
+          <a href="${ISSUE}" target="_blank" rel="noopener" data-ev="ext-report-error">✍️ Повідомити про помилку</a>
+          <a href="${REPO}" target="_blank" rel="noopener">🐙 Проєкт на GitHub</a>
+        </div>
       </footer>`;
 
     // Час читання: ~180 слів на хвилину
@@ -126,6 +137,7 @@
       <section class="about">
         <h2>Про каталог</h2>
         <p>${total} теорій змов українською — від висадки на Місяць до біолабораторій. Для кожної: що стверджують прихильники, звідки взялася, хронологія, розбір аргументів «кажуть — насправді», чому в це вірять і чесний вердикт із джерелами.</p>
+        <p class="more"><a href="${href(paths.about())}">Як ми перевіряємо і хто робить каталог →</a></p>
       </section>${footer(href)}`,
       };
     }
@@ -245,6 +257,8 @@
           <ol class="sources">${d.sources.map((s) =>
             `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ol>`) : ""}
 
+        <p class="made-by">Людина придумала, ШІ написав, людина перевірила. 👌</p>
+
         <div class="nav-row">
           ${prev ? `<a class="nav-btn" href="${href(paths.theory(prev))}">← ${esc(prev.title)}</a>` : ""}
           ${next ? `<a class="nav-btn" href="${href(paths.theory(next))}">${esc(next.title)} →</a>` : ""}
@@ -264,7 +278,72 @@
       };
     }
 
+    function about(href) {
+      const count = (v) => all.filter((x) => x.t.verdict === v).length;
+      const deep = all.filter((x) => x.t.deep).length;
+      const sources = all.reduce((a, x) => a + (x.t.sources || []).length, 0);
+      const section = (emoji, title, body) =>
+        `<section class="sec"><h2><span class="em">${emoji}</span>${title}</h2>${body}</section>`;
+      const verdictDefs = {
+        myth: "Спростовано доказами: експертизами, документами, науковими даними.",
+        unproven: "Ні доведено, ні спростовано, або докази суперечливі. Чесно кажемо «невідомо».",
+        partial: "Реальне ядро є, але теорія його сильно перебільшує або перекручує.",
+        true: "Змова справді була й задокументована: розслідуваннями, судами, розсекреченими архівами.",
+      };
+      const html = `
+      <article class="detail page-about">
+        <div class="hero">
+          <div class="icon">🔍</div>
+          <div>
+            <p>«Каталог змов» — некомерційний просвітницький проєкт українською. Ми розбираємо теорії змов спокійно і з джерелами: що стверджують прихильники, звідки це взялося і що кажуть факти.</p>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div><b>${all.length}</b><span>${plural(all.length, "теорія", "теорії", "теорій")}</span></div>
+          <div><b>${CATALOG.length}</b><span>напрямків</span></div>
+          <div><b>${deep}</b><span>поглиблених статей</span></div>
+          <div><b>${sources}</b><span>посилань на джерела</span></div>
+        </div>
+
+        ${section("🎯", "Навіщо", `<div class="prose">
+          <p>Теорії змов — не лише курйоз. Частина з них — інструмент пропаганди: заперечення Голодомору, вигадки про «біолабораторії», брехня про Бучу і MH17 роками просуваються, щоб виправдати війну проти України. Інші підривають довіру до медицини, науки й інституцій.</p>
+          <p>Ми не глузуємо з людей, які в це вірять. Ми викладаємо аргументи прихильників у найсильнішій формі і відповідаємо фактами — так, щоб читач міг перевірити кожне твердження сам.</p>
+        </div>`)}
+
+        ${section("⚖️", "Як ми ставимо вердикт", `
+          <div class="claims">${Object.entries(VERDICTS).map(([k, v], i) => `
+            <div class="claim" style="--i:${i}">
+              <div class="say"><small>вердикт</small>${v.emoji} ${esc(v.label)} · ${count(k)}</div>
+              <div class="real"><small>що означає</small>${esc(verdictDefs[k] || "")}</div>
+            </div>`).join("")}
+          </div>
+          <div class="prose"><p>Вердикт — про головне твердження теорії, а не про окремі деталі. Ми не боїмося вердиктів «правда» і «частково правда»: справжні змови (як-от <a href="${href(paths.theory({ id: "tuskegee" }))}">Таскігізький експеримент</a> чи <a href="${href(paths.theory({ id: "mk-ultra" }))}">МК-Ультра</a>) теж є в каталозі. Під кожним вердиктом — коротке пояснення, чому саме такий.</p></div>`)}
+
+        ${section("📚", "Джерела", `<div class="prose">
+          <p>Кожен факт має бути перевірюваним. Спираємося на офіційні документи, судові рішення, наукові публікації, авторитетні медіа й енциклопедії. Посилання — внизу кожної повної статті.</p>
+          <p>Ми принципово не використовуємо російські джерела, сервіси і продукти. Якщо цифра чи дата сумнівна — пом'якшуємо формулювання («близько», «за оцінками») або прибираємо її.</p>
+        </div>`)}
+
+        ${section("🛠️", "Виправлення", `<div class="prose">
+          <p>Помиляються всі. Якщо ви знайшли неточність, застаріле посилання чи маєте краще джерело — <a href="${ISSUE}" target="_blank" rel="noopener" data-ev="ext-report-error">напишіть нам на GitHub</a>. Ми перевіряємо кожне повідомлення і виправляємо текст. Уся історія змін відкрита в <a href="${REPO}/commits/main" target="_blank" rel="noopener">публічному репозиторії</a>.</p>
+        </div>`)}
+
+        ${section("🤝", "Хто робить", `<div class="prose">
+          <p>Каталог — частина незалежного проєкту <a href="https://calmnessuniverse.art/">Calmness Universe</a>. Він не має реклами, політичних чи корпоративних спонсорів і не збирає персональних даних: статистика відвідувань анонімна, без cookies.</p>
+          <p>Зв'язок, пропозиції співпраці й виправлення — через <a href="${ISSUE}" target="_blank" rel="noopener" data-ev="ext-report-error">GitHub</a>.</p>
+        </div>`)}
+      </article>${footer(href)}`;
+      return {
+        title: "Про проєкт",
+        crumbs: [{ label: "Каталог", href: href("") }],
+        back: href(""),
+        html,
+      };
+    }
+
     function page(p, href, opts = {}) {
+      if (p.about) return about(href);
       if (p.t) return theory(p.cat, p.sub, p.t, href);
       if (p.sub) return sub(p.cat, p.sub, href);
       if (p.cat) return category(p.cat, href);
@@ -273,6 +352,7 @@
 
     // Заголовок вкладки / <title>
     function docTitle(p) {
+      if (p.about) return `Про проєкт і методологія | ${HOME_TITLE}`;
       if (p.t) return `${p.t.title} — розбір теорії змови | ${HOME_TITLE}`;
       if (p.sub) return `${p.sub.title}: теорії змов | ${HOME_TITLE}`;
       if (p.cat) return `${p.cat.title}: теорії змов | ${HOME_TITLE}`;
@@ -286,7 +366,7 @@
     return { all, INDEX, resolve, page, docTitle, crumbsHtml, liveFace, readMin, esc, paths, HOME_TITLE };
   }
 
-  const api = { create, esc, paths, HOME_TITLE };
+  const api = { create, esc, paths, HOME_TITLE, RESERVED };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Render = api;
 })(this);
