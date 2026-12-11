@@ -7,6 +7,9 @@ on:
       - 'index.html'
       - 'styles.css'
       - 'app.js'
+      - 'render.js'
+      - 'og.png'
+      - 'tools/build.js'
       - 'data/**'
       - '.github/workflows/deploy.yml'
   workflow_dispatch: {}     # ручний запуск з вкладки Actions
@@ -21,15 +24,14 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # повна історія — для дат оновлення сторінок у sitemap і JSON-LD
 
       - name: Перевірити дані каталогу
         run: node tools/validate.js
 
-      - name: Зібрати файли сайту
-        run: |
-          mkdir site
-          cp index.html styles.css app.js site/
-          cp -r data site/
+      - name: Зібрати сайт (статичні сторінки + sitemap.xml)
+        run: node tools/build.js --out site
 
       - name: Діагностика з'єднання з хостингом
         env:

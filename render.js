@@ -1,0 +1,292 @@
+// Спільний рендер сторінок: його використовують і браузер (app.js), і генератор статичних сторінок (tools/build.js).
+// Кожна функція повертає { title, crumbs, back, html } — без звернень до DOM.
+// Адреси: головна "", напрямок "<cat>/", підрівень "<cat>/<sub>/", теорія "<theoryId>/".
+(function (root) {
+  const HOME_TITLE = "Каталог змов";
+
+  const esc = (s) => String(s).replace(/[&<>"']/g, (ch) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+  }[ch]));
+
+  const plural = (n, one, few, many) => {
+    const m10 = n % 10, m100 = n % 100;
+    if (m10 === 1 && m100 !== 11) return one;
+    if (m10 >= 2 && m10 <= 4 && (m100 < 10 || m100 >= 20)) return few;
+    return many;
+  };
+
+  const paths = {
+    home: () => "",
+    cat: (cat) => `${cat.id}/`,
+    sub: (cat, sub) => `${cat.id}/${sub.id}/`,
+    theory: (t) => `${t.id}/`,
+  };
+
+  function create(CATALOG, VERDICTS) {
+    const all = CATALOG.flatMap((cat) =>
+      cat.subs.flatMap((sub) => sub.theories.map((t) => ({ cat, sub, t }))));
+    const INDEX = Object.fromEntries(all.map((x) => [x.t.id, x]));
+    const CATS = Object.fromEntries(CATALOG.map((c) => [c.id, c]));
+
+    // Розбір шляху (сегменти після бази) у сторінку
+    function resolve(parts) {
+      if (parts.length === 1 && CATS[parts[0]]) return { cat: CATS[parts[0]] };
+      if (parts.length === 1 && INDEX[parts[0]]) return INDEX[parts[0]];
+      if (parts.length === 2 && CATS[parts[0]]) {
+        const sub = CATS[parts[0]].subs.find((s) => s.id === parts[1]);
+        if (sub) return { cat: CATS[parts[0]], sub };
+      }
+      // Старі адреси #/cat/sub/theory
+      if (parts.length === 3 && INDEX[parts[2]]) return INDEX[parts[2]];
+      return {};
+    }
+
+    const badge = (verdict, deep) => {
+      const v = VERDICTS[verdict];
+      return `<span class="badge">${v.emoji} ${v.label}${deep ? " · 🤓 багато тексту" : ""}</span>`;
+    };
+
+    const tile = ({ href, size = "normal", icon, label, sub, extra = "", cls = "", i = 0, attrs = "" }) => `
+    <a class="tile ${size} ${cls}" href="${href}" style="--i:${i}"${attrs}>
+      ${extra}
+      ${icon ? `<div class="icon">${icon}</div>` : "<div></div>"}
+      <div>
+        <div class="label">${esc(label)}</div>
+        ${sub ? `<div class="sub">${esc(sub)}</div>` : ""}
+      </div>
+    </a>`;
+
+    // Головна сторінка в стрічці «Випадкова теорія» показує цю, доки не підхопить JS
+    const liveFace = ({ cat, t }, href, extraCls = "") => `
+        <div class="face${extraCls}">
+          <div class="kicker">${cat.icon} Випадкова теорія · ${esc(cat.title)}</div>
+          <div class="big">${esc(t.title)}</div>
+        </div>`;
+
+    const legend = () => `<div class="legend">${Object.values(VERDICTS)
+      .map((v) => `<span>${v.emoji} ${v.label}</span>`).join("")}</div>`;
+
+    // Підвал на кожній сторінці: усі напрямки — для навігації і для пошукових роботів
+    const footer = (href) => `
+      <footer class="foot">
+        <nav class="foot-cats" aria-label="Напрямки">${CATALOG.map((c) =>
+          `<a href="${href(paths.cat(c))}">${c.icon} ${esc(c.title)}</a>`).join("")}</nav>
+        <a href="https://github.com/kbdstorage002/conspiracytheories" target="_blank" rel="noopener">🐙 Проєкт на GitHub</a>
+      </footer>`;
+
+    // Час читання: ~180 слів на хвилину
+    function readMin(t) {
+      const words = JSON.stringify([t.essence, t.origin, t.timeline, t.deep, t.claims, t.whyBelieve, t.verdictNote, t.facts])
+        .split(/\s+/).length;
+      return Math.max(1, Math.round(words / 180));
+    }
+
+    const theoryTile = ({ t }, href, size, i) => tile({
+      href: href(paths.theory(t)),
+      size,
+      label: t.title,
+      sub: t.short,
+      cls: "theory",
+      extra: badge(t.verdict, !!t.deep),
+      i,
+    });
+
+    const randomAttrs = ' data-random="1"';
+
+    function home(href, liveIdx = 0) {
+      const total = all.length;
+      const tiles = CATALOG.map((cat, i) => {
+        const n = cat.subs.reduce((a, s) => a + s.theories.length, 0);
+        return tile({
+          href: href(paths.cat(cat)),
+          size: cat.size,
+          icon: cat.icon,
+          label: cat.title,
+          sub: cat.size === "normal" ? null : cat.desc,
+          extra: `<span class="count">${n}</span>`,
+          i: i + 2,
+        });
+      });
+      const live = all[liveIdx % all.length];
+      tiles.splice(1, 0, `
+      <a class="tile wide live" id="live" href="${href(paths.theory(live.t))}" style="--i:1">${liveFace(live)}
+      </a>`);
+      tiles.push(`
+      <a class="tile wide stat" href="${href("")}#random"${randomAttrs} style="--i:${CATALOG.length + 2}">
+        <div class="num">${total}</div>
+        <div><div class="label">${plural(total, "теорія", "теорії", "теорій")}</div>
+        <div class="sub">🎲 натисни — отримаєш випадкову</div></div>
+      </a>`);
+
+      return {
+        title: HOME_TITLE,
+        crumbs: [],
+        back: null,
+        html: `<div class="grid">${tiles.join("")}</div>${legend()}
+      <section class="about">
+        <h2>Про каталог</h2>
+        <p>${total} теорій змов українською — від висадки на Місяць до біолабораторій. Для кожної: що стверджують прихильники, звідки взялася, хронологія, розбір аргументів «кажуть — насправді», чому в це вірять і чесний вердикт із джерелами.</p>
+      </section>${footer(href)}`,
+      };
+    }
+
+    function category(cat, href) {
+      const tiles = cat.subs.map((sub, i) =>
+        tile({
+          href: href(paths.sub(cat, sub)),
+          size: i === 0 ? "large" : "wide",
+          icon: sub.icon,
+          label: sub.title,
+          sub: sub.theories.map((t) => t.title).join(" · "),
+          extra: `<span class="count">${sub.theories.length}</span>`,
+          i,
+        }));
+      return {
+        title: cat.title,
+        crumbs: [{ label: "Каталог", href: href("") }],
+        back: href(""),
+        html: `<div class="grid">${tiles.join("")}</div>${footer(href)}`,
+      };
+    }
+
+    function sub(cat, sub, href) {
+      const tiles = sub.theories.map((t, i) =>
+        theoryTile({ t }, href, i === 0 ? "large" : "wide", i));
+      return {
+        title: sub.title,
+        crumbs: [
+          { label: "Каталог", href: href("") },
+          { label: cat.title, href: href(paths.cat(cat)) },
+        ],
+        back: href(paths.cat(cat)),
+        html: `<div class="grid">${tiles.join("")}</div>${footer(href)}`,
+      };
+    }
+
+    function theory(cat, sub, t, href) {
+      const v = VERDICTS[t.verdict];
+      const d = t; // розширені поля живуть прямо в теорії
+      const idx = sub.theories.indexOf(t);
+      const prev = sub.theories[idx - 1];
+      const next = sub.theories[idx + 1];
+      const facts = t.facts || [];
+
+      // Схожі: з деталей, інакше — сусіди з того ж підрівня
+      const related = (d.related || sub.theories.filter((x) => x !== t).map((x) => x.id))
+        .map((id) => INDEX[id]).filter(Boolean).slice(0, 4);
+
+      const section = (emoji, title, body) =>
+        `<section class="sec"><h2><span class="em">${emoji}</span>${title}</h2>${body}</section>`;
+
+      const html = `
+      <article class="detail">
+        <div class="hero">
+          <div class="icon">${sub.icon}</div>
+          <div>
+            <p>${esc(t.short)}</p>
+            <div class="verdict">Вердикт: <b>${v.emoji} ${v.label}</b>${t.deep ? ` · ${readMin(t)} хв читання` : ""}</div>
+          </div>
+        </div>
+
+        ${d.essence ? section("🧭", "Суть", `<div class="prose">${d.essence.map((p) => `<p>${esc(p)}</p>`).join("")}</div>`) : ""}
+
+        ${d.origin ? section("🕰️", "Звідки взялася", `
+          <div class="origin">
+            <div class="year">${esc(d.origin.year)}</div>
+            <p>${esc(d.origin.text)}</p>
+          </div>`) : ""}
+
+        ${d.timeline ? section("📅", "Хронологія", `
+          <ol class="timeline">${d.timeline.map((e, i) => `
+            <li style="--i:${i}"><div class="tl-year">${esc(e.year)}</div><p>${esc(e.text)}</p></li>`).join("")}
+          </ol>`) : ""}
+
+        ${d.deep ? section("🔬", "Розбір", d.deep.map((ch) => `
+          <div class="chapter">
+            <h3>${esc(ch.title)}</h3>
+            <div class="prose">${ch.text.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
+          </div>`).join("")) : ""}
+
+        ${d.claims ? section("🗣️", "Кажуть — насправді", `
+          <div class="claims">
+            ${d.claims.map((c, i) => `
+              <div class="claim" style="--i:${i}">
+                <div class="say"><small>кажуть</small>${esc(c.claim)}</div>
+                <div class="real"><small>насправді</small>${esc(c.answer)}</div>
+              </div>`).join("")}
+          </div>`) : ""}
+
+        ${d.whyBelieve ? section("🧠", "Чому в це вірять", `
+          <div class="prose">${d.whyBelieve.map((p) => `<p>${esc(p)}</p>`).join("")}</div>`) : ""}
+
+        ${d.verdictNote ? `
+          <div class="verdict-box">
+            <div class="vemoji">${v.emoji}</div>
+            <div>
+              <div class="vlabel">${v.label}</div>
+              <p>${esc(d.verdictNote)}</p>
+            </div>
+          </div>` : ""}
+
+        ${section("🔎", "Цікаві факти", `
+          <div class="facts">
+            ${facts.map((f, i) => `
+              <div class="fact" style="--i:${i}"><b>${String(i + 1).padStart(2, "0")}</b>${esc(f)}</div>
+            `).join("")}
+          </div>`)}
+
+        ${d.culture ? section("🎬", "У культурі", `
+          <div class="chips">${d.culture.map((c) => `<div class="chip">${esc(c)}</div>`).join("")}</div>`) : ""}
+
+        ${related.length ? section("🧵", "Схожі теорії", `
+          <div class="grid">${related.map((r, i) => theoryTile(r, href, "wide", i)).join("")}</div>`) : ""}
+
+        ${d.sources ? section("📚", "Джерела", `
+          <ol class="sources">${d.sources.map((s) =>
+            `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ol>`) : ""}
+
+        <div class="nav-row">
+          ${prev ? `<a class="nav-btn" href="${href(paths.theory(prev))}">← ${esc(prev.title)}</a>` : ""}
+          ${next ? `<a class="nav-btn" href="${href(paths.theory(next))}">${esc(next.title)} →</a>` : ""}
+          <a class="nav-btn" href="${href("")}#random"${randomAttrs}>🎲 Випадкова теорія</a>
+        </div>
+      </article>${footer(href)}`;
+
+      return {
+        title: t.title,
+        crumbs: [
+          { label: "Каталог", href: href("") },
+          { label: cat.title, href: href(paths.cat(cat)) },
+          { label: sub.title, href: href(paths.sub(cat, sub)) },
+        ],
+        back: href(paths.sub(cat, sub)),
+        html,
+      };
+    }
+
+    function page(p, href, opts = {}) {
+      if (p.t) return theory(p.cat, p.sub, p.t, href);
+      if (p.sub) return sub(p.cat, p.sub, href);
+      if (p.cat) return category(p.cat, href);
+      return home(href, opts.liveIdx);
+    }
+
+    // Заголовок вкладки / <title>
+    function docTitle(p) {
+      if (p.t) return `${p.t.title} — розбір теорії змови | ${HOME_TITLE}`;
+      if (p.sub) return `${p.sub.title}: теорії змов | ${HOME_TITLE}`;
+      if (p.cat) return `${p.cat.title}: теорії змов | ${HOME_TITLE}`;
+      return `${HOME_TITLE}: ${all.length} теорій змов українською — правда чи міф`;
+    }
+
+    const crumbsHtml = (crumbs) => crumbs
+      .map((c) => `<a href="${c.href}">${esc(c.label)}</a>`)
+      .join('<span class="sep">›</span>');
+
+    return { all, INDEX, resolve, page, docTitle, crumbsHtml, liveFace, readMin, esc, paths, HOME_TITLE };
+  }
+
+  const api = { create, esc, paths, HOME_TITLE };
+  if (typeof module !== "undefined" && module.exports) module.exports = api;
+  else root.Render = api;
+})(this);

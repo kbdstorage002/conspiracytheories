@@ -12,8 +12,12 @@
 ## Локально
 
 ```bash
-python3 -m http.server 8000
+node tools/build.js && python3 -m http.server 8000 -d dist
 ```
+
+`tools/build.js` збирає `dist/`: окрема статична сторінка з повним текстом, мета-тегами і JSON-LD
+для кожного напрямку, підрівня і теорії (`/moon-landing/`, `/space/moon/`), плюс `sitemap.xml`.
+Рендер спільний для браузера і збірки — `render.js`. Старі адреси `#/cat/sub/theory` перенаправляються на нові.
 
 Перевірка даних і вичитка:
 
@@ -25,6 +29,6 @@ node tools/proofread.js --facts   # + звірка років у повних с
 
 ## Публікація
 
-Пуш у `main` запускає `.github/workflows/deploy.yml`: валідатор, потім заливка `index.html`, `styles.css`, `app.js` і `data/`
+Пуш у `main` запускає `.github/workflows/deploy.yml`: валідатор, збірка `tools/build.js`, потім заливка зібраної теки
 у папку `conspiracytheories/` на хостингу calmnessuniverse.art (через `lftp`, як в інших проєктах).
 Доступ задають секрети репозиторію `DEPLOY_PROTOCOL`, `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_PASSWORD`, `DEPLOY_DIR` (і за потреби `DEPLOY_PORT`).
