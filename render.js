@@ -27,6 +27,10 @@
   const RESERVED = ["about"];
   const REPO = "https://github.com/kbdstorage002/conspiracytheories";
   const ISSUE = REPO + "/issues/new";
+  // Банка monobank для донатів; порожній рядок ховає всі плашки
+  const DONATE = "https://send.monobank.ua/jar/6ckCcTLtdX";
+  const donateLink = (text, cls = "") =>
+    `<a${cls ? ` class="${cls}"` : ""} href="${DONATE}" target="_blank" rel="noopener" data-ev="ext-donate">${text}</a>`;
 
   function create(CATALOG, VERDICTS) {
     const all = CATALOG.flatMap((cat) =>
@@ -79,6 +83,7 @@
         <nav class="foot-cats" aria-label="Напрямки">${CATALOG.map((c) =>
           `<a href="${href(paths.cat(c))}">${c.icon} ${esc(c.title)}</a>`).join("")}</nav>
         <div class="foot-links">
+          ${DONATE ? donateLink("☕ Підтримати проєкт") : ""}
           <a href="${href(paths.about())}">ℹ️ Про проєкт і методологія</a>
           <a href="${ISSUE}" target="_blank" rel="noopener" data-ev="ext-report-error">✍️ Повідомити про помилку</a>
           <a href="${REPO}" target="_blank" rel="noopener">🐙 Проєкт на GitHub</a>
@@ -257,6 +262,15 @@
           <ol class="sources">${d.sources.map((s) =>
             `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ol>`) : ""}
 
+        ${DONATE ? `
+          <aside class="donate">
+            <div class="donate-em">☕</div>
+            <div>
+              <p><b>Сподобався розбір?</b> Каталог робиться без реклами і спонсорів. Донат на банку допоможе додавати нові статті й зробити англійську версію.</p>
+              ${donateLink("Підтримати на monobank →", "donate-btn")}
+            </div>
+          </aside>` : ""}
+
         <p class="made-by">Людина придумала, ШІ написав, людина перевірила. 👌</p>
 
         <div class="nav-row">
@@ -328,6 +342,11 @@
         ${section("🛠️", "Виправлення", `<div class="prose">
           <p>Помиляються всі. Якщо ви знайшли неточність, застаріле посилання чи маєте краще джерело — <a href="${ISSUE}" target="_blank" rel="noopener" data-ev="ext-report-error">напишіть нам на GitHub</a>. Ми перевіряємо кожне повідомлення і виправляємо текст. Уся історія змін відкрита в <a href="${REPO}/commits/main" target="_blank" rel="noopener">публічному репозиторії</a>.</p>
         </div>`)}
+
+        ${DONATE ? section("☕", "Підтримати", `<div class="prose">
+          <p>Каталог існує на ентузіазмі автора. Донати йдуть на нові статті, перевірку фактів, англійську версію і матеріали для вчителів.</p>
+          <p>${donateLink("Підтримати на monobank →", "donate-btn")}</p>
+        </div>`) : ""}
 
         ${section("🤝", "Хто робить", `<div class="prose">
           <p>Каталог — частина незалежного проєкту <a href="https://calmnessuniverse.art/">Calmness Universe</a>. Він не має реклами, політичних чи корпоративних спонсорів і не збирає персональних даних: статистика відвідувань анонімна, без cookies.</p>
