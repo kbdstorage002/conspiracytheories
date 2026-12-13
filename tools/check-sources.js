@@ -2,7 +2,7 @@
 const path = require("path");
 const patch = require(path.resolve(process.argv[2]));
 (async () => {
-  const urls = [...new Set(Object.values(patch).flatMap((t) => (t.sources || []).map((s) => s.url)))];
+  const urls = [...new Set(Object.values(patch).flatMap((t) => [...(t.sources || []), ...(t["+sources"] || [])].map((s) => s.url)))];
   let bad = 0;
   for (const u of urls) {
     let code = 0;
