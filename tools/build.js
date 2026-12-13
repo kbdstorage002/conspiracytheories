@@ -122,7 +122,9 @@ function meta({ rel, p, modified }) {
     const t = p.t, v = VERDICTS[t.verdict];
     const description = clip(`${t.short} Вердикт: ${v.label}. ${t.verdictNote || ""}`);
     const d = dates[p.cat.id];
-    const keywords = uniq([t.title, `${t.title} — правда чи міф`, p.sub.title, p.cat.title, ...BASE_KEYWORDS, `вердикт: ${v.label.toLowerCase()}`]);
+    // Розділи поглибленої статті — теж ключові слова: за ними шукають конкретні аспекти теорії
+    const chapters = (t.deep || []).map((ch) => ch.title);
+    const keywords = uniq([t.title, `${t.title} — правда чи міф`, t.timeline ? `${t.title}: хронологія` : null, p.sub.title, p.cat.title, ...chapters, ...BASE_KEYWORDS, `вердикт: ${v.label.toLowerCase()}`]);
     const sources = (t.sources || []).map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url }));
     const rating = { "@type": "Rating", alternateName: v.label, bestRating: 5, worstRating: 1 };
     if (RATING[t.verdict]) rating.ratingValue = RATING[t.verdict];
@@ -145,6 +147,7 @@ function meta({ rel, p, modified }) {
           keywords: keywords.join(", "),
           about: { "@type": "Thing", name: t.title, description: t.short },
           wordCount: words(t), timeRequired: `PT${R.readMin(t)}M`,
+          hasPart: chapters.length ? chapters.map((name, i) => ({ "@type": "WebPageElement", name, position: i + 1, isPartOf: { "@id": url + "#article" } })) : undefined,
           isAccessibleForFree: true,
           citation: sources.length ? sources : undefined,
           isPartOf: SITE_REF,
