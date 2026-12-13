@@ -21,7 +21,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -71,10 +71,10 @@ jobs:
           esac
           PORT_ARG=""; [ -n "$PORT" ] && PORT_ARG="-p $PORT"
           echo "Протокол: $PROTO, порт: ${PORT:-стандартний}"
-          # Жорсткий ліміт, щоб завислий FTP не тримав запуск до 10 хвилин.
-          timeout 180 lftp --env-password -u "$USER" $PORT_ARG "$PROTO://$HOST" -e "
+          # Жорсткий ліміт, щоб завислий FTP не тримав запуск довше 15 хвилин (повна перезаливка ~400 файлів займає кілька хвилин).
+          timeout 900 lftp --env-password -u "$USER" $PORT_ARG "$PROTO://$HOST" -e "
             $SETTINGS
             set net:max-retries 2; set net:timeout 20; set net:reconnect-interval-base 5;
             mkdir -p -f $DIR;
-            mirror --reverse --verbose --parallel=2 site $DIR;
+            mirror --reverse --verbose --parallel=4 site $DIR;
             bye"
