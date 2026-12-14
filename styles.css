@@ -62,16 +62,17 @@ a { color: inherit; }
 .back:hover, .theme:hover { border-color: var(--ink); }
 .back[hidden] { display: none; }
 .theme { font-size: 18px; line-height: 1; }
-/* Донат у шапці: пігулка з текстом, на вузьких екранах — кругла кнопка як тема */
+/* Донат у шапці: жовта пігулка з текстом, на вузьких екранах — кругла кнопка як тема */
 .donate-top {
   flex: none;
   height: 42px; padding: 0 16px 0 13px; margin-bottom: 8px;
   display: inline-flex; align-items: center; gap: 7px;
-  border: 1px solid var(--line); border-radius: 21px;
-  font-size: 15px; text-decoration: none; color: var(--ink);
+  /* Як кнопка в плашці донату (.donate-btn) */
+  background: #ffd43b; border: 1px solid #ffd43b; border-radius: 21px;
+  font-size: 15px; font-weight: 600; text-decoration: none; color: #111;
   transition: border-color .15s, background .15s;
 }
-.donate-top:hover, .donate-top:focus-visible { border-color: var(--ink); }
+.donate-top:hover, .donate-top:focus-visible { background: #ffe066; border-color: #ffe066; }
 .top-actions { flex: none; display: flex; align-items: flex-end; gap: 10px; }
 .top-actions > * { margin-bottom: 8px; }
 @media (max-width: 640px) {
