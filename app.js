@@ -56,23 +56,71 @@
     navigate(href(R.paths.theory(x.t)), replace);
   }
 
-  function render(first) {
-    clearInterval(liveTimer);
-    const p = R.resolve(currentParts());
-    const key = currentParts().map((s) => s + "/").join("");
-    // Сторінку вже згенеровано на сервері — не перемальовуємо, лише оживляємо
-    if (!(first && $view.dataset.route === key)) {
-      const pg = R.page(p, href);
-      $title.textContent = pg.title;
-      $crumbs.innerHTML = R.crumbsHtml(pg.crumbs);
-      $back.hidden = !pg.back;
-      $back.dataset.href = pg.back || "";
-      $view.innerHTML = pg.html;
-      document.title = R.docTitle(p);
-      if (!first) window.scrollTo(0, 0);
+  // Зібрані сторінки (tools/build.js) мають data-route і несуть лише легкий каталог без повного тексту:
+  // інші сторінки підвантажуємо готовим HTML. Без збірки (index.html напряму) — малюємо з повних даних.
+  const PRERENDERED = $view.dataset.route !== undefined;
+  const pageCache = new Map();
+  let renderSeq = 0;
+
+  function fetchPage(url) {
+    const key = new URL(url, location.href).pathname;
+    if (!pageCache.has(key)) {
+      const pr = fetch(key, { credentials: "same-origin" })
+        .then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); })
+        .then((text) => new DOMParser().parseFromString(text, "text/html"));
+      pr.catch(() => pageCache.delete(key));
+      pageCache.set(key, pr);
     }
+    return pageCache.get(key);
+  }
+
+  function showPage(pg, docTitle, scrollTop) {
+    $title.textContent = pg.title;
+    $crumbs.innerHTML = pg.crumbs;
+    $back.hidden = !pg.back;
+    $back.dataset.href = pg.back || "";
+    $view.innerHTML = pg.html;
+    document.title = docTitle;
+    if (scrollTop) window.scrollTo(0, 0);
     startLive();
   }
+
+  async function render(first) {
+    clearInterval(liveTimer);
+    const seq = ++renderSeq;
+    const key = currentParts().map((s) => s + "/").join("");
+    // Сторінку вже згенеровано на сервері — не перемальовуємо, лише оживляємо
+    if (first && $view.dataset.route === key) return startLive();
+    if (!PRERENDERED) {
+      const p = R.resolve(currentParts());
+      const pg = R.page(p, href);
+      return showPage({ ...pg, crumbs: R.crumbsHtml(pg.crumbs) }, R.docTitle(p), !first);
+    }
+    const url = location.pathname;
+    let doc;
+    try { doc = await fetchPage(url); }
+    catch (e) { location.reload(); return; }        // мережа чи 404 — хай браузер завантажить сторінку сам
+    if (seq !== renderSeq) return;                   // поки вантажилося, користувач пішов далі
+    const back = doc.getElementById("back");
+    showPage({
+      title: doc.getElementById("title").textContent,
+      crumbs: doc.getElementById("crumbs").innerHTML,
+      back: back && !back.hidden ? back.dataset.href : "",
+      html: doc.getElementById("view").innerHTML,
+    }, doc.title, true);
+    $view.dataset.route = key;
+  }
+
+  // Підвантажуємо сторінку заздалегідь, щойно курсор чи палець торкнувся посилання
+  const prefetch = (e) => {
+    if (!PRERENDERED) return;
+    const a = e.target.closest && e.target.closest("a");
+    if (a && !a.dataset.random && a.target !== "_blank" && a.origin === location.origin && a.pathname.startsWith(BASE)) {
+      fetchPage(a.pathname).catch(() => {});
+    }
+  };
+  document.addEventListener("pointerover", prefetch, { passive: true });
+  document.addEventListener("touchstart", prefetch, { passive: true });
 
   // ---------- аналітика (GoatCounter через /analytics.js) ----------
   // count.js рахує лише перше завантаження, тож переходи всередині сайту рахуємо самі.
@@ -105,9 +153,135 @@
     else navigate(a.pathname);
   });
 
+  // ---------- пошук ----------
+  // Нормалізація: регістр, апостроф у будь-якому написанні, ї/є/ґ і латинські двійники кириличних літер
+  const LAT = { a: "а", c: "с", e: "е", i: "і", o: "о", p: "р", x: "х", y: "у" };
+  const norm = (s) => s.toLowerCase().replace(/['’ʼ`´"«»]/g, "")
+    .replace(/ї/g, "і").replace(/є/g, "е").replace(/ґ/g, "г")
+    .replace(/[aceiopxy]/g, (ch) => LAT[ch])          // і в даних, і в запиті: «мiсяць» з латинською i теж знайдеться
+    .replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const searchIndex = R.all.map((x) => ({
+    x, title: " " + norm(x.t.title), rest: " " + norm([x.t.short, x.sub.title, x.cat.title].join(" ")),
+  }));
+
+  // Грубе відкидання закінчень, щоб «місяць» знаходив «Місяця», а «вакцина» — «вакцини»
+  const stem = (w) => {
+    const st = w.replace(/(ами|ями|ові|еві|ого|ому|ий|ій|ої|ою|ею|ам|ям|ах|ях|ів|[аеиіоуюяьй])$/, "");
+    return st.length >= 4 && st !== w ? st : "";
+  };
+  const wordScore = (e, w) => !w ? 0
+    : e.title.includes(" " + w) ? 10                     // початок слова в назві
+    : e.title.includes(w) ? 6
+    : e.rest.includes(" " + w) ? 3
+    : e.rest.includes(w) ? 1 : 0;
+
+  function search(q) {
+    const words = norm(q).split(" ").filter(Boolean);
+    if (!words.length) return [];
+    const scored = [];
+    for (const e of searchIndex) {
+      let score = 0;
+      for (const w of words) {
+        const sc = wordScore(e, w) || wordScore(e, stem(w)) * 0.8;
+        if (!sc) { score = 0; break; }                   // кожне слово запиту має знайтися
+        score += sc;
+      }
+      if (score) scored.push([score + (e.title.startsWith(" " + words[0]) ? 5 : 0), e.x]);
+    }
+    return scored.sort((a, b) => b[0] - a[0]).slice(0, 30).map((s) => s[1]);
+  }
+
+  const $searchBtn = document.getElementById("search-btn");
+  let $search = null, $input = null, $results = null, searchTimer = null;
+
+  function buildSearch() {
+    $search = document.createElement("div");
+    $search.className = "search";
+    $search.hidden = true;
+    $search.setAttribute("role", "dialog");
+    $search.setAttribute("aria-modal", "true");
+    $search.setAttribute("aria-label", "Пошук теорій");
+    $search.innerHTML = `
+      <div class="search-box">
+        <div class="search-field">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="search-input" placeholder="Пошук серед ${R.all.length} теорій…" autocomplete="off" spellcheck="false"
+            aria-label="Пошук теорій" aria-controls="search-results">
+          <button class="search-close" type="button" aria-label="Закрити пошук">✕</button>
+        </div>
+        <div class="search-results" id="search-results" role="listbox"></div>
+      </div>`;
+    document.body.appendChild($search);
+    $input = $search.querySelector("input");
+    $results = $search.querySelector(".search-results");
+    $search.querySelector(".search-close").onclick = closeSearch;
+    $search.addEventListener("click", (e) => {
+      if (e.target === $search) closeSearch();
+      if (e.target.closest("a")) closeSearch();
+    });
+    $input.addEventListener("input", () => {
+      showResults();
+      clearTimeout(searchTimer);
+      const q = $input.value.trim();
+      if (q.length >= 3) searchTimer = setTimeout(() => gc({ path: "search", title: q, event: true }), 1500);
+    });
+    $input.addEventListener("keydown", (e) => {
+      const links = [...$results.querySelectorAll("a")];
+      const i = links.indexOf(document.activeElement);
+      if (e.key === "ArrowDown" && links.length) { e.preventDefault(); links[0].focus(); }
+      if (e.key === "Enter" && links.length) { e.preventDefault(); links[0].click(); }
+      if (i < 0 && e.key === "Escape") { e.preventDefault(); closeSearch(); }
+    });
+    $results.addEventListener("keydown", (e) => {
+      const links = [...$results.querySelectorAll("a")];
+      const i = links.indexOf(document.activeElement);
+      if (e.key === "ArrowDown") { e.preventDefault(); (links[i + 1] || links[i]).focus(); }
+      if (e.key === "ArrowUp") { e.preventDefault(); (i > 0 ? links[i - 1] : $input).focus(); }
+      if (e.key === "Escape") { e.preventDefault(); closeSearch(); }
+    });
+  }
+
+  function showResults() {
+    const q = $input.value.trim();
+    if (!q) { $results.innerHTML = ""; return; }
+    const found = search(q);
+    $results.innerHTML = found.length ? found.map(({ cat, sub, t }) => {
+      const v = window.VERDICTS[t.verdict];
+      return `<a class="search-item" role="option" href="${href(R.paths.theory(t))}">
+        <span class="search-title">${R.esc(t.title)}</span>
+        <span class="search-meta">${v.emoji} ${v.label} · ${cat.icon} ${R.esc(cat.title)} › ${R.esc(sub.title)}</span>
+      </a>`;
+    }).join("") : `<p class="search-empty">Нічого не знайшлося. Спробуйте інше слово — або <a href="${href("")}#random" data-random="1">🎲 випадкову теорію</a>.</p>`;
+  }
+
+  function openSearch() {
+    if (!$search) buildSearch();
+    $search.hidden = false;
+    document.documentElement.classList.add("search-open");
+    $input.focus();
+    $input.select();
+    if ($input.value) showResults();
+  }
+  function closeSearch() {
+    if (!$search || $search.hidden) return;
+    $search.hidden = true;
+    document.documentElement.classList.remove("search-open");
+    $searchBtn.focus({ preventScroll: true });
+  }
+  $searchBtn.onclick = openSearch;
+
+  // «/» або Ctrl/⌘+K — відкрити пошук
+  document.addEventListener("keydown", (e) => {
+    if (/INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
+    if (e.key === "/" || ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k")) {
+      e.preventDefault();
+      openSearch();
+    }
+  });
+
   // Esc / Backspace — на рівень вгору
   document.addEventListener("keydown", (e) => {
-    if ((e.key === "Escape" || e.key === "Backspace") && !$back.hidden
+    if ((e.key === "Escape" || e.key === "Backspace") && !$back.hidden && !($search && !$search.hidden)
         && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) {
       e.preventDefault();
       $back.click();

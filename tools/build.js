@@ -42,6 +42,26 @@ const { CATALOG, VERDICTS } = ctx.window;
 const R = Render.create(CATALOG, VERDICTS);
 const { esc } = Render;
 
+// ---------- легкий індекс для браузера ----------
+// Зібрані сторінки вже містять повний текст, тож браузеру потрібна лише структура каталогу:
+// для навігації, пошуку, випадкової теорії і старих адрес #/…. Повні дані (~3 МБ) лишаються у збірці.
+const light = CATALOG.map((c) => ({
+  id: c.id, title: c.title, icon: c.icon, size: c.size, desc: c.desc,
+  subs: c.subs.map((s) => ({
+    id: s.id, title: s.title, icon: s.icon,
+    theories: s.theories.map((t) => ({ id: t.id, title: t.title, verdict: t.verdict, short: t.short, ...(t.deep ? { deep: 1 } : {}) })),
+  })),
+}));
+const catalogJs = `// Згенеровано tools/build.js з data/*.js — не редагувати\nwindow.CATALOG=${JSON.stringify(light)};\nwindow.VERDICTS=${JSON.stringify(VERDICTS)};\n`;
+const catalogVer = require("crypto").createHash("sha1").update(catalogJs).digest("hex").slice(0, 8);
+// У шаблоні сторінок замість окремих файлів даних — один catalog.js
+let firstData = true;
+const pageTemplate = template.replace(/[ \t]*<script src="data\/[^"]+"><\/script>\n/g, (m) => {
+  if (!firstData) return "";
+  firstData = false;
+  return m.replace(/data\/[^"]+/, `catalog.js?v=${catalogVer}`);
+}).replace(/<!-- Дані:[^>]*-->/, "<!-- Легкий каталог без повного тексту: сторінки вже зібрані -->");
+
 // ---------- дати з git ----------
 const gitDate = (args) => {
   try { return execSync(`git log --format=%cI ${args}`, { cwd: root, encoding: "utf8" }).trim().split("\n").filter(Boolean); }
@@ -206,7 +226,7 @@ function renderPage(pg) {
   const view = R.page(pg.p, href);
   const m = meta(pg);
 
-  let html = template
+  let html = pageTemplate
     // відносні шляхи до файлів сайту — з урахуванням глибини сторінки
     .replace(/(href|src)="(?!https?:|\/|#|data:)([^"]+)"/g, (_, a, u) => `${a}="${up}${u}"`)
     .replace(/<title>[^<]*<\/title>/, `<title>${esc(m.title)}</title>`)
@@ -244,7 +264,7 @@ fs.mkdirSync(OUT, { recursive: true });
 for (const f of ["styles.css", "app.js", "render.js", "og.png"]) {
   if (fs.existsSync(path.join(root, f))) fs.copyFileSync(path.join(root, f), path.join(OUT, f));
 }
-fs.cpSync(path.join(root, "data"), path.join(OUT, "data"), { recursive: true });
+fs.writeFileSync(path.join(OUT, "catalog.js"), catalogJs);
 
 for (const pg of pages) {
   const dir = path.join(OUT, pg.rel);
