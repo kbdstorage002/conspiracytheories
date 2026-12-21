@@ -181,6 +181,58 @@
 
   $back.onclick = () => { if ($back.dataset.href) navigate($back.dataset.href); };
 
+  // 🎲 у шапці: без JS веде на головну з #random
+  const $random = document.getElementById("random-btn");
+  if ($random) $random.href = href("") + "#random";
+
+  // ---------- фільтр за вердиктом на головній ----------
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(".vf");
+    if (!btn) return;
+    const $res = document.getElementById("vf-results");
+    if (!$res) return;
+    const on = btn.getAttribute("aria-pressed") !== "true";
+    document.querySelectorAll(".vf").forEach((b) => b.setAttribute("aria-pressed", "false"));
+    if (on) {
+      btn.setAttribute("aria-pressed", "true");
+      $res.innerHTML = R.verdictList(btn.dataset.verdict, href);
+      $res.hidden = false;
+      gc({ path: "filter-" + btn.dataset.verdict, title: btn.textContent, event: true });
+    } else {
+      $res.hidden = true;
+      $res.innerHTML = "";
+    }
+  });
+
+  // ---------- поділитися ----------
+  // На телефоні — системне меню, на десктопі — копіюємо посилання
+  document.addEventListener("click", async (e) => {
+    const btn = e.target.closest("[data-share]");
+    if (!btn) return;
+    const url = location.origin + location.pathname;
+    const title = $title.textContent;
+    const touch = matchMedia("(pointer: coarse)").matches;
+    if (touch && navigator.share) {
+      try { await navigator.share({ title, url }); gc({ path: "share", title: url, event: true }); } catch (err) {}
+      return;
+    }
+    let ok = false;
+    try { await navigator.clipboard.writeText(url); ok = true; }
+    catch (err) {
+      // Старі браузери і сторінки без дозволу на буфер обміну
+      const ta = Object.assign(document.createElement("textarea"), { value: url });
+      ta.style.cssText = "position:fixed;opacity:0";
+      document.body.appendChild(ta); ta.select();
+      try { ok = document.execCommand("copy"); } catch (e2) {}
+      ta.remove();
+    }
+    if (!btn.dataset.label) btn.dataset.label = btn.textContent;
+    btn.textContent = ok ? "✅ Посилання скопійовано" : "Не вдалося скопіювати";
+    clearTimeout(btn._t);
+    btn._t = setTimeout(() => { btn.textContent = btn.dataset.label; }, 2000);
+    if (ok) gc({ path: "share-copy", title: url, event: true });
+  });
+
   // Внутрішні посилання — без перезавантаження
   document.addEventListener("click", (e) => {
     const a = e.target.closest("a");

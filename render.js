@@ -74,8 +74,22 @@
           <div class="big">${esc(t.title)}</div>
         </div>`;
 
-    const legend = () => `<div class="legend">${Object.values(VERDICTS)
-      .map((v) => `<span>${v.emoji} ${v.label}</span>`).join("")}</div>`;
+    // Легенда вердиктів — водночас фільтр: кнопка показує всі теорії з цим вердиктом (оживляє app.js)
+    const legend = () => {
+      const n = {};
+      all.forEach(({ t }) => { n[t.verdict] = (n[t.verdict] || 0) + 1; });
+      return `<div class="legend" role="group" aria-label="Теорії за вердиктом">${Object.entries(VERDICTS)
+        .map(([k, v]) => `<button type="button" class="vf" data-verdict="${k}" aria-pressed="false" aria-controls="vf-results">${v.emoji} ${v.label}<span>${n[k] || 0}</span></button>`).join("")}</div>
+      <div class="vf-results" id="vf-results" hidden></div>`;
+    };
+
+    // Усі теорії з одним вердиктом — для фільтра на головній
+    const verdictList = (verdict, href) => {
+      const v = VERDICTS[verdict];
+      const list = all.filter(({ t }) => t.verdict === verdict);
+      return `<h2>${v.emoji} ${v.label}: ${list.length} ${plural(list.length, "теорія", "теорії", "теорій")}</h2>
+        <div class="grid">${list.map((x, i) => theoryTile(x, href, "wide", Math.min(i, 12))).join("")}</div>`;
+    };
 
     // Підвал на кожній сторінці: усі напрямки — для навігації і для пошукових роботів
     const footer = (href) => `
@@ -292,6 +306,7 @@
           ${prev ? `<a class="nav-btn" href="${href(paths.theory(prev))}">← ${esc(prev.title)}</a>` : ""}
           ${next ? `<a class="nav-btn" href="${href(paths.theory(next))}">${esc(next.title)} →</a>` : ""}
           <a class="nav-btn" href="${href("")}#random"${randomAttrs}>🎲 Випадкова теорія</a>
+          <button class="nav-btn share-btn" type="button" data-share>🔗 Поділитися</button>
         </div>`;
 
       // Зміст і смужка прогресу оживають у app.js; без JS зміст — звичайні якорі
@@ -411,7 +426,7 @@
       .map((c) => `<a href="${c.href}">${esc(c.label)}</a>`)
       .join('<span class="sep">›</span>');
 
-    return { all, INDEX, resolve, page, docTitle, crumbsHtml, liveFace, readMin, esc, paths, HOME_TITLE };
+    return { all, INDEX, resolve, page, docTitle, crumbsHtml, liveFace, readMin, verdictList, esc, paths, HOME_TITLE };
   }
 
   const api = { create, esc, paths, HOME_TITLE, RESERVED };
