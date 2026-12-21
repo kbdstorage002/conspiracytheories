@@ -18,6 +18,8 @@
   --v-true: #4f9d69;
 
   --cell: 150px;
+  --page: 1200px;   /* ширина контенту: шапка і сітка на одній осі */
+  --measure: 720px; /* колонка тексту статті, ~68 знаків */
   --gap: 10px;
   /* Гротеск — для всього тексту; Playfair — лише для великих заголовків і чисел */
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -61,6 +63,7 @@ a { color: inherit; }
   align-items: flex-end;
   gap: 18px;
   padding: 56px 48px 28px; /* зверху — місце для кнопки «на головну» calmnessuniverse.art */
+  max-width: calc(var(--page) + 96px); margin: 0 auto;
 }
 .heading { flex: 1; min-width: 0; }
 .back, .theme {
@@ -128,11 +131,12 @@ h1 {
 }
 
 /* ---------- Tile grid ---------- */
-main { padding: 0 48px 72px; }
+main { padding: 0 48px 72px; max-width: calc(var(--page) + 96px); margin: 0 auto; }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, var(--cell));
+  /* Колонки тягнуться, щоб сітка займала всю ширину без порожньої смуги праворуч */
+  grid-template-columns: repeat(auto-fill, minmax(var(--cell), 1fr));
   grid-auto-rows: var(--cell);
   grid-auto-flow: dense;
   gap: var(--gap);
@@ -294,7 +298,7 @@ a.theme { text-decoration: none; }
 
 /* ---------- Theory detail ---------- */
 .detail {
-  max-width: 900px;
+  max-width: var(--measure);
   animation: slidein .4s cubic-bezier(.1,.9,.2,1) both;
 }
 @keyframes slidein {
@@ -306,10 +310,10 @@ a.theme { text-decoration: none; }
 .reading { display: block; }
 .toc { display: none; }
 .sec, .verdict-top { scroll-margin-top: 24px; }
-@media (min-width: 1200px) {
+@media (min-width: 1100px) { /* 720 + 56 + 220 + поля — зміст уже вміщається */
   .reading {
     display: grid;
-    grid-template-columns: minmax(0, 900px) 220px;
+    grid-template-columns: minmax(0, var(--measure)) 220px;
     gap: 56px;
     align-items: start;
   }
@@ -374,32 +378,23 @@ a.theme { text-decoration: none; }
 }
 .sec h2 .em { margin-right: 10px; font-size: 24px; }
 
-.prose { max-width: 680px; }
 .prose p, .origin p {
   margin: 0 0 16px;
   font-size: 18px; line-height: 1.7;
 }
 
-.origin {
-  display: grid;
-  grid-template-columns: var(--cell) 1fr;
-  gap: 28px;
-  align-items: start;
-}
+/* Рік — над текстом, щоб текст ішов тією ж колонкою, що й решта статті */
 .origin .year {
   font-family: var(--display);
   font-size: 52px; line-height: 1;
-  padding-right: 20px;
-  border-right: 1px solid var(--line);
-  min-height: 100%;
+  margin-bottom: 14px;
 }
-.origin p { max-width: 680px; }
 
 .timeline { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .timeline li {
   display: grid;
-  grid-template-columns: var(--cell) 1fr;
-  gap: 28px;
+  grid-template-columns: 96px 1fr;
+  gap: 20px;
   align-items: baseline;
   padding: 16px 0;
   border-bottom: 1px solid var(--line);
@@ -408,7 +403,7 @@ a.theme { text-decoration: none; }
   transform-origin: 0 50%;
 }
 .tl-year { font-family: var(--display); font-size: 24px; line-height: 1.15; }
-.timeline p { margin: 0; max-width: 680px; font-size: 17px; line-height: 1.6; }
+.timeline p { margin: 0; font-size: 17px; line-height: 1.6; }
 
 .chapter + .chapter { margin-top: 30px; }
 .chapter h3 {
@@ -535,9 +530,8 @@ a.theme { text-decoration: none; }
   .hero { grid-template-columns: 1fr; gap: 16px; }
   .hero .icon { font-size: 48px; }
   .hero p { font-size: 19px; }
-  .origin, .claim, .timeline li { grid-template-columns: 1fr; gap: 6px; }
+  .claim, .timeline li { grid-template-columns: 1fr; gap: 6px; }
   .claim { gap: 14px; }
-  .origin .year { border-right: 0; min-height: 0; }
   .verdict-box { grid-template-columns: 1fr; gap: 12px; }
   .foot { font-size: 15px; }
   .foot-cats, .foot-links { gap: 4px 20px; }
