@@ -60,7 +60,13 @@ const pageTemplate = template.replace(/[ \t]*<script src="data\/[^"]+"><\/script
   if (!firstData) return "";
   firstData = false;
   return m.replace(/data\/[^"]+/, `catalog.js?v=${catalogVer}`);
-}).replace(/<!-- Дані:[^>]*-->/, "<!-- Легкий каталог без повного тексту: сторінки вже зібрані -->");
+}).replace(/<!-- Дані:[^>]*-->/, "<!-- Легкий каталог без повного тексту: сторінки вже зібрані -->")
+  // Версія кожного файлу — хеш його вмісту: змінився файл → браузер бере новий, не змінився → бере з кешу.
+  // Вручну ?v= ніде писати не треба.
+  .replace(/(src|href)="((?:styles\.css|app\.js|render\.js))(?:\?v=[^"]*)?"/g, (m, attr, f) => {
+    const ver = require("crypto").createHash("sha1").update(fs.readFileSync(path.join(root, f))).digest("hex").slice(0, 8);
+    return `${attr}="${f}?v=${ver}"`;
+  });
 
 // ---------- дати з git ----------
 const gitDate = (args) => {
