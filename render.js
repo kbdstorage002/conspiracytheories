@@ -57,10 +57,11 @@
       return `<span class="badge v-${verdict}">${v.emoji} <span class="stamp">${v.label}</span>${min ? ` · ${min} хв` : ""}</span>`;
     };
 
-    const tile = ({ href, size = "normal", icon, label, sub, extra = "", cls = "", i = 0, attrs = "" }) => `
+    const tile = ({ href, size = "normal", icon, label, sub, peek = null, extra = "", cls = "", i = 0, attrs = "" }) => `
     <a class="tile ${size} ${cls}" href="${href}" style="--i:${i}"${attrs}>
       ${extra}
       ${icon ? `<div class="icon">${icon}</div>` : "<div></div>"}
+      ${peek ? `<ul class="peek">${peek.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
       <div>
         <div class="label">${esc(label)}</div>
         ${sub ? `<div class="sub">${esc(sub)}</div>` : ""}
@@ -135,6 +136,8 @@
           icon: cat.icon,
           label: cat.title,
           sub: cat.size === "normal" ? null : cat.desc,
+          // Велика плитка не порожня: кілька теорій напрямку — по одній з перших підрівнів
+          peek: cat.size === "large" ? cat.subs.slice(0, 3).map((s) => s.theories[0] && s.theories[0].title).filter(Boolean) : null,
           extra: `<span class="count">${n}</span>`,
           i: i + 2,
         });
