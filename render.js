@@ -54,7 +54,7 @@
 
     const badge = (verdict, min) => {
       const v = VERDICTS[verdict];
-      return `<span class="badge">${v.emoji} ${v.label}${min ? ` · ${min} хв` : ""}</span>`;
+      return `<span class="badge v-${verdict}">${v.emoji} <span class="stamp">${v.label}</span>${min ? ` · ${min} хв` : ""}</span>`;
     };
 
     const tile = ({ href, size = "normal", icon, label, sub, extra = "", cls = "", i = 0, attrs = "" }) => `
@@ -224,7 +224,7 @@
           </div>
         </div>
 
-        <div class="verdict-box verdict-top" id="verdict">
+        <div class="verdict-box verdict-top v-${t.verdict}" id="verdict">
           <div class="vemoji">${v.emoji}</div>
           <div>
             <div class="vkicker">Вердикт</div>
@@ -265,7 +265,7 @@
           <div class="prose">${d.whyBelieve.map((p) => `<p>${esc(p)}</p>`).join("")}</div>`, "why", "Чому вірять") : ""}
 
         ${d.verdictNote ? `
-          <div class="verdict-box">
+          <div class="verdict-box v-${t.verdict}">
             <div class="vemoji">${v.emoji}</div>
             <div>
               <div class="vkicker">Підсумок</div>

@@ -1,13 +1,21 @@
 /* ---------- Tokens (темна тема — основна) ---------- */
 :root {
-  --paper: #121211;
-  --card: #1a1a18;
-  --card-hover: #23231f;
-  --ink: #ebe7dd;
-  --muted: #8f8a7f;
-  --line: #34332e;
-  --invert-bg: #ebe7dd;
-  --invert-fg: #121211;
+  /* Палітра «Розсекречене досьє»: графіт, теплий папір, червона печатка */
+  --paper: #16181d;
+  --card: #1e2128;
+  --card-hover: #262a33;
+  --ink: #ece6d6;
+  --muted: #a39d8f;
+  --line: #2e323b;
+  --invert-bg: #ece6d6;
+  --invert-fg: #16181d;
+  --accent: #e4572e;
+
+  /* Вердикти — кольори штампів */
+  --v-myth: #e4572e;
+  --v-unproven: #8c95a6;
+  --v-partial: #d9a441;
+  --v-true: #4f9d69;
 
   --cell: 150px;
   --gap: 10px;
@@ -16,14 +24,19 @@
   color-scheme: dark;
 }
 :root[data-theme="light"] {
-  --paper: #f5f2ea;
-  --card: #fbf9f4;
-  --card-hover: #eee9dd;
-  --ink: #1b1a18;
-  --muted: #6e6a61;
-  --line: #d9d3c5;
-  --invert-bg: #1b1a18;
-  --invert-fg: #f5f2ea;
+  --paper: #f3ecdc;
+  --card: #faf5ea;
+  --card-hover: #ece3cf;
+  --ink: #22201c;
+  --muted: #6b6559;
+  --line: #ddd2bb;
+  --invert-bg: #22201c;
+  --invert-fg: #f3ecdc;
+  --accent: #c8431d;
+  --v-myth: #c8431d;
+  --v-unproven: #5f6878;
+  --v-partial: #a87412;
+  --v-true: #2f7a4a;
   color-scheme: light;
 }
 
@@ -171,11 +184,29 @@ main { padding: 0 48px 72px; }
 
 /* Theory tiles */
 .tile.theory { justify-content: flex-end; }
+/* Під штамп — свій ряд зверху; на невисоких плитках опис коротший, щоб назва не налазила на штамп */
+@media (min-width: 641px) {
+  .tile.theory:not(.large) { padding-top: 38px; }
+  .tile.theory:not(.large) .sub { -webkit-line-clamp: 2; }
+}
 .badge {
   position: absolute; top: 12px; left: 16px;
   font-size: 12px; letter-spacing: .06em; text-transform: uppercase;
   color: var(--muted);
 }
+/* Вердикт-штамп: колір лише там, де він щось означає */
+.badge .stamp {
+  display: inline-block;
+  padding: 0 5px; line-height: 1.45;
+  border: 1px solid currentColor; border-radius: 3px;
+  color: var(--vc, var(--muted));
+  font-weight: 600;
+  transform: rotate(-2deg);
+}
+.v-myth { --vc: var(--v-myth); }
+.v-unproven { --vc: var(--v-unproven); }
+.v-partial { --vc: var(--v-partial); }
+.v-true { --vc: var(--v-true); }
 .tile.theory .sub {
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
 }
@@ -307,7 +338,7 @@ a.theme { text-decoration: none; }
 .toc a.on { color: var(--ink); }
 .toc a.on::before {
   content: ""; position: absolute; left: -19px; top: 6px; bottom: 6px;
-  width: 2px; background: var(--ink);
+  width: 2px; background: var(--accent);
 }
 .read-progress {
   position: fixed; top: 0; left: 0; right: 0; z-index: 40;
@@ -411,8 +442,9 @@ a.theme { text-decoration: none; }
   gap: 24px;
   align-items: center;
   padding: 24px 28px;
-  border: 1px solid var(--ink);
-  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--vc, var(--ink));
+  background: color-mix(in srgb, var(--vc, var(--ink)) 8%, var(--card));
 }
 .verdict-box .vemoji { font-size: 48px; line-height: 1; }
 .verdict-box .vkicker {
@@ -421,7 +453,7 @@ a.theme { text-decoration: none; }
 }
 /* Вердикт одразу під героєм — головне, заради чого відкривають сторінку */
 .verdict-top { margin-top: 30px; }
-.verdict-box .vlabel { font-family: var(--display); font-size: 26px; margin-bottom: 6px; }
+.verdict-box .vlabel { font-family: var(--display); font-size: 26px; margin-bottom: 6px; color: var(--vc, var(--ink)); }
 .verdict-box p { margin: 0; font-size: 17px; line-height: 1.6; }
 
 .facts {
@@ -579,7 +611,7 @@ html.search-open { overflow: hidden; }
 }
 .search-item:last-child { border-bottom: 0; }
 .search-item:hover, .search-item:focus-visible { background: var(--card-hover); }
-.search-item:focus-visible { box-shadow: inset 3px 0 0 var(--ink); }
+.search-item:focus-visible { box-shadow: inset 3px 0 0 var(--accent); }
 .search-title { display: block; font-size: 16px; line-height: 1.35; }
 .search-meta { display: block; margin-top: 3px; font-size: 13px; color: var(--muted); }
 .search-empty { margin: 0; padding: 18px 16px; color: var(--muted); }
