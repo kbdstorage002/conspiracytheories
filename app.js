@@ -47,6 +47,43 @@
     liveTimer = setInterval(show, 4000);
   }
 
+  // ---------- зміст і прогрес читання ----------
+  // Підсвічуємо розділ, який зараз читають (його заголовок вище 30% екрана), і рухаємо смужку прогресу
+  let reading = null;
+  function setupReading() {
+    const toc = $view.querySelector(".toc");
+    const bar = $view.querySelector(".read-progress span");
+    const article = $view.querySelector(".detail");
+    if (!toc || !article) { reading = null; return; }
+    const links = [...toc.querySelectorAll('a[href^="#"]')];
+    reading = { links, targets: links.map((a) => document.getElementById(a.hash.slice(1))), bar, article };
+    updateReading();
+  }
+  function updateReading() {
+    if (!reading) return;
+    const { links, targets, bar, article } = reading;
+    if (bar) {
+      const r = article.getBoundingClientRect();
+      const total = r.height - innerHeight;
+      bar.style.setProperty("--p", total > 0 ? Math.min(1, Math.max(0, -r.top / total)) : 1);
+    }
+    const line = innerHeight * 0.3;
+    let on = 0;
+    // Докрутили до низу — останні розділи вже не дійдуть до лінії: беремо останній видимий
+    const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
+    targets.forEach((t, i) => { if (t && t.getBoundingClientRect().top <= (atEnd ? innerHeight - 40 : line)) on = i; });
+    links.forEach((a, i) => {
+      a.classList.toggle("on", i === on);
+      if (i === on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+    });
+  }
+  let readingFrame = 0;
+  const onScroll = () => {
+    if (!readingFrame) readingFrame = requestAnimationFrame(() => { readingFrame = 0; updateReading(); });
+  };
+  addEventListener("scroll", onScroll, { passive: true });
+  addEventListener("resize", onScroll);
+
   // ---------- router ----------
   const currentParts = () => decodeURIComponent(location.pathname)
     .slice(BASE.length).split("/").filter((s) => s && s !== "index.html");
@@ -82,6 +119,7 @@
     $view.innerHTML = pg.html;
     document.title = docTitle;
     if (scrollTop) window.scrollTo(0, 0);
+    setupReading();
     startLive();
   }
 
@@ -90,7 +128,7 @@
     const seq = ++renderSeq;
     const key = currentParts().map((s) => s + "/").join("");
     // Сторінку вже згенеровано на сервері — не перемальовуємо, лише оживляємо
-    if (first && $view.dataset.route === key) return startLive();
+    if (first && $view.dataset.route === key) { setupReading(); return startLive(); }
     if (!PRERENDERED) {
       const p = R.resolve(currentParts());
       const pg = R.page(p, href);
@@ -147,6 +185,14 @@
   document.addEventListener("click", (e) => {
     const a = e.target.closest("a");
     if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    // Якорі змісту: прокручуємо самі, без #… в адресі (хеш у нас — старі адреси й #random)
+    if ((a.getAttribute("href") || "").startsWith("#")) {
+      const t = document.getElementById(a.hash.slice(1));
+      if (!t) return;
+      e.preventDefault();
+      t.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      return;
+    }
     if (a.target === "_blank" || a.origin !== location.origin || !a.pathname.startsWith(BASE)) return;
     e.preventDefault();
     if (a.dataset.random) goRandom(false);

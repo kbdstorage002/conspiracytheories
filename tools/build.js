@@ -49,7 +49,7 @@ const light = CATALOG.map((c) => ({
   id: c.id, title: c.title, icon: c.icon, size: c.size, desc: c.desc,
   subs: c.subs.map((s) => ({
     id: s.id, title: s.title, icon: s.icon,
-    theories: s.theories.map((t) => ({ id: t.id, title: t.title, verdict: t.verdict, short: t.short, ...(t.deep ? { deep: 1 } : {}) })),
+    theories: s.theories.map((t) => ({ id: t.id, title: t.title, verdict: t.verdict, short: t.short, ...(t.deep ? { min: R.readMin(t) } : {}) })),
   })),
 }));
 const catalogJs = `// Згенеровано tools/build.js з data/*.js — не редагувати\nwindow.CATALOG=${JSON.stringify(light)};\nwindow.VERDICTS=${JSON.stringify(VERDICTS)};\n`;

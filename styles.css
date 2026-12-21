@@ -76,11 +76,19 @@ a { color: inherit; }
 .top-actions { flex: none; display: flex; align-items: flex-end; gap: 10px; }
 .top-actions > * { margin-bottom: 8px; }
 @media (max-width: 640px) {
-  /* Стовпчиком, щоб заголовок не втрачав ширину */
-  .top-actions { flex-direction: column; gap: 8px; }
+  /* Кнопки рядком над заголовком: заголовок і крихти отримують усю ширину */
+  .top {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-areas: "back actions" "heading heading";
+    align-items: center;
+  }
+  .top .back { grid-area: back; margin-bottom: 0; }
+  .top-actions { grid-area: actions; justify-self: end; gap: 8px; }
   .top-actions > * { margin-bottom: 0; }
-  .top-actions { margin-bottom: 8px; }
-  .donate-top { width: 42px; padding: 0; justify-content: center; font-size: 18px; }
+  .heading { grid-area: heading; }
+  .back, .theme, .donate-top { width: 38px; height: 38px; }
+  .donate-top { padding: 0; justify-content: center; font-size: 17px; }
   .donate-top span { display: none; }
 }
 
@@ -248,6 +256,54 @@ main { padding: 0 48px 72px; }
   to   { opacity: 1; transform: none; }
 }
 
+/* Стаття + липкий зміст праворуч; на вузьких екранах замість змісту — смужка прогресу */
+.reading { display: block; }
+.toc { display: none; }
+.sec, .verdict-top { scroll-margin-top: 24px; }
+@media (min-width: 1200px) {
+  .reading {
+    display: grid;
+    grid-template-columns: minmax(0, 900px) 220px;
+    gap: 56px;
+    align-items: start;
+  }
+  .toc {
+    display: block;
+    position: sticky; top: 32px;
+    max-height: calc(100vh - 64px); overflow-y: auto;
+    padding-left: 18px;
+    border-left: 1px solid var(--line);
+  }
+  .read-progress { display: none; }
+}
+.toc-title {
+  font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+  margin-bottom: 12px;
+}
+.toc ol { list-style: none; margin: 0; padding: 0; }
+.toc a {
+  position: relative;
+  display: block; padding: 6px 0;
+  font-size: 15px; line-height: 1.35;
+  color: var(--muted); text-decoration: none;
+  transition: color .15s;
+}
+.toc a:hover { color: var(--ink); }
+.toc a.on { color: var(--ink); }
+.toc a.on::before {
+  content: ""; position: absolute; left: -19px; top: 6px; bottom: 6px;
+  width: 2px; background: var(--ink);
+}
+.read-progress {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 40;
+  height: 3px; pointer-events: none;
+}
+.read-progress span {
+  display: block; height: 100%; width: 100%;
+  background: var(--ink);
+  transform-origin: 0 50%; transform: scaleX(var(--p, 0));
+}
+
 .hero {
   display: grid;
   grid-template-columns: auto 1fr;
@@ -344,6 +400,12 @@ main { padding: 0 48px 72px; }
   background: var(--card);
 }
 .verdict-box .vemoji { font-size: 48px; line-height: 1; }
+.verdict-box .vkicker {
+  font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+  margin-bottom: 2px;
+}
+/* Вердикт одразу під героєм — головне, заради чого відкривають сторінку */
+.verdict-top { margin-top: 30px; }
 .verdict-box .vlabel { font-family: var(--display); font-size: 26px; margin-bottom: 6px; }
 .verdict-box p { margin: 0; font-size: 17px; line-height: 1.6; }
 
@@ -423,6 +485,19 @@ main { padding: 0 48px 72px; }
   .origin, .claim, .timeline li { grid-template-columns: 1fr; gap: 6px; }
   .origin .year { border-right: 0; min-height: 0; }
   .verdict-box { grid-template-columns: 1fr; gap: 12px; }
+  /* Емодзі поруч із «Вердикт · Міф», пояснення — на всю ширину плашки */
+  .verdict-top {
+    grid-template-columns: auto 1fr;
+    grid-template-areas: "emoji kicker" "emoji label" "note note";
+    gap: 0 14px; padding: 18px; align-items: center;
+  }
+  .verdict-top > div:last-child { display: contents; }
+  .verdict-top .vemoji { grid-area: emoji; font-size: 36px; }
+  .verdict-top .vkicker { grid-area: kicker; align-self: end; }
+  .verdict-top .vlabel { grid-area: label; align-self: start; margin-bottom: 0; }
+  .verdict-top p { grid-area: note; margin-top: 12px; }
+  .verdict-top .vlabel { font-size: 22px; }
+  .verdict-top p { font-size: 16px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

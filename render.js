@@ -52,9 +52,9 @@
       return {};
     }
 
-    const badge = (verdict, deep) => {
+    const badge = (verdict, min) => {
       const v = VERDICTS[verdict];
-      return `<span class="badge">${v.emoji} ${v.label}${deep ? " · 🤓 багато тексту" : ""}</span>`;
+      return `<span class="badge">${v.emoji} ${v.label}${min ? ` · ${min} хв` : ""}</span>`;
     };
 
     const tile = ({ href, size = "normal", icon, label, sub, extra = "", cls = "", i = 0, attrs = "" }) => `
@@ -91,7 +91,9 @@
       </footer>`;
 
     // Час читання: ~180 слів на хвилину
+    // У легкому catalog.js готове число лежить у t.min
     function readMin(t) {
+      if (t.min) return t.min;
       const words = JSON.stringify([t.essence, t.origin, t.timeline, t.deep, t.claims, t.whyBelieve, t.verdictNote, t.facts])
         .split(/\s+/).length;
       return Math.max(1, Math.round(words / 180));
@@ -103,7 +105,7 @@
       label: t.title,
       sub: t.short,
       cls: "theory",
-      extra: badge(t.verdict, !!t.deep),
+      extra: badge(t.verdict, t.deep || t.min ? readMin(t) : 0),
       i,
     });
 
@@ -192,37 +194,49 @@
       const related = (d.related || sub.theories.filter((x) => x !== t).map((x) => x.id))
         .map((id) => INDEX[id]).filter(Boolean).slice(0, 4);
 
-      const section = (emoji, title, body) =>
-        `<section class="sec"><h2><span class="em">${emoji}</span>${title}</h2>${body}</section>`;
+      // Розділи з якорями: з них же складається липкий зміст праворуч
+      const toc = [];
+      const section = (emoji, title, body, id, short) => {
+        if (id) toc.push({ id, label: short || title });
+        return `<section class="sec"${id ? ` id="${id}"` : ""}><h2><span class="em">${emoji}</span>${title}</h2>${body}</section>`;
+      };
 
-      const html = `
-      <article class="detail">
+      const body = `
         <div class="hero">
           <div class="icon">${sub.icon}</div>
           <div>
             <p>${esc(t.short)}</p>
-            <div class="verdict">Вердикт: <b>${v.emoji} ${v.label}</b>${t.deep ? ` · ${readMin(t)} хв читання` : ""}</div>
+            ${t.deep ? `<div class="verdict">${readMin(t)} хв читання</div>` : ""}
           </div>
         </div>
 
-        ${d.essence ? section("🧭", "Суть", `<div class="prose">${d.essence.map((p) => `<p>${esc(p)}</p>`).join("")}</div>`) : ""}
+        <div class="verdict-box verdict-top" id="verdict">
+          <div class="vemoji">${v.emoji}</div>
+          <div>
+            <div class="vkicker">Вердикт</div>
+            <div class="vlabel">${v.label}</div>
+            ${d.verdictNote ? `<p>${esc(d.verdictNote)}</p>` : ""}
+          </div>
+        </div>
+
+        ${d.essence ? section("🧭", "Суть", `<div class="prose">${d.essence.map((p) => `<p>${esc(p)}</p>`).join("")}</div>`, "essence") : ""}
 
         ${d.origin ? section("🕰️", "Звідки взялася", `
           <div class="origin">
             <div class="year">${esc(d.origin.year)}</div>
             <p>${esc(d.origin.text)}</p>
-          </div>`) : ""}
+          </div>`, "origin", "Звідки") : ""}
 
         ${d.timeline ? section("📅", "Хронологія", `
           <ol class="timeline">${d.timeline.map((e, i) => `
             <li style="--i:${i}"><div class="tl-year">${esc(e.year)}</div><p>${esc(e.text)}</p></li>`).join("")}
-          </ol>`) : ""}
+          </ol>`, "timeline") : ""}
 
         ${d.deep ? section("🔬", "Розбір", d.deep.map((ch) => `
           <div class="chapter">
             <h3>${esc(ch.title)}</h3>
             <div class="prose">${ch.text.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
-          </div>`).join("")) : ""}
+          </div>`).join(""), "deep") : ""}
 
         ${d.claims ? section("🗣️", "Кажуть — насправді", `
           <div class="claims">
@@ -231,15 +245,16 @@
                 <div class="say"><small>кажуть</small>${esc(c.claim)}</div>
                 <div class="real"><small>насправді</small>${esc(c.answer)}</div>
               </div>`).join("")}
-          </div>`) : ""}
+          </div>`, "claims") : ""}
 
         ${d.whyBelieve ? section("🧠", "Чому в це вірять", `
-          <div class="prose">${d.whyBelieve.map((p) => `<p>${esc(p)}</p>`).join("")}</div>`) : ""}
+          <div class="prose">${d.whyBelieve.map((p) => `<p>${esc(p)}</p>`).join("")}</div>`, "why", "Чому вірять") : ""}
 
         ${d.verdictNote ? `
           <div class="verdict-box">
             <div class="vemoji">${v.emoji}</div>
             <div>
+              <div class="vkicker">Підсумок</div>
               <div class="vlabel">${v.label}</div>
               <p>${esc(d.verdictNote)}</p>
             </div>
@@ -250,17 +265,17 @@
             ${facts.map((f, i) => `
               <div class="fact" style="--i:${i}"><b>${String(i + 1).padStart(2, "0")}</b>${esc(f)}</div>
             `).join("")}
-          </div>`)}
+          </div>`, "facts")}
 
         ${d.culture ? section("🎬", "У культурі", `
-          <div class="chips">${d.culture.map((c) => `<div class="chip">${esc(c)}</div>`).join("")}</div>`) : ""}
+          <div class="chips">${d.culture.map((c) => `<div class="chip">${esc(c)}</div>`).join("")}</div>`, "culture") : ""}
 
         ${related.length ? section("🧵", "Схожі теорії", `
           <div class="grid">${related.map((r, i) => theoryTile(r, href, "wide", i)).join("")}</div>`) : ""}
 
         ${d.sources ? section("📚", "Джерела", `
           <ol class="sources">${d.sources.map((s) =>
-            `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ol>`) : ""}
+            `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ol>`, "sources") : ""}
 
         ${DONATE ? `
           <aside class="donate">
@@ -277,8 +292,22 @@
           ${prev ? `<a class="nav-btn" href="${href(paths.theory(prev))}">← ${esc(prev.title)}</a>` : ""}
           ${next ? `<a class="nav-btn" href="${href(paths.theory(next))}">${esc(next.title)} →</a>` : ""}
           <a class="nav-btn" href="${href("")}#random"${randomAttrs}>🎲 Випадкова теорія</a>
-        </div>
-      </article>${footer(href)}`;
+        </div>`;
+
+      // Зміст і смужка прогресу оживають у app.js; без JS зміст — звичайні якорі
+      const html = `
+      <div class="read-progress" aria-hidden="true"><span></span></div>
+      <div class="reading">
+        <article class="detail">${body}
+        </article>
+        <nav class="toc" aria-label="Зміст статті">
+          <div class="toc-title">Зміст</div>
+          <ol>
+            <li><a href="#verdict">${v.emoji} Вердикт</a></li>
+            ${toc.map((x) => `<li><a href="#${x.id}">${esc(x.label)}</a></li>`).join("")}
+          </ol>
+        </nav>
+      </div>${footer(href)}`;
 
       return {
         title: t.title,
