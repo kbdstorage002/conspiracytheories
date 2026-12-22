@@ -28,7 +28,7 @@
   <meta name="twitter:image:alt" content="Каталог змов — теорії змов українською: правда чи міф">
   <!--seo-->
   <meta property="og:description" content="300 теорій змов українською: що стверджують, що кажуть факти, і вердикт — від міфу до правди.">
-  <meta name="theme-color" content="#16181d">
+  <meta name="theme-color" content="#121212">
   <meta name="application-name" content="Каталог змов">
   <meta name="apple-mobile-web-app-title" content="Каталог змов">
   <meta name="format-detection" content="telephone=no">
@@ -39,28 +39,37 @@
     // Тема до першого рендеру, щоб не було спалаху
     try { const t = localStorage.getItem("ct-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;600&subset=cyrillic&display=swap">
+  <!-- Fixel (MacPaw, Київ; OFL): завантажується зі styles.css -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="top">
-    <button class="back" id="back" aria-label="Назад" hidden>
-      <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-    </button>
-    <div class="heading">
-      <div class="crumbs" id="crumbs"></div>
-      <h1 id="title">Каталог змов</h1>
-    </div>
+  <header class="bar">
+    <a class="brand" id="brand" href="./">Каталог змов</a>
     <div class="top-actions">
-      <a class="theme" id="random-btn" href="#random" data-random="1" title="Випадкова теорія" aria-label="Випадкова теорія">🎲</a>
-      <button class="theme search-btn" id="search-btn" type="button" aria-label="Пошук теорій" aria-haspopup="dialog" title="Пошук (/)">🔍</button>
-      <button class="theme" id="theme" aria-label="Перемкнути тему">☀️</button>
+      <button class="search-btn" id="search-btn" type="button" aria-label="Пошук теорій" aria-haspopup="dialog" title="Пошук (/)">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>Пошук</span><kbd>/</kbd>
+      </button>
+      <a class="icon-btn" id="random-btn" href="#random" data-random="1" title="Випадкова теорія" aria-label="Випадкова теорія">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3.5c5 0 6 10 11 10H21M3 17h3.5c1.8 0 3-1.2 4-2.8M13.500 9.800c1-1.600 2.200-2.800 4-2.800H21M18 4l3 3-3 3M18 14l3 3-3 3"/></svg>
+      </a>
+      <button class="icon-btn" id="theme" type="button" title="Змінити тему" aria-label="Перемкнути тему">
+        <svg class="ico sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600L7 7M17 17l1.400 1.400M18.400 5.600L17 7M7 17l-1.400 1.400"/></svg>
+        <svg class="ico moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg>
+      </button>
       <!-- Посилання на банку — те саме, що DONATE у render.js -->
-      <a class="donate-top" href="https://send.monobank.ua/jar/6ckCcTLtdX" target="_blank" rel="noopener" data-ev="ext-donate-header" title="Підтримати проєкт на monobank" aria-label="Підтримати проєкт на monobank">🤝<span>Підтримати</span></a>
+      <a class="donate-top" href="https://send.monobank.ua/jar/6ckCcTLtdX" target="_blank" rel="noopener" data-ev="ext-donate-header" title="Підтримати проєкт на monobank" aria-label="Підтримати проєкт на monobank"><i aria-hidden="true">🤝</i><span>Підтримати</span></a>
     </div>
   </header>
+  <div class="heading">
+    <div class="trail">
+      <button class="back" id="back" aria-label="Назад" hidden>
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 5.500L8 12l6.500 6.500"/></svg>
+      </button>
+      <div class="crumbs" id="crumbs"></div>
+    </div>
+    <h1 id="title">Каталог змов</h1>
+  </div>
   <main id="view"></main>
 
   <!-- Дані: _init першим, далі напрямки в порядку показу на головній -->

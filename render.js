@@ -52,44 +52,74 @@
       return {};
     }
 
-    const badge = (verdict, min) => {
-      const v = VERDICTS[verdict];
-      return `<span class="badge v-${verdict}">${v.emoji} <span class="stamp">${v.label}</span>${min ? ` · ${min} хв` : ""}</span>`;
+    // Фігура = вердикт: трикутник — міф, чверть кола — не доведено, пів кола — частково, коло — правда.
+    const shape = (verdict) => `<i class="s v-${verdict}"></i>`;
+
+    // Підсумок набору: скільки теорій отримали кожен вердикт
+    const tally = (theories) => {
+      const n = Object.keys(VERDICTS).map((k) => [k, theories.filter((t) => t.verdict === k).length]).filter((x) => x[1]);
+      return `<div class="tally" role="img" aria-label="${n.map(([k, c]) => `${VERDICTS[k].label}: ${c}`).join(", ")}">${
+        n.map(([k, c]) => `<span>${shape(k)}${c}</span>`).join("")}</div>`;
     };
 
-    const tile = ({ href, size = "normal", icon, label, sub, peek = null, extra = "", cls = "", i = 0, attrs = "" }) => `
-    <a class="tile ${size} ${cls}" href="${href}" style="--i:${i}"${attrs}>
-      ${extra}
-      ${icon ? `<div class="icon">${icon}</div>` : "<div></div>"}
-      ${peek ? `<ul class="peek">${peek.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
-      <div>
-        <div class="label">${esc(label)}</div>
-        ${sub ? `<div class="sub">${esc(sub)}</div>` : ""}
-      </div>
+    // Картка напрямку чи підрівня: теорії всередині названі, фігура біля назви — вердикт
+    const card = ({ href, icon, label, sub, theories, list }) => `
+    <a class="card" href="${href}">
+      <div class="card-top"><span class="icon">${icon}</span><div class="label">${esc(label)}</div></div>
+      ${sub ? `<div class="sub">${esc(sub)}</div>` : ""}
+      <ul class="peek">${list.map((t) => `<li>${shape(t.verdict)}<span>${esc(t.title)}</span></li>`).join("")}</ul>
+      <div class="card-foot"><span>${theories.length} ${plural(theories.length, "теорія", "теорії", "теорій")}</span>${tally(theories)}</div>
     </a>`;
 
-    // Головна сторінка в стрічці «Випадкова теорія» показує цю, доки не підхопить JS
-    const liveFace = ({ cat, t }, href, extraCls = "") => `
-        <div class="face${extraCls}">
-          <div class="kicker">${cat.icon} Випадкова теорія · ${esc(cat.title)}</div>
+    // Випадкова теорія на головній: зібрана сторінка показує першу, app.js одразу підставляє іншу
+    const liveFace = ({ cat, t }) => `
+        <div class="live-text">
+          <div class="kicker">Випадкова теорія · ${esc(cat.title)}</div>
           <div class="big">${esc(t.title)}</div>
-        </div>`;
+          <p>${esc(t.short)}</p>
+          <div class="ask">Правда чи міф?</div>
+        </div>
+        <div class="live-art" aria-hidden="true">${Object.entries(VERDICTS).map(([k, v]) => `<div>${shape(k)}<span>${v.label}</span></div>`).join("")}</div>`;
+
+    // Стіна на головній: відомі теорії — що кажуть і що насправді (коротко з verdictNote). Колір і фігура — вердикт
+    const WALL = [
+      ["moon-landing", "Висадки на Місяць не було", "На Землю привезли 382 кг місячного ґрунту, і його вивчали лабораторії по всьому світу. А СРСР, який стежив за місіями, обману так і не викрив.", "big"],
+      ["mk-ultra", "ЦРУ вчилося керувати свідомістю", "Програму «МК-Ультра» визнали і ЦРУ, і Конгрес США."],
+      ["area51", "У Зоні 51 ховають прибульців", "База справді береже секрети — але військові."],
+      ["wow-signal", "Сигнал «Вау!» надіслали прибульці", "Його досі не пояснили, але він жодного разу не повторився."],
+      ["vaccines-autism", "Вакцини викликають аутизм", "Статтю Вейкфілда визнано шахрайством і відкликано."],
+      ["chornobyl-cover", "Жертв Чорнобиля приховали", "У 1986 році — справді: СРСР офіційно визнав 31 загиблого. Нині дані відкриті, а оцінки різняться через методики.", "wide"],
+      ["sugar", "Провину цукру звалили на жири", "Цукрова індустрія заплатила гарвардським науковцям за потрібний їй огляд."],
+      ["jfk", "Кеннеді вбив не одинак", "Розслідування вказують на Освальда, але суперечка триває досі."],
+    ];
+    const wall = (href) => `<div class="wall">${WALL.filter((w) => INDEX[w[0]]).map(([id, say, real, size = ""]) => {
+      const { t } = INDEX[id];
+      return `
+      <a class="brick ${size} v-${t.verdict}" href="${href(paths.theory(t))}">
+        <span class="brick-v">${shape(t.verdict)}${VERDICTS[t.verdict].label}</span>
+        <strong>${esc(say)}</strong>
+        <span class="brick-real">${esc(real)}</span>
+      </a>`;
+    }).join("")}</div>`;
+
+    const MEANING = {
+      myth: "Спростовано доказами",
+      unproven: "Ні доведено, ні спростовано",
+      partial: "Є реальне ядро, але його перебільшують",
+      true: "Змова була, і це задокументовано",
+    };
 
     // Легенда вердиктів — водночас фільтр: кнопка показує всі теорії з цим вердиктом (оживляє app.js)
-    const legend = () => {
-      const n = {};
-      all.forEach(({ t }) => { n[t.verdict] = (n[t.verdict] || 0) + 1; });
-      return `<div class="legend" role="group" aria-label="Теорії за вердиктом">${Object.entries(VERDICTS)
-        .map(([k, v]) => `<button type="button" class="vf" data-verdict="${k}" aria-pressed="false" aria-controls="vf-results">${v.emoji} ${v.label}<span>${n[k] || 0}</span></button>`).join("")}</div>
+    const legend = () => `<div class="legend" role="group" aria-label="Теорії за вердиктом">${Object.entries(VERDICTS)
+        .map(([k, v]) => `<button type="button" class="vf v-${k}" data-verdict="${k}" aria-pressed="false" aria-controls="vf-results">${shape(k)}<b>${all.filter((x) => x.t.verdict === k).length}</b><span>${v.label}</span><small>${MEANING[k] || ""}</small></button>`).join("")}</div>
       <div class="vf-results" id="vf-results" hidden></div>`;
-    };
 
     // Усі теорії з одним вердиктом — для фільтра на головній
     const verdictList = (verdict, href) => {
       const v = VERDICTS[verdict];
       const list = all.filter(({ t }) => t.verdict === verdict);
-      return `<h2>${v.emoji} ${v.label}: ${list.length} ${plural(list.length, "теорія", "теорії", "теорій")}</h2>
-        <div class="grid">${list.map((x, i) => theoryTile(x, href, "wide", Math.min(i, 12))).join("")}</div>`;
+      return `<h2>${v.label}: ${list.length} ${plural(list.length, "теорія", "теорії", "теорій")}</h2>
+        <div class="rows">${list.map((x) => theoryRow(x, href)).join("")}</div>`;
     };
 
     // Підвал на кожній сторінці: усі напрямки — для навігації і для пошукових роботів
@@ -114,50 +144,42 @@
       return Math.max(1, Math.round(words / 180));
     }
 
-    const theoryTile = ({ t }, href, size, i) => tile({
-      href: href(paths.theory(t)),
-      size,
-      label: t.title,
-      sub: t.short,
-      cls: "theory",
-      extra: badge(t.verdict, t.deep || t.min ? readMin(t) : 0),
-      i,
-    });
+    // Теорія в списку — рядок на всю ширину
+    const theoryRow = ({ t }, href) => {
+      const min = t.deep || t.min ? readMin(t) : 0;
+      return `
+    <a class="row v-${t.verdict}" href="${href(paths.theory(t))}">
+      ${shape(t.verdict)}
+      <span class="row-title">${esc(t.title)}</span>
+      <span class="row-sub">${esc(t.short)}</span>
+      <span class="row-meta"><span>${VERDICTS[t.verdict].label}</span>${min ? `<span>${min} хв</span>` : ""}</span>
+    </a>`;
+    };
 
     const randomAttrs = ' data-random="1"';
 
     function home(href, liveIdx = 0) {
       const total = all.length;
-      const tiles = CATALOG.map((cat, i) => {
-        const n = cat.subs.reduce((a, s) => a + s.theories.length, 0);
-        return tile({
-          href: href(paths.cat(cat)),
-          size: cat.size,
-          icon: cat.icon,
-          label: cat.title,
-          sub: cat.size === "normal" ? null : cat.desc,
-          // Велика плитка не порожня: кілька теорій напрямку — по одній з перших підрівнів
-          peek: cat.size === "large" ? cat.subs.slice(0, 3).map((s) => s.theories[0] && s.theories[0].title).filter(Boolean) : null,
-          extra: `<span class="count">${n}</span>`,
-          i: i + 2,
+      const cards = CATALOG.map((cat) => {
+        const theories = cat.subs.flatMap((s) => s.theories);
+        // По одній теорії з перших чотирьох підрівнів — щоб було видно, про що напрямок
+        return card({
+          href: href(paths.cat(cat)), icon: cat.icon, label: cat.title, sub: cat.desc, theories,
+          list: cat.subs.slice(0, 4).map((s) => s.theories[0]).filter(Boolean),
         });
       });
       const live = all[liveIdx % all.length];
-      tiles.splice(1, 0, `
-      <a class="tile wide live" id="live" href="${href(paths.theory(live.t))}" style="--i:1">${liveFace(live)}
-      </a>`);
-      tiles.push(`
-      <a class="tile wide stat" href="${href("")}#random"${randomAttrs} style="--i:${CATALOG.length + 2}">
-        <div class="num">${total}</div>
-        <div><div class="label">${plural(total, "теорія", "теорії", "теорій")}</div>
-        <div class="sub">🎲 натисни — отримаєш випадкову</div></div>
-      </a>`);
 
       return {
         title: HOME_TITLE,
         crumbs: [],
         back: null,
-        html: `<div class="grid">${tiles.join("")}</div>${legend()}
+        html: `<p class="lead">${total} ${plural(total, "теорія", "теорії", "теорій")} змов українською: що стверджують, звідки це взялося і що кажуть факти.</p>
+      ${wall(href)}
+      ${legend()}
+      <div class="cards">${cards.join("")}</div>
+      <a class="live" id="live" href="${href(paths.theory(live.t))}">${liveFace(live)}
+      </a>
       <section class="about">
         <h2>Про каталог</h2>
         <p>${total} теорій змов українською — від висадки на Місяць до біолабораторій. Для кожної: що стверджують прихильники, звідки взялася, хронологія, розбір аргументів «кажуть — насправді», чому в це вірять і чесний вердикт із джерелами.</p>
@@ -167,27 +189,18 @@
     }
 
     function category(cat, href) {
-      const tiles = cat.subs.map((sub, i) =>
-        tile({
-          href: href(paths.sub(cat, sub)),
-          size: i === 0 ? "large" : "wide",
-          icon: sub.icon,
-          label: sub.title,
-          sub: sub.theories.map((t) => t.title).join(" · "),
-          extra: `<span class="count">${sub.theories.length}</span>`,
-          i,
-        }));
+      const cards = cat.subs.map((sub) => card({
+        href: href(paths.sub(cat, sub)), icon: sub.icon, label: sub.title, theories: sub.theories, list: sub.theories,
+      }));
       return {
         title: cat.title,
         crumbs: [{ label: "Каталог", href: href("") }],
         back: href(""),
-        html: `<div class="grid">${tiles.join("")}</div>${footer(href)}`,
+        html: `<div class="cards subs">${cards.join("")}</div>${footer(href)}`,
       };
     }
 
     function sub(cat, sub, href) {
-      const tiles = sub.theories.map((t, i) =>
-        theoryTile({ t }, href, i === 0 ? "large" : "wide", i));
       return {
         title: sub.title,
         crumbs: [
@@ -195,7 +208,7 @@
           { label: cat.title, href: href(paths.cat(cat)) },
         ],
         back: href(paths.cat(cat)),
-        html: `<div class="grid">${tiles.join("")}</div>${footer(href)}`,
+        html: `<div class="rows">${sub.theories.map((t) => theoryRow({ t }, href)).join("")}</div>${footer(href)}`,
       };
     }
 
@@ -213,9 +226,9 @@
 
       // Розділи з якорями: з них же складається липкий зміст праворуч
       const toc = [];
-      const section = (emoji, title, body, id, short) => {
+      const section = (title, body, id, short) => {
         if (id) toc.push({ id, label: short || title });
-        return `<section class="sec"${id ? ` id="${id}"` : ""}><h2><span class="em">${emoji}</span>${title}</h2>${body}</section>`;
+        return `<section class="sec"${id ? ` id="${id}"` : ""}><h2>${title}</h2>${body}</section>`;
       };
 
       const body = `
@@ -228,69 +241,69 @@
         </div>
 
         <div class="verdict-box verdict-top v-${t.verdict}" id="verdict">
-          <div class="vemoji">${v.emoji}</div>
-          <div>
+          <div class="vpanel">
             <div class="vkicker">Вердикт</div>
             <div class="vlabel">${v.label}</div>
-            ${d.verdictNote ? `<p>${esc(d.verdictNote)}</p>` : ""}
+            ${shape(t.verdict)}
           </div>
+          ${d.verdictNote ? `<p>${esc(d.verdictNote)}</p>` : ""}
         </div>
 
-        ${d.essence ? section("🧭", "Суть", `<div class="prose">${d.essence.map((p) => `<p>${esc(p)}</p>`).join("")}</div>`, "essence") : ""}
+        ${d.essence ? section("Суть", `<div class="prose">${d.essence.map((p) => `<p>${esc(p)}</p>`).join("")}</div>`, "essence") : ""}
 
-        ${d.origin ? section("🕰️", "Звідки взялася", `
+        ${d.origin ? section("Звідки взялася", `
           <div class="origin">
             <div class="year">${esc(d.origin.year)}</div>
             <p>${esc(d.origin.text)}</p>
           </div>`, "origin", "Звідки") : ""}
 
-        ${d.timeline ? section("📅", "Хронологія", `
-          <ol class="timeline">${d.timeline.map((e, i) => `
-            <li style="--i:${i}"><div class="tl-year">${esc(e.year)}</div><p>${esc(e.text)}</p></li>`).join("")}
+        ${d.timeline ? section("Хронологія", `
+          <ol class="timeline">${d.timeline.map((e) => `
+            <li><div class="tl-year">${esc(e.year)}</div><p>${esc(e.text)}</p></li>`).join("")}
           </ol>`, "timeline") : ""}
 
-        ${d.deep ? section("🔬", "Розбір", d.deep.map((ch) => `
+        ${d.deep ? section("Розбір", d.deep.map((ch) => `
           <div class="chapter">
             <h3>${esc(ch.title)}</h3>
             <div class="prose">${ch.text.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
           </div>`).join(""), "deep") : ""}
 
-        ${d.claims ? section("🗣️", "Кажуть — насправді", `
+        ${d.claims ? section("Кажуть — насправді", `
           <div class="claims">
-            ${d.claims.map((c, i) => `
-              <div class="claim" style="--i:${i}">
+            ${d.claims.map((c) => `
+              <div class="claim">
                 <div class="say"><small>кажуть</small>${esc(c.claim)}</div>
                 <div class="real"><small>насправді</small>${esc(c.answer)}</div>
               </div>`).join("")}
           </div>`, "claims") : ""}
 
-        ${d.whyBelieve ? section("🧠", "Чому в це вірять", `
+        ${d.whyBelieve ? section("Чому в це вірять", `
           <div class="prose">${d.whyBelieve.map((p) => `<p>${esc(p)}</p>`).join("")}</div>`, "why", "Чому вірять") : ""}
 
         ${d.verdictNote ? `
           <div class="verdict-box v-${t.verdict}">
-            <div class="vemoji">${v.emoji}</div>
-            <div>
-              <div class="vkicker">Підсумок</div>
-              <div class="vlabel">${v.label}</div>
-              <p>${esc(d.verdictNote)}</p>
-            </div>
-          </div>` : ""}
+            <div class="vpanel">
+            <div class="vkicker">Підсумок</div>
+            <div class="vlabel">${v.label}</div>
+            ${shape(t.verdict)}
+          </div>
+          ${d.verdictNote ? `<p>${esc(d.verdictNote)}</p>` : ""}
+        </div>` : ""}
 
-        ${section("🔎", "Цікаві факти", `
+        ${section("Цікаві факти", `
           <div class="facts">
-            ${facts.map((f, i) => `
-              <div class="fact" style="--i:${i}"><b>${String(i + 1).padStart(2, "0")}</b>${esc(f)}</div>
+            ${facts.map((f) => `
+              <div class="fact">${esc(f)}</div>
             `).join("")}
           </div>`, "facts")}
 
-        ${d.culture ? section("🎬", "У культурі", `
+        ${d.culture ? section("У культурі", `
           <div class="chips">${d.culture.map((c) => `<div class="chip">${esc(c)}</div>`).join("")}</div>`, "culture") : ""}
 
-        ${related.length ? section("🧵", "Схожі теорії", `
-          <div class="grid">${related.map((r, i) => theoryTile(r, href, "wide", i)).join("")}</div>`) : ""}
+        ${related.length ? section("Схожі теорії", `
+          <div class="rows compact">${related.map((r) => theoryRow(r, href)).join("")}</div>`) : ""}
 
-        ${d.sources ? section("📚", "Джерела", `
+        ${d.sources ? section("Джерела", `
           <ol class="sources">${d.sources.map((s) =>
             `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></li>`).join("")}</ol>`, "sources") : ""}
 
@@ -321,7 +334,7 @@
         <nav class="toc" aria-label="Зміст статті">
           <div class="toc-title">Зміст</div>
           <ol>
-            <li><a href="#verdict">${v.emoji} Вердикт</a></li>
+            <li><a href="#verdict">Вердикт</a></li>
             ${toc.map((x) => `<li><a href="#${x.id}">${esc(x.label)}</a></li>`).join("")}
           </ol>
         </nav>
@@ -343,8 +356,8 @@
       const count = (v) => all.filter((x) => x.t.verdict === v).length;
       const deep = all.filter((x) => x.t.deep).length;
       const sources = all.reduce((a, x) => a + (x.t.sources || []).length, 0);
-      const section = (emoji, title, body) =>
-        `<section class="sec"><h2><span class="em">${emoji}</span>${title}</h2>${body}</section>`;
+      const section = (title, body) =>
+        `<section class="sec"><h2>${title}</h2>${body}</section>`;
       const verdictDefs = {
         myth: "Спростовано доказами: експертизами, документами, науковими даними.",
         unproven: "Ні доведено, ні спростовано, або докази суперечливі. Чесно кажемо «невідомо».",
@@ -367,35 +380,35 @@
           <div><b>${sources}</b><span>посилань на джерела</span></div>
         </div>
 
-        ${section("🎯", "Навіщо", `<div class="prose">
+        ${section("Навіщо", `<div class="prose">
           <p>Теорії змов — не лише курйоз. Частина з них — інструмент пропаганди: заперечення Голодомору, вигадки про «біолабораторії», брехня про Бучу і MH17 роками просуваються, щоб виправдати війну проти України. Інші підривають довіру до медицини, науки й інституцій.</p>
           <p>Ми не глузуємо з людей, які в це вірять. Ми викладаємо аргументи прихильників у найсильнішій формі і відповідаємо фактами — так, щоб читач міг перевірити кожне твердження сам.</p>
         </div>`)}
 
-        ${section("⚖️", "Як ми ставимо вердикт", `
-          <div class="claims">${Object.entries(VERDICTS).map(([k, v], i) => `
-            <div class="claim" style="--i:${i}">
-              <div class="say"><small>вердикт</small>${v.emoji} ${esc(v.label)} · ${count(k)}</div>
+        ${section("Як ми ставимо вердикт", `
+          <div class="claims">${Object.entries(VERDICTS).map(([k, v]) => `
+            <div class="claim">
+              <div class="say"><small>вердикт</small>${esc(v.label)} · ${count(k)}</div>
               <div class="real"><small>що означає</small>${esc(verdictDefs[k] || "")}</div>
             </div>`).join("")}
           </div>
           <div class="prose"><p>Вердикт — про головне твердження теорії, а не про окремі деталі. Ми не боїмося вердиктів «правда» і «частково правда»: справжні змови (як-от <a href="${href(paths.theory({ id: "tuskegee" }))}">Таскігізький експеримент</a> чи <a href="${href(paths.theory({ id: "mk-ultra" }))}">МК-Ультра</a>) теж є в каталозі. Під кожним вердиктом — коротке пояснення, чому саме такий.</p></div>`)}
 
-        ${section("📚", "Джерела", `<div class="prose">
+        ${section("Джерела", `<div class="prose">
           <p>Кожен факт має бути перевірюваним. Спираємося на офіційні документи, судові рішення, наукові публікації, авторитетні медіа й енциклопедії. Посилання — внизу кожної повної статті.</p>
           <p>Ми принципово не використовуємо російські джерела, сервіси і продукти. Якщо цифра чи дата сумнівна — пом'якшуємо формулювання («близько», «за оцінками») або прибираємо її.</p>
         </div>`)}
 
-        ${section("🛠️", "Виправлення", `<div class="prose">
+        ${section("Виправлення", `<div class="prose">
           <p>Помиляються всі. Якщо ви знайшли неточність, застаріле посилання чи маєте краще джерело — <a href="${ISSUE}" target="_blank" rel="noopener" data-ev="ext-report-error">напишіть нам на GitHub</a>. Ми перевіряємо кожне повідомлення і виправляємо текст. Уся історія змін відкрита в <a href="${REPO}/commits/main" target="_blank" rel="noopener">публічному репозиторії</a>.</p>
         </div>`)}
 
-        ${DONATE ? section("🤝", "Підтримати", `<div class="prose">
+        ${DONATE ? section("Підтримати", `<div class="prose">
           <p>Каталог існує на ентузіазмі автора. Донати йдуть на нові статті, перевірку фактів, англійську версію і матеріали для вчителів.</p>
           <p>${donateLink("Підтримати на monobank →", "donate-btn")}</p>
         </div>`) : ""}
 
-        ${section("👥", "Хто робить", `<div class="prose">
+        ${section("Хто робить", `<div class="prose">
           <p>Каталог — частина незалежного проєкту <a href="https://calmnessuniverse.art/">Calmness Universe</a>. Він не має реклами, політичних чи корпоративних спонсорів і не збирає персональних даних: статистика відвідувань анонімна, без cookies.</p>
           <p>Зв'язок, пропозиції співпраці й виправлення — через <a href="${ISSUE}" target="_blank" rel="noopener" data-ev="ext-report-error">GitHub</a>.</p>
         </div>`)}

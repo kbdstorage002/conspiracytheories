@@ -11,40 +11,28 @@
   const $back = document.getElementById("back");
   const $theme = document.getElementById("theme");
 
-  let liveTimer = null;
-
   // ---------- theme ----------
-  const applyThemeIcon = () => {
+  // Іконку сонця чи місяця показує CSS; тут — лише колір панелі браузера
+  const applyThemeColor = () => {
     const light = document.documentElement.dataset.theme === "light";
-    $theme.textContent = light ? "🌙" : "☀️";
+    document.querySelector('meta[name="theme-color"]').content = light ? "#f0f0ee" : "#121212";
   };
   $theme.onclick = () => {
     // Темна — основна; data-theme="light" вмикає світлу
     const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
     document.documentElement.dataset.theme = next;
     try { localStorage.setItem("ct-theme", next); } catch (e) {}
-    applyThemeIcon();
+    applyThemeColor();
   };
-  applyThemeIcon();
+  applyThemeColor();
 
-  // ---------- live tile ----------
-  function startLive() {
+  // ---------- випадкова теорія на головній ----------
+  function setupLive() {
     const el = document.getElementById("live");
     if (!el) return;
-    const show = () => {
-      const x = R.all[Math.floor(Math.random() * R.all.length)];
-      el.href = href(R.paths.theory(x.t));
-      const wrap = document.createElement("div");
-      wrap.innerHTML = R.liveFace(x, null, " next");
-      const face = wrap.firstElementChild;
-      const old = el.querySelectorAll(".face");
-      el.appendChild(face);
-      requestAnimationFrame(() => requestAnimationFrame(() => {
-        face.classList.remove("next");
-        old.forEach((o) => { o.classList.add("out"); setTimeout(() => o.remove(), 700); });
-      }));
-    };
-    liveTimer = setInterval(show, 4000);
+    const x = R.all[Math.floor(Math.random() * R.all.length)];
+    el.href = href(R.paths.theory(x.t));
+    el.innerHTML = R.liveFace(x);
   }
 
   // ---------- зміст і прогрес читання ----------
@@ -112,23 +100,28 @@
   }
 
   function showPage(pg, docTitle, scrollTop) {
-    $title.textContent = pg.title;
-    $crumbs.innerHTML = pg.crumbs;
-    $back.hidden = !pg.back;
-    $back.dataset.href = pg.back || "";
-    $view.innerHTML = pg.html;
-    document.title = docTitle;
-    if (scrollTop) window.scrollTo(0, 0);
-    setupReading();
-    startLive();
+    const swap = () => {
+      $title.textContent = pg.title;
+      $crumbs.innerHTML = pg.crumbs;
+      $back.hidden = !pg.back;
+      $back.dataset.href = pg.back || "";
+      $view.innerHTML = pg.html;
+      document.title = docTitle;
+      if (scrollTop) window.scrollTo(0, 0);
+      setupReading();
+      setupLive();
+    };
+    // М'який перехід між сторінками, де браузер його вміє
+    if (scrollTop && document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.startViewTransition(swap);
+    } else swap();
   }
 
   async function render(first) {
-    clearInterval(liveTimer);
     const seq = ++renderSeq;
     const key = currentParts().map((s) => s + "/").join("");
     // Сторінку вже згенеровано на сервері — не перемальовуємо, лише оживляємо
-    if (first && $view.dataset.route === key) { setupReading(); return startLive(); }
+    if (first && $view.dataset.route === key) { setupReading(); return setupLive(); }
     if (!PRERENDERED) {
       const p = R.resolve(currentParts());
       const pg = R.page(p, href);
@@ -181,7 +174,9 @@
 
   $back.onclick = () => { if ($back.dataset.href) navigate($back.dataset.href); };
 
-  // 🎲 у шапці: без JS веде на головну з #random
+  document.getElementById("brand").href = href("");
+
+  // Випадкова теорія у шапці: без JS веде на головну з #random
   const $random = document.getElementById("random-btn");
   if ($random) $random.href = href("") + "#random";
 
@@ -197,7 +192,7 @@
       btn.setAttribute("aria-pressed", "true");
       $res.innerHTML = R.verdictList(btn.dataset.verdict, href);
       $res.hidden = false;
-      gc({ path: "filter-" + btn.dataset.verdict, title: btn.textContent, event: true });
+      gc({ path: "filter-" + btn.dataset.verdict, title: window.VERDICTS[btn.dataset.verdict].label, event: true });
     } else {
       $res.hidden = true;
       $res.innerHTML = "";
@@ -302,7 +297,7 @@
     $search.innerHTML = `
       <div class="search-box">
         <div class="search-field">
-          <span aria-hidden="true">🔍</span>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
           <input type="search" id="search-input" placeholder="Пошук серед ${R.all.length} теорій…" autocomplete="off" spellcheck="false"
             aria-label="Пошук теорій" aria-controls="search-results">
           <button class="search-close" type="button" aria-label="Закрити пошук">✕</button>
@@ -346,8 +341,9 @@
     $results.innerHTML = found.length ? found.map(({ cat, sub, t }) => {
       const v = window.VERDICTS[t.verdict];
       return `<a class="search-item" role="option" href="${href(R.paths.theory(t))}">
+        <i class="s v-${t.verdict}"></i>
         <span class="search-title">${R.esc(t.title)}</span>
-        <span class="search-meta">${v.emoji} ${v.label} · ${cat.icon} ${R.esc(cat.title)} › ${R.esc(sub.title)}</span>
+        <span class="search-meta">${v.label} · ${cat.icon} ${R.esc(cat.title)} › ${R.esc(sub.title)}</span>
       </a>`;
     }).join("") : `<p class="search-empty">Нічого не знайшлося. Спробуйте інше слово — або <a href="${href("")}#random" data-random="1">🎲 випадкову теорію</a>.</p>`;
   }
