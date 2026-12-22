@@ -175,6 +175,7 @@
   $back.onclick = () => { if ($back.dataset.href) navigate($back.dataset.href); };
 
   document.getElementById("brand").href = href("");
+  document.getElementById("about-link").href = href(R.paths.about());
 
   // Випадкова теорія у шапці: без JS веде на головну з #random
   const $random = document.getElementById("random-btn");

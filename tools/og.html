@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- Джерело og.png (1200×630). Перегенерувати з кореня проєкту:
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars --window-size=1200,630 --virtual-time-budget=8000 --screenshot=og.png "file://$PWD/tools/og.html" -->
+<html lang="uk">
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  html, body { width: 1200px; height: 630px; min-height: 0; overflow: hidden; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; height: 206px; padding: 0 48px 34px; }
+  h1 { font-size: 132px; white-space: nowrap; }
+  header p { margin: 0 0 8px; font-size: 27px; font-weight: 500; line-height: 1.2; }
+  .wall { margin: 0 48px; grid-template-columns: 1.55fr 1fr 1fr; grid-auto-rows: 188px; }
+  .brick { padding: 18px 22px; }
+  .brick-v { font-size: 23px; } .brick .s { width: 24px; }
+  .brick strong { margin: auto 0 0; font-size: 32px; }
+  .brick.big { grid-column: auto; padding: 24px 28px; }
+  .brick.big .brick-v { font-size: 30px; } .brick.big .s { width: 36px; }
+  .brick.big strong { font-size: 76px; margin-top: auto; }
+</style>
+<header><h1>Каталог змов</h1><p>300 теорій:<br>що кажуть<br>і що насправді</p></header>
+<div class="wall">
+  <div class="brick big v-myth"><span class="brick-v"><i class="s v-myth"></i>Міф</span><strong>Висадки на Місяць не було</strong></div>
+  <div class="brick v-true"><span class="brick-v"><i class="s v-true"></i>Правда</span><strong>ЦРУ вчилося керувати свідомістю</strong></div>
+  <div class="brick v-partial"><span class="brick-v"><i class="s v-partial"></i>Частково правда</span><strong>У Зоні 51 ховають прибульців</strong></div>
+  <div class="brick v-unproven"><span class="brick-v"><i class="s v-unproven"></i>Не доведено</span><strong>Кеннеді вбив<br>не одинак</strong></div>
+  <div class="brick v-myth"><span class="brick-v"><i class="s v-myth"></i>Міф</span><strong>Вакцини викликають аутизм</strong></div>
+</div>
+</html>
