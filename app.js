@@ -26,11 +26,28 @@
   };
   applyThemeColor();
 
-  // ---------- випадкова теорія на головній ----------
+  // ---------- випадкові теорії на головній ----------
+  // Стіна щозаходу нова: пам'ятаємо три останні, щоб теорії не повторювалися
+  const WALL_KEY = "ct-wall";
+  let recent = [];
+  try { recent = [].concat(JSON.parse(localStorage.getItem(WALL_KEY)) || []); } catch (e) {}
+  function setupWall() {
+    const el = document.getElementById("wall");
+    if (!el) return;
+    const items = R.pickWall(recent);
+    const ids = items.map((w) => w[0]);
+    recent = [...ids, ...recent].slice(0, ids.length * 3);
+    try { localStorage.setItem(WALL_KEY, JSON.stringify(recent)); } catch (e) {}
+    el.outerHTML = R.wall(href, items);
+    document.getElementById("wall").classList.add("ready");
+  }
+
   function setupLive() {
+    setupWall();
     const el = document.getElementById("live");
     if (!el) return;
-    const x = R.all[Math.floor(Math.random() * R.all.length)];
+    const rest = R.all.filter((r) => !recent.includes(r.t.id));   // не те, що вже на стіні
+    const x = rest[Math.floor(Math.random() * rest.length)];
     el.href = href(R.paths.theory(x.t));
     el.innerHTML = R.liveFace(x);
   }

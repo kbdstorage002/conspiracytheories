@@ -119,6 +119,9 @@ main { position: relative; padding-bottom: 72px; }
 }
 /* Стіна теорій: площини впритул, у рамці з лініями на всю ширину екрана */
 .wall { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(236px, auto); margin-bottom: 64px; }
+/* Поки app.js не підставив випадкові теорії, стіну не видно — інакше вона блимне. Якщо скрипт не завантажився — з'явиться сама */
+.js .wall:not(.ready) { animation: wall-wait 2s step-end backwards; }
+@keyframes wall-wait { from { visibility: hidden; } }
 .wall::before {
   content: ""; position: absolute; z-index: -1; left: calc(50% - 50vw); right: calc(50% - 50vw); top: -1px; bottom: -1px;
   border: solid var(--line); border-width: 1px 0;
@@ -132,7 +135,7 @@ main { position: relative; padding-bottom: 72px; }
 .brick { display: flex; flex-direction: column; padding: 18px 20px 20px; background: var(--vc); color: var(--on); text-decoration: none; }
 .brick-v { display: flex; align-items: center; gap: 9px; font-size: 16px; font-weight: 600; }
 .brick .s { width: 18px; background: var(--on); }
-.brick strong { margin: 22px 0 auto; font-family: var(--display); font-weight: 600; font-size: 27px; line-height: 1.04; letter-spacing: -.025em; text-wrap: balance; }
+.brick strong { margin: 22px 0 auto; font-family: var(--display); font-weight: 600; font-size: 27px; line-height: 1.04; letter-spacing: -.025em; text-wrap: balance; overflow-wrap: break-word; }
 .brick-real { margin-top: 20px; font-size: 16px; line-height: 1.35; font-weight: 500; }
 .brick.wide { grid-column: span 2; }
 .brick.wide strong { font-size: 40px; max-width: 13em; }

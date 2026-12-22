@@ -32,6 +32,9 @@
   const donateLink = (text, cls = "") =>
     `<a${cls ? ` class="${cls}"` : ""} href="${DONATE}" target="_blank" rel="noopener" data-ev="ext-donate">${text}</a>`;
 
+  // Пояснення вердикту до цієї довжини потрапляють у легкий catalog.js — для випадкової стіни на головній
+  const NOTE_MAX = 170;
+
   function create(CATALOG, VERDICTS) {
     const all = CATALOG.flatMap((cat) =>
       cat.subs.flatMap((sub) => sub.theories.map((t) => ({ cat, sub, t }))));
@@ -81,7 +84,8 @@
         </div>
         <div class="live-art" aria-hidden="true">${Object.entries(VERDICTS).map(([k, v]) => `<div>${shape(k)}<span>${v.label}</span></div>`).join("")}</div>`;
 
-    // Стіна на головній: відомі теорії — що кажуть і що насправді (коротко з verdictNote). Колір і фігура — вердикт
+    // Стіна на головній: що кажуть і що насправді. Колір і фігура — вердикт.
+    // Цей набір іде у зібрану сторінку (для пошуковиків і без JS); app.js щозаходу підставляє випадкові теорії через pickWall
     const WALL = [
       ["moon-landing", "Висадки на Місяць не було", "На Землю привезли 382 кг місячного ґрунту, і його вивчали лабораторії по всьому світу. А СРСР, який стежив за місіями, обману так і не викрив.", "big"],
       ["mk-ultra", "ЦРУ вчилося керувати свідомістю", "Програму «МК-Ультра» визнали і ЦРУ, і Конгрес США."],
@@ -92,7 +96,37 @@
       ["sugar", "Провину цукру звалили на жири", "Цукрова індустрія заплатила гарвардським науковцям за потрібний їй огляд."],
       ["jfk", "Кеннеді вбив не одинак", "Розслідування вказують на Освальда, але суперечка триває досі."],
     ];
-    const wall = (href) => `<div class="wall">${WALL.filter((w) => INDEX[w[0]]).map(([id, say, real, size = ""]) => {
+    // Випадкова стіна: ті самі плитки, що й у WALL, тож по дві теорії кожного вердикту і однакові кольори не злипаються.
+    // Беремо лише теорії, чий текст влізе у плитку; skip — id, яких не показувати (нещодавно показані)
+    const FIT = { // найдовша назва, найдовше слово в ній, найдовше пояснення
+      big: [26, 11, NOTE_MAX], wide: [34, 14, NOTE_MAX], "": [36, 12, 120],
+    };
+    const shuffle = (list) => {
+      const a = [...list];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    };
+    const pickWall = (skip = []) => {
+      const kinds = Object.keys(VERDICTS);
+      const mixed = shuffle(kinds);
+      const pool = shuffle(all.map((x) => x.t));
+      const used = new Set(skip);
+      return WALL.filter((w) => INDEX[w[0]]).map((slot) => {
+        const size = slot[3] || "";
+        const verdict = mixed[kinds.indexOf(INDEX[slot[0]].t.verdict)];
+        const [title, word, note] = FIT[size];
+        const t = pool.find((x) => x.verdict === verdict && !used.has(x.id)
+          && x.verdictNote && x.verdictNote.length <= note && x.title.length <= title
+          && x.title.split(/[\s-]+/).every((w) => w.length <= word));
+        if (!t) return slot;
+        used.add(t.id);
+        return [t.id, t.title, t.verdictNote, size];
+      });
+    };
+    const wall = (href, items = WALL) => `<div class="wall" id="wall">${items.filter((w) => INDEX[w[0]]).map(([id, say, real, size = ""]) => {
       const { t } = INDEX[id];
       return `
       <a class="brick ${size} v-${t.verdict}" href="${href(paths.theory(t))}">
@@ -442,10 +476,10 @@
       .map((c) => `<a href="${c.href}">${esc(c.label)}</a>`)
       .join('<span class="sep">›</span>');
 
-    return { all, INDEX, resolve, page, docTitle, crumbsHtml, liveFace, readMin, verdictList, esc, paths, HOME_TITLE };
+    return { all, INDEX, resolve, page, docTitle, crumbsHtml, liveFace, wall, pickWall, readMin, verdictList, esc, paths, HOME_TITLE };
   }
 
-  const api = { create, esc, paths, HOME_TITLE, RESERVED };
+  const api = { create, esc, paths, HOME_TITLE, RESERVED, NOTE_MAX };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.Render = api;
 })(this);

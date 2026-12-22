@@ -36,7 +36,8 @@
   <script src="/analytics.js" defer></script>
   <script src="/home.js" defer></script>
   <script>
-    // Тема до першого рендеру, щоб не було спалаху
+    // Тема до першого рендеру, щоб не було спалаху; js — стіна чекає на випадкові теорії (styles.css)
+    document.documentElement.classList.add("js");
     try { const t = localStorage.getItem("ct-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
   <!-- Fixel (MacPaw, Київ; OFL): завантажується зі styles.css -->
