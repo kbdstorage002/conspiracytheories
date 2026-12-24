@@ -252,9 +252,11 @@
       if (!p) return "";
       const by = [p.author, p.license].filter(Boolean).map(esc);
       if (p.licenseUrl && p.license) by[by.length - 1] = `<a href="${esc(p.licenseUrl)}" target="_blank" rel="noopener">${esc(p.license)}</a>`;
+      // Вікімедіа віддає лише стандартні ширини мініатюр; для телефона досить 500
+      const small = p.src.includes("/960px-") ? ` srcset="${esc(p.src.replace("/960px-", "/500px-"))} 500w, ${esc(p.src)} 960w" sizes="(min-width: 784px) 720px, calc(100vw - 32px)"` : "";
       return `
         <figure class="photo">
-          <img src="${esc(p.src)}" width="${p.w}" height="${p.h}" alt="${esc(p.caption)}" decoding="async" onerror="this.parentNode.remove()">
+          <img src="${esc(p.src)}"${small} width="${p.w}" height="${p.h}" alt="${esc(p.caption)}" decoding="async" onerror="this.parentNode.remove()">
           <figcaption>${esc(p.caption)} <span>Фото: ${by.join(", ")}, <a href="${esc(p.page)}" target="_blank" rel="noopener">Вікісховище</a></span></figcaption>
         </figure>`;
     };

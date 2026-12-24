@@ -144,7 +144,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Елвіс помер раптово, у 42 роки, на вершині слави. Фанати не були готові до такого кінця, а реальні обставини — залежність від ліків, самотність — були надто сумними для образу короля.",
             "Теорія також дає відчуття надії: десь він живе спокійним життям, вільним від слави. Це романтична версія, яка приваблює більше, ніж реальність, і вона давно стала частиною культури, а не лише чуткою."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Elvis_burial_site.jpg/960px-Elvis_burial_site.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Elvis_burial_site.jpg",
+            "w": 960,
+            "h": 1280,
+            "caption": "Могила Елвіса Преслі в саду Грейсленда, Мемфіс.",
+            "author": "HAL333",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "tupac",
@@ -271,7 +281,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Тупак був символом цілого покоління і помер дуже молодим. Його творчість, повна передчуттів смерті, давала фанатам ідеальний матеріал для пошуку «підказок».",
             "Нерозкрите вбивство, конфлікти в індустрії, голограма на сцені і потік посмертних альбомів створювали відчуття, що Тупак не пішов остаточно. Для багатьох фанатів віра в те, що він живий, — спосіб зберегти зв'язок з кумиром."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tupac_Shakur_in_1995.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Tupac_Shakur_in_1995.jpg",
+            "w": 599,
+            "h": 800,
+            "caption": "Тупак Шакур, 1995 рік.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "morrison",
@@ -397,7 +416,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Моррісон сам говорив, що хоче зникнути, і навіть жартував, що може інсценувати смерть. Це робить версію про втечу правдоподібною для фанатів.",
             "Відсутність розтину, швидкий похорон і закрита труна — реальні факти, які дають ґрунт для сумнівів."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Jim_Morrison_-_Young_Lion_%281967%29_%281%29.jpg/960px-Jim_Morrison_-_Young_Lion_%281967%29_%281%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Jim_Morrison_-_Young_Lion_(1967)_(1).jpg",
+            "w": 960,
+            "h": 1248,
+            "caption": "Джим Моррісон, 1967 рік.",
+            "author": "Joel Brodsky, Distributed by Elektra Records",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "mj-alive",
@@ -519,7 +547,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Смерть ікони, особливо раптова, важко прийняти. Фанати шукають знаки, що він живий, бо це дає надію.",
             "Джексон був загадковою постаттю, і його життя часто здавалося неймовірним. Тому неймовірна історія про втечу здається для деяких можливою."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Michael_Jackson_Star.JPG/960px-Michael_Jackson_Star.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_Star.JPG",
+            "w": 960,
+            "h": 640,
+            "caption": "Квіти й свічки біля зірки Майкла Джексона на голлівудській Алеї слави.",
+            "author": "Taty2007",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+          }
         },
         {
           "id": "marilyn",
@@ -645,7 +683,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Монро була символом епохи, а її зв'язки з Кеннеді — частиною легенди. Смерть у 36 років на піку слави здається занадто трагічною, щоб бути випадковою.",
             "Неясні деталі смерті і знищені зразки — реальні факти, які роблять підозри зрозумілими."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/New_York_Mirror_Front_Page_of_August_6%2C_1962.jpeg/960px-New_York_Mirror_Front_Page_of_August_6%2C_1962.jpeg",
+            "page": "https://commons.wikimedia.org/wiki/File:New_York_Mirror_Front_Page_of_August_6,_1962.jpeg",
+            "w": 960,
+            "h": 1240,
+            "caption": "Перша шпальта New York Mirror від 6 серпня 1962 року з новиною про смерть Монро.",
+            "author": "New York Daily Mirror",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "cobain",
@@ -771,7 +818,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Кобейн був голосом покоління, і багато фанатів не хотіли визнати, що він сам обрав смерть. Версія про вбивство робить трагедію не його вибором.",
             "Конфліктні стосунки з Кортні Лав і її образ у медіа зробили її зручною мішенню для підозр."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/KurtCobainHouse.jpg/960px-KurtCobainHouse.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:KurtCobainHouse.jpg",
+            "w": 960,
+            "h": 643,
+            "caption": "Колишній будинок Курта Кобейна в Сіетлі.",
+            "author": "Etsy Ketsy",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+          }
         },
         {
           "id": "kaufman",
@@ -896,7 +953,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Кауфман сам будував кар'єру на розмитті межі між вигадкою і реальністю. Тому його смерть здавалася ще одним трюком.",
             "Він казав друзям, що хотів би інсценувати смерть, і це дає підстави для фанатів сподіватися."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Andy_Kaufman_1979.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Andy_Kaufman_1979.jpg",
+            "w": 698,
+            "h": 920,
+            "caption": "Енді Кауфман у ролі Латки, 1979 рік.",
+            "author": "ABC",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -1030,7 +1096,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Наприкінці 1960-х «Бітлз» змінилися: інший стиль, інша музика, вуса, менше публічних виступів. Для фанатів, які пам'ятали «бітломанію», ця зміна була настільки радикальною, що «підміна» здавалася логічним поясненням.",
             "Крім того, пошук підказок — захоплива гра. Платівки, обкладинки, тексти пісень давали нескінченний матеріал, а відчуття «я знайшов приховане послання» викликає справжній азарт."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Paul_McCartney_in_1966_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Paul_McCartney_in_1966_(cropped).jpg",
+            "w": 327,
+            "h": 451,
+            "caption": "Пол Маккартні, 1966 рік — той самий, коли він нібито загинув.",
+            "author": "WCFL/ Chicago Federation of Labor",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "avril",
@@ -1152,7 +1227,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Люди змінюються, а зірки — особливо, бо їхній образ створюють стилісти. Порівнюючи фото з різних років, легко знайти «відмінності».",
             "Деякі люди вірять теоріям напівжартома, бо це цікаво і створює спільноту навколо загадки."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Glaston2024_2806_300624_%28129_of_173%29_%28cropped%29.jpg/960px-Glaston2024_2806_300624_%28129_of_173%29_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Glaston2024_2806_300624_(129_of_173)_(cropped).jpg",
+            "w": 960,
+            "h": 1280,
+            "caption": "Аврил Лавін на фестивалі Гластонбері, 2024 рік.",
+            "author": "Raph_PH",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         }
       ]
     },
@@ -1298,7 +1383,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Кубрик був майстром ілюзії, а його фільми повні символів і деталей, які викликають бажання шукати приховані сенси. Людям подобається вірити, що великий митець зашифрував таємницю у своїй творчості.",
             "Теорія також дає «пояснення» скептикам висадки: якщо фальсифікацію неможливо було зробити, хтось мусив її зробити — і найкращий кандидат — геній кіно. Але цей аргумент працює лише для тих, хто вже переконаний, що висадки не було."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Zeiss_Planar_50mm_F0.7_lens_attached_to_camera..jpg/960px-Zeiss_Planar_50mm_F0.7_lens_attached_to_camera..jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Zeiss_Planar_50mm_F0.7_lens_attached_to_camera..jpg",
+            "w": 960,
+            "h": 1440,
+            "caption": "Об'єктив Zeiss Planar 50mm f/0.7 — один із тих, якими знімав Кубрик.",
+            "author": "Gbentinck",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "simpsons",
@@ -1424,7 +1519,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Збіги вражають, особливо коли вони точні. Ідея, що сценаристи «знають майбутнє», дає цікавий сюжет для соцмереж.",
             "Деякі вважають, що еліти планують події і натякають на них у масовій культурі. «Сімпсони» стають «доказом» цього."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/MattGroening-byPhilipRomano.jpg/960px-MattGroening-byPhilipRomano.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:MattGroening-byPhilipRomano.jpg",
+            "w": 960,
+            "h": 1443,
+            "caption": "Метт Ґрейнінг, творець «Сімпсонів», 2024 рік.",
+            "author": "PhilipRomanoPhoto",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+          }
         },
         {
           "id": "backmasking",
@@ -1542,7 +1647,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Рок-музика в 1980-х асоціювалася з бунтом і небезпекою для молоді. Батькам і проповідникам хотілося знайти пояснення, чому діти змінюються.",
             "Програвання платівок навпаки — це ефектне шоу, і коли людям підказують слова, вони справді їх «чують»."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Judas_Priest_-_Wacken_Open_Air_2018_01.jpg/960px-Judas_Priest_-_Wacken_Open_Air_2018_01.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Judas_Priest_-_Wacken_Open_Air_2018_01.jpg",
+            "w": 960,
+            "h": 644,
+            "caption": "Гурт Judas Priest на фестивалі Wacken Open Air, 2018 рік.",
+            "author": "Frank Schwichtenberg",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "mona-lisa",
@@ -1671,7 +1786,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Леонардо да Вінчі був генієм, який писав дзеркальним почерком, винаходив машини і вивчав анатомію. Ідея, що він ховав шифри, здається логічною.",
             "Роман «Код да Вінчі» популяризував пошук прихованих символів у мистецтві і зробив його розвагою для мільйонів."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/960px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+            "w": 960,
+            "h": 1431,
+            "caption": "«Мона Ліза» Леонардо да Вінчі.",
+            "author": "Leonardo da Vinci",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -1808,7 +1932,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Дві раптові смерті батька і сина в молодому віці виглядають як фатальна закономірність. Людям легше повірити в прокляття, ніж у випадковість.",
             "Брюс Лі був легендою з образом майже надлюдини. Його раптова смерть здавалася неможливою без таємниці."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg/960px-Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Bruce_Lee_as_Chen_Zhen_(4x5_cropped).jpg",
+            "w": 960,
+            "h": 1198,
+            "caption": "Брюс Лі в ролі Чень Чженя.",
+            "author": "National General Pictures",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "keanu-immortal",
@@ -1926,7 +2059,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Жартівливі теорії поширюються, бо їх цікаво повторювати. Дехто вірить у них напівсерйозно, бо фото здаються переконливими.",
             "Образ Кіану як доброї і загадкової людини робить «безсмертя» частиною його легенди."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Portrait_de_Paul_Mounet_By_Louis-Maurice_Boutet_de_Montvel.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Portrait_de_Paul_Mounet_By_Louis-Maurice_Boutet_de_Montvel.jpg",
+            "w": 932,
+            "h": 1536,
+            "caption": "Портрет французького актора Поля Муне — «попереднього життя» Кіану Рівза.",
+            "author": "Louis-Maurice Boutet de Monvel",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "disney-frozen",
@@ -2052,7 +2194,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Дісней був футуристом і мріяв про місто майбутнього EPCOT. Ідея, що він хотів дочекатися майбутнього, здається логічною.",
             "Приватний похорон і відсутність публічної церемонії дали простір для фантазій."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Walt_Disney_1946_%28cropped2%29.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:Walt_Disney_1946_(cropped2).JPG",
+            "w": 450,
+            "h": 600,
+            "caption": "Волт Дісней, 1946 рік.",
+            "author": "Boy Scouts of America",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -2185,7 +2336,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Переслідування Леннона владою — задокументований факт. Логічно припустити, що влада могла піти далі.",
             "Вбивство ікони миру здається занадто безглуздим для випадковості. Теорія змови надає йому значення."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Dakotanewyork.jpg/960px-Dakotanewyork.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Dakotanewyork.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Будинок «Дакота» в Нью-Йорку, де жив Джон Леннон і біля якого його вбили.",
+            "author": "Andrevruas",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "hemingway-fbi",
@@ -2307,7 +2468,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Це підтверджена історія: ФБР справді стежило за Гемінгвеєм, а його страхи вважали симптомом хвороби. Вона показує, як реальне стеження може змішуватися з параноєю.",
             "Історія Гемінгвея нагадує, що не всі «параноїдальні» скарги безпідставні, і що влада може стежити за відомими людьми."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/ErnestHemingway.jpg/960px-ErnestHemingway.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg",
+            "w": 960,
+            "h": 1199,
+            "caption": "Ернест Гемінгвей позує для обкладинки книжки.",
+            "author": "Lloyd Arnold",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "marley-cia",
@@ -2429,7 +2599,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "ЦРУ справді втручалося в політику країн Карибського басейну, і на Марлі справді було скоєно замах. Тому версія про отруєння здається правдоподібною.",
             "Смерть у 36 років від хвороби, яка зазвичай лікується, здається несправедливою. Пояснення через змову робить її осмисленішою."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Bob_Marley_circa_1976_%28cropped%29.jpg/960px-Bob_Marley_circa_1976_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_circa_1976_(cropped).jpg",
+            "w": 960,
+            "h": 1280,
+            "caption": "Боб Марлі, близько 1976 року.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -2546,7 +2725,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Моторошні міські легенди про класичні фільми поширюються, бо поєднують знайоме з таємним. Люди люблять шукати приховані деталі в улюблених фільмах.",
             "Погана якість старих копій дійсно робила фігуру незрозумілою, тож легенда мала реальну основу."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wizard_of_oz_movie_poster.jpg/960px-Wizard_of_oz_movie_poster.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Wizard_of_oz_movie_poster.jpg",
+            "w": 960,
+            "h": 1436,
+            "caption": "Афіша фільму «Чарівник країни Оз».",
+            "author": "MGM",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "three-men-ghost",
@@ -2778,7 +2966,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Схожість на фото дійсно вражає, а образ Кейджа ексцентричний. Це робить жарт смішним і привабливим.",
             "Мало хто вірить у це всерйоз, але мем живе як частина інтернет-фольклору."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg/960px-Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg",
+            "w": 960,
+            "h": 1280,
+            "caption": "Ніколас Кейдж на Los Angeles Comic Con, 2026 рік.",
+            "author": "Kevin Paul",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+          }
         },
         {
           "id": "stevie-sees",
@@ -2900,7 +3098,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Вандер настільки впевнено поводиться, що людям важко повірити в його сліпоту. Вони не знають, як незрячі люди орієнтуються.",
             "Жарти відомих людей і вірусні відео підживлюють чутку, роблячи її частиною поп-культури."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/SWonderBSTHyde060719-72_%28cropped%29.jpg/960px-SWonderBSTHyde060719-72_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:SWonderBSTHyde060719-72_(cropped).jpg",
+            "w": 960,
+            "h": 1279,
+            "caption": "Стіві Вандер на концерті в Гайд-парку, Лондон, 2019 рік.",
+            "author": "Raph_PH",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         }
       ]
     }

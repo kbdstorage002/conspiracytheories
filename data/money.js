@@ -148,7 +148,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Гроші й банки — складна тема, яку більшість людей не розуміє в деталях. Коли кризи руйнують заощадження, а банкіри отримують допомогу, легко повірити, що все це навмисний план.",
             "Також теорія має реальне історичне коріння: таємна зустріч на острові Джекіл справді була, і банкіри справді брали участь у створенні системи. Коли частина історії правдива, решту легше прийняти на віру."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/960px-Eccles_Building_%2826088200676%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+            "w": 960,
+            "h": 653,
+            "caption": "Будівля Екклса — штаб-квартира Федеральної резервної системи у Вашингтоні.",
+            "author": "Federalreserve",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "libor",
@@ -278,7 +287,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія підтверджена листуванням, визнаннями і штрафами. Вона показує, як великі банки можуть маніпулювати системою, на яку покладається весь світ.",
             "Скандал посилив недовіру до фінансової системи після кризи 2008 року."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Londres_353..jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Londres_353..jpg",
+            "w": 922,
+            "h": 692,
+            "caption": "Лондонське Сіті.",
+            "author": "Simdaperce",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "crisis-2008",
@@ -408,7 +427,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Банкіри отримали допомогу і бонуси, а звичайні люди втратили житло і роботу. Ця несправедливість робить версію про змову привабливою.",
             "Деякі учасники ринку справді заробили на кризі, і це виглядає як доказ того, що хтось знав заздалегідь."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Lehman_Brothers_Times_Square_by_David_Shankbone.jpg/960px-Lehman_Brothers_Times_Square_by_David_Shankbone.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Lehman_Brothers_Times_Square_by_David_Shankbone.jpg",
+            "w": 960,
+            "h": 1280,
+            "caption": "Штаб-квартира Lehman Brothers у Нью-Йорку.",
+            "author": "David Shankbone",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
         },
         {
           "id": "petrodollar",
@@ -530,7 +559,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Таємні угоди справді існували, і їх розкрили лише через десятиліття. Тому теорія частково правдива.",
             "Ідея, що долар тримається на нафті, проста і зрозуміла, тому її легко прийняти без перевірки."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/King_Faisal_bin_Abdulaziz_%28cropped%29%28b%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:King_Faisal_bin_Abdulaziz_(cropped)(b).jpg",
+            "w": 731,
+            "h": 945,
+            "caption": "Король Саудівської Аравії Фейсал.",
+            "author": "Louis Fabian Bachrach Jr.",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "blackrock",
@@ -656,7 +694,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "BlackRock справді має величезний вплив, і це реальна тема для дискусій. Теорія частково правдива щодо концентрації влади.",
             "Складність фінансів і масштаби компанії роблять її зручною мішенню для теорій про «таємних господарів»."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/50_Hudson_Yards.png/960px-50_Hudson_Yards.png",
+            "page": "https://commons.wikimedia.org/wiki/File:50_Hudson_Yards.png",
+            "w": 960,
+            "h": 1280,
+            "caption": "Хмарочос 50 Hudson Yards у Нью-Йорку, де розташована штаб-квартира BlackRock.",
+            "author": "Dazzling4",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "cum-ex",
@@ -778,7 +826,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія підтверджена розслідуваннями і судами. Вона показує, як фінансова еліта може роками обкрадати державу.",
             "Довгий час схему вважали легальною лазівкою, і це посилює враження, що законодавство служить багатим."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Frankfurt_am_Main%2C_Central_business_district_%282024%29.jpg/960px-Frankfurt_am_Main%2C_Central_business_district_%282024%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Central_business_district_(2024).jpg",
+            "w": 960,
+            "h": 540,
+            "caption": "Банківський квартал Франкфурта-на-Майні, 2024 рік.",
+            "author": "Dr. Thomas Liptak",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "panama-papers",
@@ -907,7 +965,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія підтверджена мільйонами документів. Вона показала, як багаті і влада можуть приховувати статки.",
             "Розслідування стало прикладом сили журналістської співпраці."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Mossack_Fonseca_HQ.JPG/960px-Mossack_Fonseca_HQ.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:Mossack_Fonseca_HQ.JPG",
+            "w": 960,
+            "h": 540,
+            "caption": "Штаб-квартира юридичної фірми Mossack Fonseca.",
+            "author": "Valenciano",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         }
       ]
     },
@@ -1040,7 +1108,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Таємниця рецепта — частина бренду, і компанія сама підтримує легенду. Тому люди вірять, що там є щось особливе.",
             "Історія з кокаїном реальна і робить легенду ще цікавішою."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/World_of_Coca_Cola_2015-04-09.jpg/960px-World_of_Coca_Cola_2015-04-09.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:World_of_Coca_Cola_2015-04-09.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Музей World of Coca-Cola в Атланті.",
+            "author": "Marco Correa",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "dieselgate",
@@ -1170,7 +1248,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія повністю підтверджена: компанія визнала провину. Вона показує, як корпорації можуть обманювати регуляторів і споживачів.",
             "Скандал підірвав довіру до автовиробників і їхніх екологічних заяв."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/VW_Golf_TDI_Clean_Diesel_WAS_2010_8983.JPG/960px-VW_Golf_TDI_Clean_Diesel_WAS_2010_8983.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:VW_Golf_TDI_Clean_Diesel_WAS_2010_8983.JPG",
+            "w": 960,
+            "h": 553,
+            "caption": "Volkswagen Golf TDI «Clean Diesel» на автосалоні у Вашингтоні, 2010 рік.",
+            "author": "Mariordo (Mario Roberto Duran Ortiz)",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "enron",
@@ -1303,7 +1391,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія підтверджена судами і розслідуваннями. Вона стала символом корпоративної жадібності.",
             "Історія Enron показує, як «інноваційна» компанія може бути шахрайством, і як аудитори можуть закривати очі."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/1400SmithDowntown.jpg/960px-1400SmithDowntown.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:1400SmithDowntown.jpg",
+            "w": 960,
+            "h": 1280,
+            "caption": "Хмарочос 1400 Smith Street у Г'юстоні — колишня штаб-квартира Enron.",
+            "author": "Dewliter",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "wirecard",
@@ -1436,7 +1534,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія повністю підтверджена. Вона показує, як великі компанії можуть обманювати регуляторів і інвесторів роками.",
             "Скандал підірвав довіру до німецького фінансового нагляду і аудиторів."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/960px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Wirecard_headquarters,_Aschheim_(49556187461).jpg",
+            "w": 960,
+            "h": 850,
+            "caption": "Штаб-квартира Wirecard в Ашгаймі біля Мюнхена.",
+            "author": "Leo Molatore",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+          }
         },
         {
           "id": "theranos",
@@ -1570,7 +1678,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія підтверджена судом. Вона показує, як харизма і зв'язки можуть приховати шахрайство.",
             "Історія надихнула книжку Керрейру «Погана кров» і серіал The Dropout, що зробило її відомою."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Elizabeth_Holmes_2014_%28cropped_2%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Holmes_2014_(cropped_2).jpg",
+            "w": 593,
+            "h": 791,
+            "caption": "Елізабет Голмс, засновниця Theranos, 2014 рік.",
+            "author": "Max Morse / TechCrunch",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         }
       ]
     },
@@ -1698,7 +1816,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Обмежений доступ і відсутність повного аудиту створюють простір для сумнівів. Якщо золото є, чому не показати його?",
             "Недовіра до уряду і фінансових інституцій посилює підозри."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/U.S._Bullion_Depository-adjust2.jpg/960px-U.S._Bullion_Depository-adjust2.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:U.S._Bullion_Depository-adjust2.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Сховище золота у Форт-Ноксі.",
+            "author": "Cliff",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "gold-manipulation",
@@ -1824,7 +1952,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Маніпуляції підтверджені судами і штрафами, тому теорія частково правдива. Вона показує, як великі банки можуть зловживати ринками.",
             "Віра в золото як «справжні гроші» підживлює ідеї про змову проти нього."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Gold_bullion_2.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Gold_bullion_2.jpg",
+            "w": 912,
+            "h": 684,
+            "caption": "Золотий злиток вагою 12,5 кг.",
+            "author": "Szaaman",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "gold-1933",
@@ -1946,7 +2083,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія — історичний факт. Тому страх перед повторенням конфіскації має реальну основу.",
             "Прихильники золота як захисту від інфляції часто згадують цю історію як попередження."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/NNC-US-1907-G%2420-Saint_Gaudens_%28Arabic%29.jpg/960px-NNC-US-1907-G%2420-Saint_Gaudens_%28Arabic%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:NNC-US-1907-G$20-Saint_Gaudens_(Arabic).jpg",
+            "w": 960,
+            "h": 489,
+            "caption": "Золота монета у 20 доларів, 1907 рік.",
+            "author": "National Numismatic Collection, Jaclyn Nash",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -2084,7 +2230,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Біткоїн з'явився під час фінансової кризи 2008 року як альтернатива банкам і державам. Ідея, що за ним можуть стояти саме ті, від кого він мав захищати, звучить як іронічний сюжет — і тому приваблює.",
             "Анонімність Сатоші залишає вакуум, який людям хочеться заповнити. Що довше таємниця не розгадана, то більше версій з'являється, і спецслужби — найлогічніший кандидат для тих, хто вважає, що такий проєкт не міг створити одинак."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Bust_of_Satoshi_Nakamoto_in_Budapest.jpg/960px-Bust_of_Satoshi_Nakamoto_in_Budapest.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Bust_of_Satoshi_Nakamoto_in_Budapest.jpg",
+            "w": 960,
+            "h": 1280,
+            "caption": "Бюст Сатоші Накамото в Будапешті.",
+            "author": "Fekist",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "cbdc",
@@ -2206,7 +2362,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ризики приватності реальні, і їх обговорюють навіть центробанки. Досвід Китаю показує, як держава може використовувати технології для контролю.",
             "Недовіра до урядів і банків посилює побоювання, що цифрові гроші стануть інструментом стеження."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Digital_RMB_sign_Hangzhou.jpg/960px-Digital_RMB_sign_Hangzhou.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Digital_RMB_sign_Hangzhou.jpg",
+            "w": 960,
+            "h": 558,
+            "caption": "Реклама цифрового юаня в метро Ханчжоу.",
+            "author": "NateNate60",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "ftx",
@@ -2332,7 +2498,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця історія повністю підтверджена судом. Вона показує, як у нерегульованій індустрії гроші клієнтів можуть зникнути за кілька днів.",
             "Скандал посилив вимоги до регулювання криптобірж у США і ЄС."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Sam_Bankman-Fried_%28cropped%29.png/960px-Sam_Bankman-Fried_%28cropped%29.png",
+            "page": "https://commons.wikimedia.org/wiki/File:Sam_Bankman-Fried_(cropped).png",
+            "w": 960,
+            "h": 1279,
+            "caption": "Сем Бенкман-Фрід, засновник FTX, 2021 рік.",
+            "author": "Cointelegraph",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+          }
         }
       ]
     },
@@ -2465,7 +2641,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія підтверджена історією і документами. Вона показує, як маркетинг і монополія можуть створити цінність.",
             "Падіння цін через лабораторні діаманти підтверджує, що природна «рідкісність» була перебільшена."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/HPHTdiamonds2.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:HPHTdiamonds2.JPG",
+            "w": 526,
+            "h": 292,
+            "caption": "Штучно вирощені алмази.",
+            "author": "Materialscientist",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "bread-cartel",
@@ -2587,7 +2772,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія підтверджена зізнаннями і штрафами. Вона показує, як змова може роками впливати на базові продукти.",
             "Зростання цін на продукти посилює недовіру до великих мереж."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Loblaws_Dundas_West_Store%2C_April_27_2026_%2804%29.jpg/960px-Loblaws_Dundas_West_Store%2C_April_27_2026_%2804%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Loblaws_Dundas_West_Store,_April_27_2026_(04).jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Супермаркет Loblaws у Торонто.",
+            "author": "Dillan Payne",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "lysine-cartel",
@@ -2712,7 +2907,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія повністю підтверджена записами і вироками. Вона показує, як великі компанії таємно домовляються про ціни.",
             "Фільм з Меттом Деймоном зробив історію відомою широкій аудиторії."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Mark_Whitacre_%28crop%29.jpg/960px-Mark_Whitacre_%28crop%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Mark_Whitacre_(crop).jpg",
+            "w": 960,
+            "h": 1272,
+            "caption": "Марк Вітакер, інформатор ФБР у справі лізинового картелю.",
+            "author": "Jacob Willis",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         }
       ]
     }

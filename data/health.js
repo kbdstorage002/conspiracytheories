@@ -140,7 +140,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Рак лякає, і стандартне лікування часто болісне й не гарантує результату. Історія про прості, природні й приховані ліки дає надію і відчуття контролю там, де людина почувається безсилою.",
             "Підсилює віру і реальна поведінка фармацевтичних компаній: скандали з прихованими побічними ефектами, захмарні ціни, агресивний маркетинг. Коли довіра до індустрії підірвана, ідея, що вона приховує і ліки, вже не здається неймовірною."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/WPA_quack_poster.jpg/960px-WPA_quack_poster.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:WPA_quack_poster.jpg",
+            "w": 960,
+            "h": 1235,
+            "caption": "Американський плакат, що застерігає хворих на рак від шарлатанів.",
+            "author": "Max Plattner",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "tuskegee",
@@ -275,7 +284,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Тут немає питання віри — це доведений факт. Але Таскіґі пояснює, чому інші теорії змови в медицині звучать переконливо для певних громад. Коли держава вже одного разу свідомо обманювала і не лікувала людей, недовіра до неї стає раціональною реакцією, а не параноєю.",
             "Таскіґі став аргументом, який використовують і там, де він не стосується справи, — наприклад, проти вакцин. Важливо пам'ятати обидві речі: злочин був реальним, а сучасні вакцини проходять значно суворіший контроль, ніж медицина 1930-х."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Tuskegee-syphilis-study_doctor-injecting-subject.jpg/960px-Tuskegee-syphilis-study_doctor-injecting-subject.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Tuskegee-syphilis-study_doctor-injecting-subject.jpg",
+            "w": 960,
+            "h": 692,
+            "caption": "Лікар бере кров в учасника Таскігізького дослідження.",
+            "author": "National Archives Atlanta, GA (U.S. government)",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "opioids",
@@ -413,7 +431,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія підтверджена: компанія визнала провину, а внутрішні документи показали, що вона знала про ризики. Тому її часто наводять як доказ, що фармацевтичні компанії здатні на змову.",
             "Але важливо розрізняти доведені зловживання конкретної компанії і загальні твердження, що всі ліки чи вакцини — обман. Справа Purdue показує, що такі зловживання можна викрити і покарати."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/2024.04_Stamford-099.jpg/960px-2024.04_Stamford-099.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:2024.04_Stamford-099.jpg",
+            "w": 960,
+            "h": 540,
+            "caption": "Будівля Purdue Pharma у Стемфорді, 2024 рік.",
+            "author": "WikileaksIntern",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          }
         },
         {
           "id": "chemo-kills",
@@ -535,7 +563,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Хіміотерапія справді важка, і люди бачать, як страждають близькі. Ідея, що природні методи можуть допомогти без страждань, дуже приваблива.",
             "Недовіра до фармацевтичних компаній має реальні підстави, як справа Purdue. Це робить переконливими твердження, що лікування нав'язують заради прибутку."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Sidney_Farber_nci-vol-1926-300.jpg/960px-Sidney_Farber_nci-vol-1926-300.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Sidney_Farber_nci-vol-1926-300.jpg",
+            "w": 960,
+            "h": 1440,
+            "caption": "Сідні Фарбер, один із засновників хіміотерапії.",
+            "author": "автор невідомий, National Cancer Institute",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -664,7 +701,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія підтверджена документами. Вона показує, як індустрія може впливати на науку, і тому має реальне значення для розуміння сучасних дієтичних порад.",
             "Водночас її іноді використовують, щоб відкинути всю дієтологію. Але сама історія показує, що наука здатна виявити і виправити такі впливи."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/John_Yudkin.jpg/960px-John_Yudkin.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:John_Yudkin.jpg",
+            "w": 960,
+            "h": 1231,
+            "caption": "Джон Юдкін, фізіолог, який попереджав про шкоду цукру.",
+            "author": "Joanna Spence (1934–1992), British photographer",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+          }
         },
         {
           "id": "fluoride",
@@ -798,7 +845,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Фторування — це щось, що держава робить з водою, яку п'ють усі, без індивідуальної згоди. Для людей, які цінують особисту свободу або не довіряють владі, це вже достатня причина для підозри.",
             "Теорію також підтримують реальні наукові питання. Коли офіційні органи визнають, що високі дози фтору можуть впливати на розвиток мозку, частина людей сприймає це як підтвердження «змови», не помічаючи різниці між концентраціями."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Sodium_fluoride_tablets.jpg/960px-Sodium_fluoride_tablets.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Sodium_fluoride_tablets.jpg",
+            "w": 960,
+            "h": 623,
+            "caption": "Таблетки фториду натрію для захисту від карієсу.",
+            "author": "Mysid",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "gmo",
@@ -928,7 +984,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ідея зміни генів звучить неприродно і лякає. Вона пов'язується з образами франкенштейнівської науки, хоча людство змінює рослини селекцією тисячоліттями.",
             "Monsanto мала погану репутацію через агресивні практики і токсичні продукти минулого, як Агент «Орандж» і ПХБ. Недовіра до компанії переноситься на всю технологію."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Golden_Rice.jpg/960px-Golden_Rice.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Golden_Rice.jpg",
+            "w": 960,
+            "h": 638,
+            "caption": "«Золотий рис» поряд зі звичайним білим.",
+            "author": "International Rice Research Institute (IRRI)",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         },
         {
           "id": "tobacco",
@@ -1070,7 +1136,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Це підтверджена змова, яку довели суди і внутрішні документи. Вона стала класичним прикладом того, як індустрія може свідомо обманювати публіку заради прибутку.",
             "Тактику тютюнової індустрії пізніше використовували інші галузі, від свинцю до викопного палива. Тому розуміння цієї історії допомагає розпізнавати схожі кампанії сьогодні."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/A_Frank_Statement.png",
+            "page": "https://commons.wikimedia.org/wiki/File:A_Frank_Statement.png",
+            "w": 815,
+            "h": 1056,
+            "caption": "«Відверта заява» — реклама тютюнових компаній у відповідь на дані про рак.",
+            "author": "Tobacco Industry Research Committee",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "sunscreen-cancer",
@@ -1196,7 +1271,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Історії про відкликання продуктів і проникнення речовин у кров звучать тривожно, і люди узагальнюють їх на всі креми. Недовіра до хімічної промисловості підсилює ці страхи.",
             "Теорія також резонує з ідеєю «природного» способу життя: сонце природне, а креми — штучні. Але ультрафіолет є доведеним канцерогеном, і природність не означає безпеку."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Sunscreen_on_back_under_normal_and_UV_light.jpg/960px-Sunscreen_on_back_under_normal_and_UV_light.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Sunscreen_on_back_under_normal_and_UV_light.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Сонцезахисний крем на спині у звичайному й ультрафіолетовому світлі.",
+            "author": "Andrew Steele",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          }
         },
         {
           "id": "aspartame",
@@ -1318,7 +1403,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Історія схвалення аспартаму справді містить підозрілі обставини, і участь відомих політиків посилює недовіру. Коли процес видається нечесним, легко повірити в приховану шкоду.",
             "Рішення МАІР 2023 року багато медіа подали як «ВООЗ визнала аспартам канцерогеном», не пояснюючи різниці між класифікацією і оцінкою ризику."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/No-Calorie-Sweetener-Packets.jpg/960px-No-Calorie-Sweetener-Packets.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:No-Calorie-Sweetener-Packets.jpg",
+            "w": 960,
+            "h": 379,
+            "caption": "Пакетики з низькокалорійними підсолоджувачами.",
+            "author": "Evan-Amos",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "fluoride-nazi",
@@ -1440,7 +1534,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Асоціація з нацистами робить будь-яку практику жахливою. Якщо фторування нібито винайшли нацисти, його легше відкинути без розгляду доказів.",
             "Фторування — масове втручання, на яке окрема людина не дає згоди. Це створює відчуття контролю, і міф про «покірність» резонує з цим страхом."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Wasserhahn.jpg/960px-Wasserhahn.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Wasserhahn.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Водопровідний кран.",
+            "author": "Matthew Bowden",
+            "license": "вільне використання із зазначенням автора"
+          }
         }
       ]
     },
@@ -1586,7 +1689,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Для батьків, у дитини яких діагностували аутизм, природно шукати причину — і вакцина, зроблена незадовго до перших ознак, здається очевидною відповіддю. Наукова відповідь «значною мірою генетика і розвиток мозку» не дає того, що потрібно в такий момент: когось, хто винен, і способу це виправити.",
             "Свою роль грає й успіх самих вакцин: більшість батьків ніколи не бачили, як діти помирають від кору чи дифтерії. Ризик хвороби став абстрактним, а будь-який страх щодо щеплення — конкретним. До цього додається недовіра до фармкомпаній, яку вони часто справді заслужили в інших історіях."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/MMR_vaccine.jpg/960px-MMR_vaccine.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:MMR_vaccine.jpg",
+            "w": 960,
+            "h": 1310,
+            "caption": "Вакцина проти кору, паротиту й краснухи.",
+            "author": "Whispyhistory",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "vaccine-chips",
@@ -1704,7 +1817,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Технології стеження справді існують і розвиваються: смартфони відстежують наше розташування, а уряди і компанії збирають дані. Страх, що наступним кроком буде чип у тілі, має психологічні підстави.",
             "Гейтс став символом глобальної влади мільярдерів. Його фонд справді фінансує вакцинацію по всьому світу, і для людей, які не довіряють елітам, це підозріло."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/RFID_-_Tag_laverie_avec_EPC_imprim%C3%A9.png",
+            "page": "https://commons.wikimedia.org/wiki/File:RFID_-_Tag_laverie_avec_EPC_imprim%C3%A9.png",
+            "w": 856,
+            "h": 315,
+            "caption": "RFID-мітка для пралень: пасивному чипу потрібна антена, більша за нього самого.",
+            "author": "Nicolas Eynaud",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+          }
         },
         {
           "id": "mrna-dna",
@@ -1826,7 +1949,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Слово «генетична» вакцина звучить так, ніби вона працює з генами людини. Без знання біології клітини легко повірити, що мРНК змінює ДНК.",
             "Вакцини розробили за рекордно короткий час, і це викликало підозри. Але дослідження мРНК тривали десятиліттями, а швидкість забезпечили фінансування і паралельні етапи випробувань."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Katalin_Karik%C3%B3_by_Christopher_Michel_in_2024_02.jpg/960px-Katalin_Karik%C3%B3_by_Christopher_Michel_in_2024_02.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Katalin_Karik%C3%B3_by_Christopher_Michel_in_2024_02.jpg",
+            "w": 960,
+            "h": 1440,
+            "caption": "Каталін Каріко, лавреатка Нобелівської премії за дослідження мРНК.",
+            "author": "Cmichel67",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "cia-fake-vaccination",
@@ -1951,7 +2084,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця історія — доведений факт, і вона дала реальну основу для недовіри до вакцинації в Пакистані. Коли уряд справді використав щеплення як прикриття, підозри інших людей стають зрозумілими.",
             "Але це не означає, що вакцини самі по собі небезпечні. Шкода від операції полягала в підриві довіри, а не в самих щепленнях."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Osama_bin_Laden_compound1.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Osama_bin_Laden_compound1.jpg",
+            "w": 631,
+            "h": 406,
+            "caption": "Будинок бен Ладена в Абботтабаді.",
+            "author": "Sajjad Ali Qureshi",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+          }
         }
       ]
     },
@@ -2092,7 +2235,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Розташування спалаху в місті з лабораторією, яка працювала саме з такими вірусами, — збіг, який важко ігнорувати. Закритість Китаю посилює підозри.",
             "Спершу версію витоку відкидали як конспірологію, а пізніше визнали серйозною. Це підірвало довіру до науковців і медіа, які поспішили з висновками."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Wuhan_Institute_of_Virology_main_entrance.jpg/960px-Wuhan_Institute_of_Virology_main_entrance.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Wuhan_Institute_of_Virology_main_entrance.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Головний вхід до Уханського інституту вірусології.",
+            "author": "Ureem2805",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "covid-fake",
@@ -2218,7 +2371,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Карантини, закриття бізнесу і обмеження свобод були болісними, і багато людей сумнівалися в їхній доцільності. Ідея, що пандемію вигадали, дає просте пояснення, чому їм доводилося терпіти ці обмеження.",
             "Для молодих і здорових людей хвороба часто була легкою, і вони не бачили тяжких випадків. Якщо особистий досвід не збігається з новинами, легко подумати, що новини брешуть."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Covid-19_SP_-_UTI_V._Nova_Cachoeirinha.jpg/960px-Covid-19_SP_-_UTI_V._Nova_Cachoeirinha.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Covid-19_SP_-_UTI_V._Nova_Cachoeirinha.jpg",
+            "w": 960,
+            "h": 641,
+            "caption": "Медики рятують важких пацієнтів із COVID-19, Сан-Паулу.",
+            "author": "Gustavo Basso",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "aids-cia",
@@ -2349,7 +2512,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Міф використовує реальну травму: історія медичних експериментів над чорношкірими і байдужість влади до епідемії, що вражала маргіналізовані групи. На такому ґрунті навіть відверта пропаганда здається правдоподібною.",
             "Його також підтримує культура: про «урядовий СНІД» співали популярні музиканти, і це закріплювало ідею в масовій свідомості. Знання про те, що сама теорія була операцією КДБ, поширене значно менше, ніж вона сама."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/HIV-budding-Color.jpg/960px-HIV-budding-Color.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:HIV-budding-Color.jpg",
+            "w": 960,
+            "h": 638,
+            "caption": "Вірус імунодефіциту людини (зелений) на клітині під електронним мікроскопом.",
+            "author": "C. Goldsmith, P. Feorino, E. L. Palmer, W. R. McManus / CDC",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "lyme-plum",
@@ -2479,7 +2651,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Лабораторія з таємничими дослідженнями поблизу місця, де вперше описали хворобу, виглядає підозріло. Справжні документи про військові дослідження кліщів посилюють цю версію.",
             "Хронічні симптоми, які деякі пацієнти пов'язують з хворобою Лайма, погано вивчені. Розчарування пацієнтів у медицині підживлює недовіру до офіційних пояснень."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Adult_deer_tick.jpg/960px-Adult_deer_tick.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Adult_deer_tick.jpg",
+            "w": 960,
+            "h": 1078,
+            "caption": "Оленячий кліщ — переносник хвороби Лайма.",
+            "author": "Scott Bauer",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "spanish-flu-vaccines",
@@ -2605,7 +2786,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Під час пандемії COVID-19 антивакцинатори шукали історичні аргументи проти нових вакцин. «Іспанка» давала драматичний приклад, якщо переінакшити її історію.",
             "Мало хто знає деталі історії медицини, і твердження про «експериментальні вакцини» 1918 року звучать правдоподібно. Їх неважко прийняти без перевірки."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Emergency_hospital_during_Influenza_epidemic%2C_Camp_Funston%2C_Kansas_-_NCP_1603.jpg/960px-Emergency_hospital_during_Influenza_epidemic%2C_Camp_Funston%2C_Kansas_-_NCP_1603.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Emergency_hospital_during_Influenza_epidemic,_Camp_Funston,_Kansas_-_NCP_1603.jpg",
+            "w": 960,
+            "h": 719,
+            "caption": "Тимчасовий шпиталь під час пандемії іспанки, Кемп-Фанстон, Канзас.",
+            "author": "Otis Historical Archives",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "ivermectin",
@@ -2735,7 +2925,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Івермектин — справді важливі ліки, які отримали Нобелівську премію і врятували мільйони людей. Дешевий, безпечний і перевірений препарат, що нібито працює проти нової хвороби, звучить як ідеальне рішення.",
             "Недовіра до фармацевтичних компаній і державних установ, посилена карантинами, зробила івермектин символом опору. Відмова лікарів призначати його здавалася підтвердженням змови."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Satoshi_%C5%8Cmura_5040-2015.jpg/960px-Satoshi_%C5%8Cmura_5040-2015.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Satoshi_%C5%8Cmura_5040-2015.jpg",
+            "w": 960,
+            "h": 960,
+            "caption": "Сатосі Омура, один із відкривачів івермектину, на врученні Нобелівської премії, 2015 рік.",
+            "author": "Bengt Nyman",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "morgellons",
@@ -2849,7 +3049,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Симптоми реальні і дуже неприємні: свербіж, рани, відчуття руху під шкірою. Людям, які страждають, важко прийняти, що причина може бути не в паразитах.",
             "Лікарі іноді ставляться до таких пацієнтів зневажливо, і це штовхає їх до спільнот, де їхні переконання підтримують."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Joni_Mitchell_2021_Kennedy_Center_Honors_%28cropped%29.jpg/960px-Joni_Mitchell_2021_Kennedy_Center_Honors_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Joni_Mitchell_2021_Kennedy_Center_Honors_(cropped).jpg",
+            "w": 960,
+            "h": 1279,
+            "caption": "Співачка Джоні Мітчелл, яка розповідала про свої моргелони, 2021 рік.",
+            "author": "Library of Congress Life",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          }
         }
       ]
     },
@@ -2984,7 +3194,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця історія — доведений факт. Вона нагадує, що компанії здатні приховувати шкоду, і що боротьба постраждалих може змінити закони.",
             "Історія радієвих дівчат також показує, як знання про ризики можуть ігноруватися, коли на кону прибуток."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/All_women_or_girls_using_radium_paint_with_no_protection_or_warnings_in_1922%2C_from-_USRadiumGirls-Argonne1%2Cca1922-23-150dpi_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:All_women_or_girls_using_radium_paint_with_no_protection_or_warnings_in_1922,_from-_USRadiumGirls-Argonne1,ca1922-23-150dpi_(cropped).jpg",
+            "w": 821,
+            "h": 650,
+            "caption": "Робітниці фабрики фарбують циферблати радієвою фарбою, 1922 рік.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "leaded-gasoline",
@@ -3113,7 +3332,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Це доведена історія: індустрія знала про токсичність свинцю, мала альтернативи, але обрала прибуток. Тому вона є одним з найкращих прикладів реальної корпоративної змови проти громадського здоров'я.",
             "Етилований бензин досі використовують у невеликій авіації, а свинець у старих трубах і фарбі залишається проблемою. Ця історія ще не завершена."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Gas_pump_lead_warning.jpg/960px-Gas_pump_lead_warning.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Gas_pump_lead_warning.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Попередження про свинець на старій бензоколонці, штат Вашингтон.",
+            "author": "Joe Mabel",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
         },
         {
           "id": "agent-orange",
@@ -3242,7 +3471,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Це підтверджена історія: уряд і компанії роками заперечували шкоду, хоча знали про токсичність. Ветерани боролися за визнання майже 20 років.",
             "Ця історія залишає глибоку недовіру до урядових заяв про безпеку хімікатів, особливо серед ветеранів."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/20130526234147%21US-Huey-helicopter-spraying-Agent-Orange-in-Vietnam_b.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:20130526234147!US-Huey-helicopter-spraying-Agent-Orange-in-Vietnam_b.jpg",
+            "w": 850,
+            "h": 579,
+            "caption": "Американський вертоліт розпилює дефоліант у В'єтнамі.",
+            "author": "US Army, Georgfotoart",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "camp-lejeune",
@@ -3363,7 +3601,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця історія — задокументований факт. Вона показує, як військові інституції можуть приховувати проблеми, щоб уникнути відповідальності.",
             "Довгі роки боротьби родин за правду посилили недовіру до уряду серед ветеранів і їхніх сімей."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/%27Masters_of_the_Iron_Horse%27_train_at_SR-10_131002-M-BW898-005.jpg/960px-%27Masters_of_the_Iron_Horse%27_train_at_SR-10_131002-M-BW898-005.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:%27Masters_of_the_Iron_Horse%27_train_at_SR-10_131002-M-BW898-005.jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Танк «Абрамс» на базі морської піхоти Кемп-Лежен, 2013 рік.",
+            "author": "Lance Cpl. Joey Mendez",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "pfas-teflon",
@@ -3499,7 +3746,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця історія підтверджена судами і документами. Вона стала прикладом, як великі компанії можуть десятиліттями приховувати токсичність своїх продуктів.",
             "Фільм «Темні води» з Марком Руффало розповів історію мільйонам глядачів і посилив недовіру до хімічної промисловості."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Aluminium_steelpan_met_teflon_van_Van_Nelle%2C_objectnr_90815.JPG/960px-Aluminium_steelpan_met_teflon_van_Van_Nelle%2C_objectnr_90815.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:Aluminium_steelpan_met_teflon_van_Van_Nelle,_objectnr_90815.JPG",
+            "w": 960,
+            "h": 643,
+            "caption": "Алюмінієвий ковшик з тефлоновим покриттям.",
+            "author": "Museum Rotterdam",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         }
       ]
     }

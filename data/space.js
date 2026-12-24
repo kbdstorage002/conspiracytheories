@@ -176,7 +176,16 @@ window.CATALOG.push({
             "Теорія з'явилася в 1970-х, коли довіра американців до влади була на дні: В'єтнам, «Пентагонські папери», Вотергейт. Якщо уряд брехав про війну і стежив за опонентами, чому б не збрехати і про Місяць? Цей контекст досі живить скептицизм.",
             "Друга причина — масштаб події. Висадка на Місяць здається настільки неймовірною, що її простіше «пояснити» обманом, ніж уявити реальну інженерію, яка за неї стояла. Фото та відео, які мають відповідати земній інтуїції про світло, тіні й рух, в умовах вакууму й низької гравітації виглядають «неправильно» — і саме це підживлює сумніви.",
             "Нарешті, з роками зростає відстань: більшість людей, що живуть сьогодні, не бачили висадок у прямому ефірі, а відсутність нових польотів понад пів століття робить «Аполлон» схожим на легенду."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Apollo_11_Lunar_Laser_Ranging_Experiment.jpg/960px-Apollo_11_Lunar_Laser_Ranging_Experiment.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_Lunar_Laser_Ranging_Experiment.jpg",
+            "w": 960,
+            "h": 970,
+            "caption": "Лазерний відбивач, який екіпаж «Аполлона-11» залишив на Місяці.",
+            "author": "NASA",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "dark-side-base",
@@ -307,7 +316,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Таємниче звучання назви «темний бік» і реальна недоступність зворотного боку для земних спостерігачів створюють ідеальне тло для фантазій. Люди природно уявляють, що невидиме приховує щось важливе.",
             "До того ж поп-культура постійно використовує образ місячних баз. Фільми, ігри й книжки роблять ідею звичною, і межа між вигадкою і «прихованою правдою» розмивається."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/ChangE-4_-_PCAM.png/960px-ChangE-4_-_PCAM.png",
+            "page": "https://commons.wikimedia.org/wiki/File:ChangE-4_-_PCAM.png",
+            "w": 960,
+            "h": 578,
+            "caption": "Апарат «Чан'е-4» на зворотному боці Місяця, знято місяцеходом «Юйту-2».",
+            "author": "CSNA/Siyu Zhang/ Kevin M. Gill",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         },
         {
           "id": "hollow-moon",
@@ -434,7 +453,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Місяць здається ідеально «підібраним»: він точно закриває Сонце під час затемнень і завжди повернутий до нас одним боком. Такі збіги легко сприйняти як ознаку задуму.",
             "Наукові пояснення — сейсмічні хвилі в сухих породах, моменти інерції — складні і нецікаві. Історія про штучний корабель звучить яскравіше і краще запам'ятовується."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/GRAIL.jpg/960px-GRAIL.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:GRAIL.jpg",
+            "w": 960,
+            "h": 540,
+            "caption": "Зонди GRAIL, що вивчали гравітацію Місяця. Малюнок NASA.",
+            "author": "NASA",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "apollo-20",
@@ -544,7 +572,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Справжня історія про скасовані «Аполлони» сама по собі сумна і загадкова: людство полетіло на Місяць і раптом перестало. Ідея, що польоти тривали таємно, заповнює цю незручну паузу.",
             "Відео створене вміло, а середній глядач не має ні часу, ні знань, щоб помітити ознаки монтажу. Емоційна історія про «прекрасну пілотку» запам'ятовується краще за технічні аргументи."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SaturnVcenter.JPG/960px-SaturnVcenter.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:SaturnVcenter.JPG",
+            "w": 960,
+            "h": 640,
+            "caption": "Невикористана ракета «Сатурн-5» у Космічному центрі Кеннеді.",
+            "author": "350z33",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         }
       ]
     },
@@ -693,7 +731,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Розвелл ідеально поєднує справжню таємницю і неправдиве офіційне пояснення. Коли людина дізнається, що армія таки збрехала про метеозонд, наступний крок здається логічним: якщо брехали тут, брехали і про решту.",
             "Крім того, Розвелл давно став брендом. Місто живе з туризму, щоліта проводить фестиваль НЛО, а фільми й серіали — від «Цілком таємно» до «Дня незалежності» — роками закріплювали образ «ангара з тілами». Історія, яку так часто бачиш на екрані, починає здаватися перевіреною."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Roswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg/960px-Roswell_Daily_Record._July_8%2C_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Roswell_Daily_Record._July_8,_1947._RAAF_Captures_Flying_Saucer_On_Ranch_in_Roswell_Region._Top_of_front_page.jpg",
+            "w": 960,
+            "h": 512,
+            "caption": "Шпальта Roswell Daily Record, 8 липня 1947 року.",
+            "author": "Roswell Daily Record",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "area51",
@@ -836,7 +883,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Зону 51 неможливо перевірити особисто: туди не пустять, а її таємниці справді існують. Коли влада роками заперечує існування бази, будь-яке пояснення ззовні виглядає не менш правдоподібним за офіційне.",
             "Масова культура зробила решту. «Цілком таємно», «День незалежності», «Індіана Джонс і королівство кришталевого черепа», комп'ютерні ігри — усі вони поселили прибульців саме тут. Для мільйонів людей «Зона 51» і «прибульці» стали майже синонімами, а реальні U-2 й F-117 ніхто не пам'ятає."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Groom_Lake_and_Papoose_Lake.jpg/960px-Groom_Lake_and_Papoose_Lake.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Groom_Lake_and_Papoose_Lake.jpg",
+            "w": 960,
+            "h": 542,
+            "caption": "Озера Грум і Папус у Неваді.",
+            "author": "Doc Searls from Santa Barbara, USA",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         },
         {
           "id": "ancient-aliens",
@@ -984,7 +1041,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Теорія приваблює відчуттям, що історія приховує щось величне. Вона перетворює туристичну подорож до пірамід на розгадку космічної таємниці, а формат «ми лише ставимо запитання» звільняє від потреби щось доводити.",
             "Ще одна причина — недооцінка давніх людей. Сучасна людина звикла до техніки і погано уявляє, що можна зробити з мідним долотом, мотузками й тисячами працівників за десятиліття. Те, що нам здається неможливим без машин, для давніх суспільств було звичайною, хоч і величезною працею."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Antropomorfi_detti_astronauti_%28b%29_-_R_1_-_Area_di_Zurla_-_Nadro_%28ph_Luca_Giarelli%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Antropomorfi_detti_astronauti_(b)_-_R_1_-_Area_di_Zurla_-_Nadro_(ph_Luca_Giarelli).jpg",
+            "w": 929,
+            "h": 768,
+            "caption": "«Астронавти» з Валь-Камоніки: наскельні малюнки, Італія.",
+            "author": "Luca Giarelli",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "ufo-pentagon",
@@ -1127,7 +1194,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія — рідкісний випадок, коли частина «змови» вже офіційно визнана. Таємна програма була, відео справжні, а Пентагон роками ухилявся від питань. Тож людям легко зробити наступний крок: якщо приховували це, приховують і решту.",
             "Свою роль відіграють і медіа: публічні слухання, документальні фільми та подкасти перетворили тему на серіал із новими сезонами. Кожне «скоро все розкриють» підтримує очікування — навіть якщо обіцяні докази так і не з'являються."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/2023_House_Oversight_and_Accountability_Hearing_on_UAP_%E2%80%93_Unidentified_Anomalous_Phenomena_%E2%80%93_Implications_on_National_Security%2C_Public_Safety%2C_and_Government_Transparency.webm/960px-thumbnail.webm.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:2023_House_Oversight_and_Accountability_Hearing_on_UAP_%E2%80%93_Unidentified_Anomalous_Phenomena_%E2%80%93_Implications_on_National_Security,_Public_Safety,_and_Government_Transparency.webm",
+            "w": 960,
+            "h": 540,
+            "caption": "Слухання про аномальні явища в Конгресі США, 2023 рік.",
+            "author": "GOP Oversight",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "majestic-12",
@@ -1244,7 +1320,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Американський уряд справді приховував чимало: від програм МК-Ультра до експериментів з радіацією. Тож ідея секретного комітету з прибульців здається продовженням реальних практик.",
             "Документи виглядали переконливо: гриф «TOP SECRET», підписи президентів, імена реальних людей. Для неспеціаліста важко помітити анахронізми у форматах, які викрили експерти."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Truman_initiating_Korean_involvement_GettyImages-615308236.jpg/960px-Truman_initiating_Korean_involvement_GettyImages-615308236.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Truman_initiating_Korean_involvement_GettyImages-615308236.jpg",
+            "w": 960,
+            "h": 1255,
+            "caption": "Президент Гаррі Трумен за робочим столом.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "black-knight",
@@ -1358,7 +1443,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Легенда складена з реальних фрагментів: є фото NASA, є заяви Тесли, є газетні статті. Кожен окремий факт правдивий, тож уся конструкція здається надійною, хоча зв'язки між фактами вигадані.",
             "Таємничий образ «вартового», що тисячоліттями спостерігає за Землею, підживлює і науково-фантастичну уяву, і віру в те, що люди не самотні у Всесвіті."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Black_Knight_Satellite_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Black_Knight_Satellite_(cropped).jpg",
+            "w": 755,
+            "h": 838,
+            "caption": "«Чорний лицар» — знімок місії STS-88, 1998 рік.",
+            "author": "NASA",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "abductions",
@@ -1489,7 +1583,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Переживання сонного паралічу надзвичайно реалістичні і страшні. Людина, яка його пережила, не може повірити, що все відбувалося в її голові. Пояснення через прибульців дає зрозумілий сюжет для незрозумілого досвіду.",
             "Спільноти людей, які пережили «викрадення», підтримують одне одного і підтверджують досвід. Це дає відчуття, що тебе розуміють, але водночас закріплює віру."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Walton%28reconstitution%29.png",
+            "page": "https://commons.wikimedia.org/wiki/File:Walton(reconstitution).png",
+            "w": 652,
+            "h": 482,
+            "caption": "Викрадення Тревіса Волтона в уяві художника.",
+            "author": "автор не вказаний",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -1650,7 +1753,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Рух пласкої Землі виріс на YouTube і в соцмережах, де алгоритми рекомендують усе більш радикальні відео. Для багатьох це не наукова позиція, а спосіб відчути себе тим, хто «прокинувся» і не вірить на слово елітам. Дослідження показують: прихильники пласкої Землі часто вірять і в інші теорії змови — для них це радше світогляд, ніж окрема ідея.",
             "Привабливість у тому, що аргумент «я бачу пласкість власними очима» дуже простий, а відповідь потребує розуміння масштабу і фізики. Крім того, спільнота дає підтримку і почуття належності. Вихід із руху часто означає втрату друзів — тому відмовитись від ідеї важко навіть після провального експерименту."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Orlando-Ferguson-flat-earth-map_edit.jpg/960px-Orlando-Ferguson-flat-earth-map_edit.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Orlando-Ferguson-flat-earth-map_edit.jpg",
+            "w": 960,
+            "h": 661,
+            "caption": "Карта пласкої Землі Орландо Фергюсона, 1893 рік.",
+            "author": "Orlando Ferguson",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "nibiru",
@@ -1768,7 +1880,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Апокаліптичні пророцтва існували завжди. Нібіру — сучасна версія старого страху перед кінцем світу, підкріплена «науковою» мовою і фото з телескопів.",
             "Кожне непідтверджене пророцтво не руйнує віру, а просто переноситься на іншу дату. Психологи описують це як когнітивний дисонанс: людині легше змінити дату, ніж визнати, що вся теорія хибна."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/V838_Mon_HST.jpg/960px-V838_Mon_HST.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:V838_Mon_HST.jpg",
+            "w": 960,
+            "h": 960,
+            "caption": "Світлове відлуння довкола зорі V838 Єдинорога. Її знімки видавали за Нібіру.",
+            "author": "NASA, ESA and H.E. Bond (STScI)",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "hollow-earth",
@@ -1890,7 +2011,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ідея прихованого світу всередині Землі — одна з найдавніших у міфології: підземні царства мертвих, гноми, драконові печери. Порожниста Земля дає цим образам «наукову» форму.",
             "До того ж мало хто бачив полюси на власні очі. Людина, яка не знає про сейсмологію і не може перевірити полюс сама, легко повірить у привабливу історію про таємний світ."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Map_of_the_Interior_World_%281892%2C_B%26W_version%29.png",
+            "page": "https://commons.wikimedia.org/wiki/File:Map_of_the_Interior_World_(1892,_B%26W_version).png",
+            "w": 527,
+            "h": 438,
+            "caption": "Карта «внутрішнього світу» з роману «Богиня Атватабару», 1892 рік.",
+            "author": "C. Durand Chapman",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "fake-space",
@@ -2012,7 +2142,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Теорія пов'язана з глибшою недовірою до державних агентств і науки. Якщо людина вже вважає, що NASA бреше про форму Землі, то й МКС має бути вигадкою.",
             "Космос для більшості людей недосяжний. Ми бачимо його лише на екранах, а відео легко підробити. Це створює простір для сумнівів, особливо в епоху, коли спецефекти справді дуже реалістичні."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg",
+            "w": 960,
+            "h": 638,
+            "caption": "Міжнародна космічна станція, знята з корабля Crew Dragon.",
+            "author": "NASA",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -2137,7 +2276,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Перший знімок справді виглядає вражаюче, і його поширювали десятиліттями. Нові знімки менш ефектні, і їх бачило менше людей, тож образ «обличчя» залишився в пам'яті.",
             "Ідея давньої марсіанської цивілізації захоплює уяву і пов'язується з іншими теоріями: про давніх прибульців, єгипетські піраміди, Атлантиду. Вона пропонує величну історію, де людство — лише продовження чогось більшого."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/3/38/Martian_face_viking.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Martian_face_viking.jpg",
+            "w": 640,
+            "h": 472,
+            "caption": "«Обличчя на Марсі» на знімку апарата «Вікінг-1», 1976 рік.",
+            "author": "Viking 1, NASA",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "nemesis",
@@ -2256,7 +2404,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Гіпотеза походить від справжніх учених і звучить науково, тож людям легко повірити, що вона підтвердилася. Мало хто стежить за тим, як закінчилися пошуки.",
             "Ідея прихованої зорі, що несе загрозу, поєднує космічний масштаб і страх катастрофи. Вона підживлює інші апокаліптичні теорії, від Нібіру до «планети X»."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/WISE_artist_concept_%28PIA17254%2C_crop%29.jpg/960px-WISE_artist_concept_%28PIA17254%2C_crop%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:WISE_artist_concept_(PIA17254,_crop).jpg",
+            "w": 960,
+            "h": 768,
+            "caption": "Телескоп WISE, який шукав тьмяні зорі біля Сонця. Малюнок NASA.",
+            "author": "NASA/JPL-Caltech",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "hale-bopp",
@@ -2374,7 +2531,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Наприкінці 1990-х інтернет тільки ставав масовим, а механізми перевірки інформації ще не сформувалися. Радіошоу з мільйонною аудиторією і перші форуми дозволили чутці поширитися швидше, ніж її спростували.",
             "Апокаліптичний настрій кінця тисячоліття також зіграв роль. Комета, видима неозброєним оком, здавалася знаком великих змін, і будь-яка історія про неї знаходила слухачів."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Comet_Hale-Bopp_1995O1.jpg/960px-Comet_Hale-Bopp_1995O1.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_1995O1.jpg",
+            "w": 960,
+            "h": 960,
+            "caption": "Комета Гейла — Боппа, 4 квітня 1997 року.",
+            "author": "E. Kolmhofer, H. Raab, Johannes-Kepler-Observatory",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "oumuamua",
@@ -2501,7 +2668,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Гіпотеза Леба має наукову вагу, бо її автор — відомий астрофізик. Для широкої аудиторії «гарвардський професор вважає, що це інопланетний корабель» звучить як майже доведений факт.",
             "Перший відомий міжзоряний гість сам по собі вражає уяву. Справжня невизначеність щодо його природи залишає місце для найсміливіших інтерпретацій."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/A2017U1_5gsmoothWHT_enhanced.jpg/960px-A2017U1_5gsmoothWHT_enhanced.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:A2017U1_5gsmoothWHT_enhanced.jpg",
+            "w": 960,
+            "h": 594,
+            "caption": "Оумуамуа — світла цятка в центрі знімка телескопа «Вільям Гершель».",
+            "author": "Alan Fitzsimmons, Isaac Newton Group",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "mars-life-hidden",
@@ -2627,7 +2803,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Марс давно став символом позаземного життя: від «каналів» XIX століття до «Війни світів» і сучасних фільмів. Людям хочеться, щоб на сусідній планеті хтось був.",
             "Сирі знімки марсоходів відкриті для всіх, і кожен може стати «першовідкривачем». Знахідки розлітаються соцмережами швидше, ніж пояснення фахівців."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/ALH84001.jpg/960px-ALH84001.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:ALH84001.jpg",
+            "w": 960,
+            "h": 626,
+            "caption": "Марсіанський метеорит ALH84001.",
+            "author": "NASA",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -2748,7 +2933,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Масштаб спостереження вражає: тисячі людей одночасно бачили щось незвичне. Важко повірити, що стільки свідків могли помилитися, хоча вони бачили реальні вогні, а не корабель.",
             "Поведінка влади додала підозр. Жартівлива пресконференція губернатора і запізніле пояснення військових створили враження, що правду приховують."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Downtown_Phoenix_Aerial_Looking_Northeast.jpg/960px-Downtown_Phoenix_Aerial_Looking_Northeast.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Downtown_Phoenix_Aerial_Looking_Northeast.jpg",
+            "w": 960,
+            "h": 742,
+            "caption": "Центр Фінікса з вертольота.",
+            "author": "DPPed",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "rendlesham",
@@ -2862,7 +3057,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Свідками були військові, а записку склав старший офіцер. Це надає історії ваги, якої бракує розповідям анонімних свідків.",
             "Британський уряд довго не коментував подію, що підсилило підозри. Хоча файли згодом оприлюднили, ідея «британського Розвелла» вже закріпилася в культурі."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/RAF_Woodbridge_East_Gate.jpg/960px-RAF_Woodbridge_East_Gate.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:RAF_Woodbridge_East_Gate.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Східні ворота авіабази Вудбридж, біля яких усе почалося.",
+            "author": "Taras Young",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "tic-tac",
@@ -3094,7 +3299,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Гравюра вражає: вона справді схожа на сцену космічної битви з сучасних фільмів. Людина, яка бачить її без контексту, легко прочитає в ній знайомі образи.",
             "Ідея, що прибульці відвідували Землю і в минулому, дає теорії про НЛО «історичну глибину». Старовинне зображення здається незаангажованим свідченням, бо його автор не міг знати про сучасні уявлення."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Himmelserscheinung_%C3%BCber_N%C3%BCrnberg_vom_14._April_1561.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Himmelserscheinung_%C3%BCber_N%C3%BCrnberg_vom_14._April_1561.jpg",
+            "w": 800,
+            "h": 900,
+            "caption": "Небесне явище над Нюрнбергом. Газетний листок, 1561 рік.",
+            "author": "Hanns Glaser (print)",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "wow-signal",
@@ -3212,7 +3426,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Сигнал «Вау!» — справжня наукова загадка, і саме тому він привабливий. Він має все: офіційну програму SETI, науковий підпис на роздруківці і досі невідоме джерело.",
             "Людство давно хоче знати, чи ми самотні у Всесвіті. Один дивний сигнал стає символом надії, і його легко сприйняти як майже доведений контакт."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Wow_signal.jpg/960px-Wow_signal.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Wow_signal.jpg",
+            "w": 960,
+            "h": 542,
+            "caption": "Роздруківка сигналу з позначкою «Wow!», 1977 рік.",
+            "author": "Big Ear Radio Observatory, NAAPO",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "crop-circles",
@@ -3322,7 +3545,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Складні кола справді вражають, і людина, яка стоїть у полі серед ідеальної геометрії, відчуває щось незвичайне. Важко повірити, що це зробили кілька людей з дошками за одну ніч.",
             "Кола також стали частиною туристичної індустрії: фермери беруть плату за вхід, з'являються екскурсії і сувеніри. Ця економіка підтримує атмосферу таємничості."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CropCircleW.jpg/960px-CropCircleW.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:CropCircleW.jpg",
+            "w": 960,
+            "h": 617,
+            "caption": "Коло на полі біля Лозанни, Швейцарія.",
+            "author": "Jabberocky",
+            "license": "суспільне надбання"
+          }
         }
       ]
     }

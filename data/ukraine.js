@@ -160,7 +160,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Теорія спирається на справжній факт: незалежна Україна в сучасних кордонах справді існує лише з 1991 року. Людині, яка не знає історії Гетьманщини чи УНР, легко повірити, що до того «нічого не було». Шкільна радянська історія десятиліттями подавала Україну лише як частину «єдиного руського народу».",
             "Для Росії цей наратив зручний політично: якщо держава «штучна», то й війна проти неї — не агресія, а «повернення своїх земель». Тому його повторюють державні медіа, а частина аудиторії сприймає його як усталене знання."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Declaration_of_Independence_of_Ukraine%2C_1991.jpg/960px-Declaration_of_Independence_of_Ukraine%2C_1991.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_of_Ukraine,_1991.jpg",
+            "w": 960,
+            "h": 1410,
+            "caption": "Акт проголошення незалежності України, 1991 рік.",
+            "author": "Верховна Рада УРСР",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "holodomor-denial",
@@ -312,7 +321,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Заперечення Голодомору — не стихійна помилка, а наслідок десятиліть державної пропаганди. Кілька поколінь у СРСР виросли, не чуючи про голод, а коли правда відкрилася, частина людей сприйняла її як «нову пропаганду».",
             "Сьогодні заперечення підтримує російська державна риторика, яка уникає визнання злочинів радянської влади проти українців. Розуміння цього контексту допомагає розпізнати м'які форми заперечення, коли трагедію визнають, але позбавляють її змісту."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Gareth_Jones_Edit.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Gareth_Jones_Edit.jpg",
+            "w": 629,
+            "h": 943,
+            "caption": "Гарет Джонс, журналіст, який одним із перших написав про голод.",
+            "author": "Український інститут національної пам'яті",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "kyiv-rus-russia",
@@ -447,7 +466,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Наратив десятиліттями був частиною шкільних програм у Російській імперії і СРСР. Формула «Київ — мати міст руських» і «колиска трьох братніх народів» звучала як незаперечна істина, а альтернативні схеми історії заборонялися як «буржуазний націоналізм».",
             "Схожість назв «Русь» і «Росія» інтуїтивно переконлива: здається очевидним, що це одне й те саме. Щоб побачити різницю, потрібно знати історію пізнього Середньовіччя, а її здебільшого вивчали за російськими підручниками."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Location_of_Kyivan_Rus.png/960px-Location_of_Kyivan_Rus.png",
+            "page": "https://commons.wikimedia.org/wiki/File:Location_of_Kyivan_Rus.png",
+            "w": 960,
+            "h": 807,
+            "caption": "Русь після смерті Ярослава Мудрого, 1054 рік.",
+            "author": "Vitaliyf261",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         }
       ]
     },
@@ -585,7 +614,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Радянська влада справді брехала про Чорнобиль, особливо в перші дні. Коли держава приховує правду, люди починають шукати таємну причину навіть там, де її немає. А сусідство секретного військового об'єкта з АЕС робить версію про змову візуально переконливою.",
             "Крім того, справжня причина аварії складна: фізика реактора, порушення регламентів, культура секретності. Простий сюжет «хтось навмисно підірвав» сприймається легше, ніж ланцюг технічних і людських помилок."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/DUGA_Radar_Array_near_Chernobyl%2C_Ukraine_2014.jpg/960px-DUGA_Radar_Array_near_Chernobyl%2C_Ukraine_2014.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:DUGA_Radar_Array_near_Chernobyl,_Ukraine_2014.jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Радар «Дуга» в Чорнобильській зоні, 2014 рік.",
+            "author": "Ingmar Runge",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+          }
         },
         {
           "id": "wormwood",
@@ -699,7 +738,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Людський мозок шукає закономірності, особливо в трагедіях. Коли подія страшна і незбагненна, ідея, що її передбачили, дає відчуття сенсу і порядку.",
             "Розмиті пророцтва легко «збуваються» заднім числом. Ніхто не передбачав аварію на ЧАЕС за Одкровенням до 1986 року, зв'язок побачили лише після. Це класичний приклад ретроспективного тлумачення."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Artemisia_absinthium_P1210748.jpg/960px-Artemisia_absinthium_P1210748.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Artemisia_absinthium_P1210748.jpg",
+            "w": 960,
+            "h": 1280,
+            "caption": "Полин гіркий. А чорнобиль — це інший вид, полин звичайний.",
+            "author": "David Monniaux",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
         },
         {
           "id": "chornobyl-mutants",
@@ -818,7 +867,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Радіація невидима і страшна, а мутації — зрозумілий і наочний образ її небезпеки. Масова культура від фільмів 1950-х про гігантських мурах до сучасних ігор привчила нас асоціювати радіацію з монстрами.",
             "Справжня картина складніша і менш драматична: пошкодження ДНК, стрес для організмів і водночас процвітання популяцій. Таку історію важче розповісти, ніж легенду про двоголового вовка."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Przewalskis_horse_02.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Przewalskis_horse_02.jpg",
+            "w": 691,
+            "h": 681,
+            "caption": "Кінь Пржевальського: такі коні живуть і в Чорнобильській зоні.",
+            "author": "Claudia Feh",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "chornobyl-cover",
@@ -949,7 +1008,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Довіра до офіційних цифр була підірвана з першого дня. Люди, які пам'ятають першотравневу демонстрацію в Києві, мають усі причини підозрювати, що їм не кажуть правди і зараз.",
             "До того ж особистий досвід переконливіший за статистику. Майже кожна родина, пов'язана з Чорнобилем, знає людей, які захворіли. Пояснення через ймовірності і моделі ризику звучить холодно, і цифра в 4000 здається образливо малою."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/IAEA_02790015_%285613115146%29.jpg/960px-IAEA_02790015_%285613115146%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:IAEA_02790015_(5613115146).jpg",
+            "w": 960,
+            "h": 1475,
+            "caption": "Зруйнований четвертий енергоблок ЧАЕС.",
+            "author": "IAEA Imagebank",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+          }
         }
       ]
     },
@@ -1069,7 +1138,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Легенда поєднує дві сильні емоції: гордість за героя, що кинув виклик імперії, і надію на справедливість. Ідея, що десь лежить багатство, яке належить усім українцям, звучить як відплата за століття втрат.",
             "Крім того, у часи економічних криз казка про гроші, які прийдуть ззовні, завжди привабливіша за буденні рішення. Не випадково пік популярності припав на кінець 1980-х, коли радянська економіка розвалювалася."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Nash_polubotok.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Nash_polubotok.jpg",
+            "w": 400,
+            "h": 525,
+            "caption": "Павло Полуботок.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "yaroslav-library",
@@ -1182,7 +1260,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Втрачені бібліотеки — один з найсильніших сюжетів людської уяви. Олександрійська бібліотека, бібліотека Івана Грозного, книги тамплієрів — думка про те, що десь лежать знання предків, надихає і шукачів скарбів, і істориків.",
             "До того ж легенда тішить національну гордість: Київ XI століття був одним з найосвіченіших міст Європи. Віра в те, що його скарби вціліли, — спосіб уявити, що ця слава не зникла остаточно."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/80-391-0151_Kyiv_St.Sophia%27s_Cathedral_RB_18_2_%28cropped%29.jpg/960px-80-391-0151_Kyiv_St.Sophia%27s_Cathedral_RB_18_2_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:80-391-0151_Kyiv_St.Sophia%27s_Cathedral_RB_18_2_(cropped).jpg",
+            "w": 960,
+            "h": 721,
+            "caption": "Софійський собор у Києві.",
+            "author": "Rbrechko",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "lavra-caves",
@@ -1292,7 +1380,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Підземелля завжди будили уяву: темрява, мощі святих, вузькі коридори. Коли людина виходить з печер Лаври, легко повірити, що їй показали лише частину, а справжні таємниці приховані.",
             "Легенду підтримують і екскурсоводи, і путівники, бо вона робить місце ще цікавішим. Але цікава історія Лаври не потребує прикрас: тисяча років безперервного життя монастиря вражає більше, ніж вигадані тунелі."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Near_Caves.jpg/960px-Near_Caves.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Near_Caves.jpg",
+            "w": 960,
+            "h": 639,
+            "caption": "Ближні печери Києво-Печерської лаври. Малюнок Абрагама ван Вестерфельда, XVII століття.",
+            "author": "Abraham van Westerveld",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "lysa-hora",
@@ -1536,7 +1633,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Теорія використовує реальний страх перед біологічною зброєю, посилений пандемією COVID-19. Після 2020 року люди більше думали про лабораторні віруси, і звинувачення щодо «біолабораторій» звучали правдоподібніше.",
             "Також її підтримувала потужна державна кампанія з підтримкою кількох країн. Коли тема звучить у Радбезі ООН і на державних телеканалах, частина людей сприймає її як серйозне розслідування, а не пропаганду."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Nunnandlugar.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Nunnandlugar.jpg",
+            "w": 475,
+            "h": 411,
+            "caption": "Сенатори Сем Нанн і Річард Лугар, автори програми знищення радянської зброї.",
+            "author": "US Government",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "combat-mosquitoes",
@@ -1649,7 +1755,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Теорія розрахована на внутрішню російську аудиторію, якій важливо пояснити, чому війна «оборонна». Абсурдність деталей не заважає, бо головна ідея — Україна і Захід становлять смертельну загрозу — уже засвоєна.",
             "Біологічна зброя справді лякає, і пандемія COVID-19 зробила людей чутливішими до історій про штучні віруси. На цьому фоні навіть фантастичні сюжети отримують слухачів."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Aedes_aegypti.jpg/960px-Aedes_aegypti.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti.jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Комар Aedes aegypti.",
+            "author": "Muhammad Mahdi Karim",
+            "license": "GFDL 1.2",
+            "licenseUrl": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+          }
         },
         {
           "id": "nazi-ukraine",
@@ -1782,7 +1898,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Пам'ять про перемогу над нацизмом — одна з небагатьох тем, що об'єднує суспільство в Росії. Коли війну подають як продовження Другої світової, вона отримує моральне виправдання і підтримку людей, які інакше могли б сумніватися.",
             "До того ж реальні ультраправі групи в Україні дають пропаганді «картинку». Кілька фото зі свастиками, винесені за контекст, здатні переконати глядача, який не знає, що такі групи мають кілька відсотків підтримки і є в кожній країні."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/2019_Ukrainian_presidential_election%2C_round_1.svg/960px-2019_Ukrainian_presidential_election%2C_round_1.svg.png",
+            "page": "https://commons.wikimedia.org/wiki/File:2019_Ukrainian_presidential_election,_round_1.svg",
+            "w": 960,
+            "h": 686,
+            "caption": "Результати першого туру президентських виборів 2019 року.",
+            "author": "沁水湾",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "maidan-us",
@@ -1913,7 +2039,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ідея, що масові протести завжди хтось організовує і оплачує, близька людям, які живуть в авторитарних системах. Там справжні протести рідкісні і швидко придушуються, тож віриться, що мільйони людей можуть вийти лише за гроші.",
             "Крім того, наратив знімає відповідальність з Росії і Януковича. Якщо Майдан — «переворот», то й анексія Криму та війна на Донбасі виглядають «реакцією», а не агресією."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/SState_flag_of_Ukraine_carried_by_a_protester_to_the_heart_of_developing_clashes_in_Kyiv%2C_Ukraine._Events_of_February_18%2C_2014.jpg/960px-SState_flag_of_Ukraine_carried_by_a_protester_to_the_heart_of_developing_clashes_in_Kyiv%2C_Ukraine._Events_of_February_18%2C_2014.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:SState_flag_of_Ukraine_carried_by_a_protester_to_the_heart_of_developing_clashes_in_Kyiv,_Ukraine._Events_of_February_18,_2014.jpg",
+            "w": 960,
+            "h": 641,
+            "caption": "Прапор України на Майдані під час сутичок.",
+            "author": "Mstyslav Chernov / Unframe",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "crimea-referendum",
@@ -2048,7 +2184,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "У Криму справді жило багато людей з проросійськими настроями, і частина з них щиро голосувала «за». Тому картинка радісних людей з прапорами виглядала переконливо, хоча й не показувала тих, хто мовчав чи бойкотував.",
             "Наратив про «волю народу» зручний і для західної аудиторії: він створює враження, що конфлікт складний і «не все так однозначно». Ця ілюзія складності — одна з головних цілей пропаганди."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/UN_Resolution_regarding_the_territorial_integrity_of_Ukraine.svg/960px-UN_Resolution_regarding_the_territorial_integrity_of_Ukraine.svg.png",
+            "page": "https://commons.wikimedia.org/wiki/File:UN_Resolution_regarding_the_territorial_integrity_of_Ukraine.svg",
+            "w": 960,
+            "h": 424,
+            "caption": "Голосування ООН за територіальну цілісність України, 2014 рік.",
+            "author": "B1mbo",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "poland-annex",
@@ -2167,7 +2313,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Наратив спирається на реальні історичні травми і поточні конфлікти. Коли між сусідами є суперечки, людям легше повірити, що за ними прихована глибша ворожнеча.",
             "До того ж думка «нам ніхто не допомагає просто так» здається реалістичною. Пропаганда пропонує цинічне пояснення допомоги, яке звучить переконливіше за щиру солідарність."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Peace_treaty_of_Riga_1921.png/960px-Peace_treaty_of_Riga_1921.png",
+            "page": "https://commons.wikimedia.org/wiki/File:Peace_treaty_of_Riga_1921.png",
+            "w": 960,
+            "h": 1430,
+            "caption": "Ризький мирний договір 1921 року.",
+            "author": "офіційний документ",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -2301,7 +2456,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Національна гордість потребує глибокого коріння. Після століть, коли українську історію применшували, ідея «найдавнішого народу» стала психологічною компенсацією і способом відповісти на імперські міфи.",
             "Трипільська культура справді вражає: її гігантські поселення і кераміка привертають увагу. Перейти від «на нашій землі жили великі люди» до «ці люди — наші прямі предки» легко, особливо без знання археології."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/CucuteniOmega.jpg/960px-CucuteniOmega.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:CucuteniOmega.jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Кераміка культури Кукутені — Трипілля.",
+            "author": "CristianChirita",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "ukry",
@@ -2412,7 +2577,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "У сам жарт ніхто не вірить, але ідея, що українці вірять у «давніх укрів», поширена серед російської аудиторії. Вона зручна: дає змогу почуватися вищими і вважати українську історію вигадкою.",
             "Самоіронія — ознака здорового суспільства. Але коли чужа пропаганда перехоплює твій жарт, він може обернутися проти тебе. Тому важливо знати, звідки мем походить і що насправді думають українці про свою історію."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Black_Sea_Nasa_May_25_2004.jpg/960px-Black_Sea_Nasa_May_25_2004.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Black_Sea_Nasa_May_25_2004.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Чорне море із супутника, 2004 рік.",
+            "author": "Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "sanskrit",
@@ -2535,7 +2709,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Схожість слів справді вражає людину, яка вперше бачить санскритський словник. Без знання про індоєвропейську родину висновок про прямий зв'язок здається очевидним.",
             "До того ж ідея «найдавнішої мови» тішить. Після століть заборон і приниження української думка, що вона зберегла щось особливо давнє, дає відчуття гідності."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Sir_William_Jones_%281746%E2%80%931794%29.jpg/960px-Sir_William_Jones_%281746%E2%80%931794%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Sir_William_Jones_(1746%E2%80%931794).jpg",
+            "w": 960,
+            "h": 1118,
+            "caption": "Вільям Джонс, який помітив спорідненість санскриту з європейськими мовами.",
+            "author": "Joshua Reynolds",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -2803,7 +2986,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Версії про MH17 поширювала держава з потужним медійним апаратом. Велика кількість суперечливих історій створювала враження, що «ніхто не знає правди», а саме це і було метою.",
             "Також для частини аудиторії визнати, що збройні сили їхньої країни вбили 298 цивільних, — психологічно важко. Пропаганда дає їм вихід, а постійні нові версії не залишають часу, щоб розібратися в доказах."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Boeing_777-2H6ER_9M-MRD_Malaysian_%286658105143%29.jpg/960px-Boeing_777-2H6ER_9M-MRD_Malaysian_%286658105143%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Boeing_777-2H6ER_9M-MRD_Malaysian_(6658105143).jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Boeing 777 з номером 9M-MRD, збитий згодом над Донеччиною. Рим, 2011 рік.",
+            "author": "Alan Wilson",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+          }
         },
         {
           "id": "kakhovka",
@@ -2922,7 +3115,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Масштабна катастрофа, як руйнування греблі, вимагає швидкого пояснення, і пропаганда його дає. Для російської аудиторії версія про «українську диверсію» вписується в загальну картину, де Україна винна в усьому.",
             "Для частини західної аудиторії працює аргумент «а кому вигідно»: Росія втратила воду для Криму, тож нібито не мала мотиву. Але військові рішення часто приймаються на тактичному рівні, і короткострокова вигода може переважити довгострокові втрати."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Flooding_in_Kherson_after_the_destruction_of_the_Kakhovka_Dam_2023.jpg/960px-Flooding_in_Kherson_after_the_destruction_of_the_Kakhovka_Dam_2023.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Flooding_in_Kherson_after_the_destruction_of_the_Kakhovka_Dam_2023.jpg",
+            "w": 960,
+            "h": 502,
+            "caption": "Затоплені населені пункти після підриву Каховської ГЕС, 2023 рік.",
+            "author": "АрміяInform",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+          }
         },
         {
           "id": "dirty-bomb",
@@ -3037,7 +3240,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Слово «радіація» автоматично викликає страх, а українська історія з Чорнобилем робить тему «правдоподібною» для тих, хто не знає деталей. Ядерні матеріали в Україні є, адже країна має атомні станції.",
             "До того ж звинувачення важко спростувати швидко: на перевірку потрібні тижні, а новина поширюється за години. До моменту, коли МАГАТЕ оприлюднило висновки, увага аудиторії вже перемикнулася."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Presidents_after_signing_the_Trilateral_Statement%2C_Moscow%2C_1994.png",
+            "page": "https://commons.wikimedia.org/wiki/File:Presidents_after_signing_the_Trilateral_Statement,_Moscow,_1994.png",
+            "w": 676,
+            "h": 448,
+            "caption": "Клінтон, Єльцин і Кравчук після підписання тристоронньої заяви, 1994 рік.",
+            "author": "уряд США, William J. Clinton Presidential Library",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "weapons-resale",
@@ -3155,7 +3367,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Україна має репутацію країни з високим рівнем корупції, тож історії про розкрадання звучать правдоподібно. Пропаганда спирається на справжні проблеми, щоб зробити вигадку переконливою.",
             "Для платників податків на Заході питання, куди йдуть гроші, важливе. Тому історії про «зникнення допомоги» знаходять відгук, навіть коли перевірки їх не підтверджують."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/M777_howitzer_rear.jpg/960px-M777_howitzer_rear.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:M777_howitzer_rear.jpg",
+            "w": 960,
+            "h": 626,
+            "caption": "Гаубиця M777.",
+            "author": "Sgt. Jose E. Guillen",
+            "license": "суспільне надбання"
+          }
         }
       ]
     }

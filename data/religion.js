@@ -144,7 +144,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Плащаниця має велике значення для мільйонів вірян. Для них вона — матеріальний зв'язок з Христом, тому наукові сумніви сприймаються як напад на віру. Водночас віра не залежить від справжності реліквії, і Церква це підкреслює.",
             "Суперечку підживлює і те, що наука досі не може пояснити всі властивості зображення. Ця прогалина залишає простір для інтерпретацій: одні бачать у ній диво, інші — недосліджену середньовічну техніку."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Secundo_Pia_Turinske_platno_1898.jpg/960px-Secundo_Pia_Turinske_platno_1898.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Secundo_Pia_Turinske_platno_1898.jpg",
+            "w": 960,
+            "h": 1282,
+            "caption": "Негатив Туринської плащаниці, знятий Секондо Піа 1898 року.",
+            "author": "Secondo Pia",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "grail",
@@ -274,7 +283,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ідея прихованої королівської лінії і таємного товариства вражає уяву. Вона поєднує історію, релігію і інтригу.",
             "Роль жінок у ранньому християнстві справді применшувалася століттями. Теорія про Марію Магдалину резонує з бажанням відновити справедливість, хоча сама «королівська кров» — вигадка."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Pierre_Plantard%2C_dessinateur_et_journaliste_%281942%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Pierre_Plantard,_dessinateur_et_journaliste_(1942).jpg",
+            "w": 505,
+            "h": 718,
+            "caption": "П'єр Плантар, творець міфу про Пріорат Сіону, 1942 рік.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "ark-covenant",
@@ -403,7 +421,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Для ефіопських християн це не теорія, а частина віри і національної ідентичності. Тисячолітня традиція має величезну вагу для мільйонів людей.",
             "Таємничість і заборона доступу посилюють інтерес. Якщо предмет ніхто не може побачити, кожен може уявити, що він справжній."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/01_-_priests_carring_Tabots.jpg/960px-01_-_priests_carring_Tabots.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:01_-_priests_carring_Tabots.jpg",
+            "w": 960,
+            "h": 1223,
+            "caption": "Ефіопські священники несуть табот на святі Тимкат, 2015 рік.",
+            "author": "Jean Rebiffé",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+          }
         },
         {
           "id": "spear-destiny",
@@ -525,7 +553,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ідея магічної реліквії, яка дає владу, поєднується з окультними інтересами нацистів, які справді існували. Гіммлер цікавився містикою, і це робить легенду правдоподібною.",
             "Регалії справді перевозили нацисти, і їх справді повернули американці. Реальні факти, доповнені вигадками, створюють переконливу історію."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Fra_Angelico_027.jpg/960px-Fra_Angelico_027.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_027.jpg",
+            "w": 960,
+            "h": 961,
+            "caption": "Лонгін пробиває списом бік Христа. Фреска Фра Анджеліко.",
+            "author": "Fra Angelico",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "noah-ark",
@@ -651,7 +688,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Для багатьох віруючих знахідка ковчега стала б підтвердженням Біблії. Тому кожна нова «знахідка» отримує величезну увагу, навіть без доказів.",
             "Гора важкодоступна, а її вершина вкрита льодом. Це створює простір для уяви: якщо щось там є, його складно перевірити."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Structure_Claimed_to_be_the_Noah%27s_Ark_near_the_Mount_Ararat_in_Turkey.jpg/960px-The_Structure_Claimed_to_be_the_Noah%27s_Ark_near_the_Mount_Ararat_in_Turkey.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:The_Structure_Claimed_to_be_the_Noah%27s_Ark_near_the_Mount_Ararat_in_Turkey.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Геологічне утворення Дурупинар, яке видають за Ноїв ковчег.",
+            "author": "Mfikretyilmaz",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+          }
         },
         {
           "id": "jesus-wife",
@@ -773,7 +820,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ідея одруженого Ісуса популярна завдяки «Коду да Вінчі» і апокрифам. Будь-яка знахідка, що здається підтвердженням, отримує увагу.",
             "Участь професорки Гарварду надала фрагменту авторитету. Мало хто розуміє, як складно перевірити давній рукопис."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Gospel_of_Jesus%27_Wife.jpg/960px-Gospel_of_Jesus%27_Wife.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Gospel_of_Jesus%27_Wife.jpg",
+            "w": 960,
+            "h": 632,
+            "caption": "Папірус «Євангеліє дружини Ісуса».",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "weeping-statues",
@@ -891,7 +947,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Для віруючих людей «плач» статуї — особистий духовний досвід, який важко пояснити раціонально. Він може зміцнювати віру і давати надію.",
             "Деякі випадки досі не мають повного пояснення, бо їх не досліджували незалежно. Це залишає простір для віри в чудо."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Virgin_Mary_of_Akita_Japan.jpg/960px-Virgin_Mary_of_Akita_Japan.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Virgin_Mary_of_Akita_Japan.jpg",
+            "w": 960,
+            "h": 1320,
+            "caption": "Статуя Діви Марії в Акіті, Японія.",
+            "author": "SICDAMNOME",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         }
       ]
     },
@@ -1032,7 +1098,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Апокаліптичні передбачення живуть стільки, скільки людство. Вони дають відчуття, що історія має кінець і сенс, а теперішні тривоги — частина великого задуму. Майя, загадкова і далека цивілізація, стали ідеальним «джерелом» такого пророцтва.",
             "Ажіотаж підживлювала і комерція: книжки, фільми, туризм, продаж «наборів для виживання». Чим більше заробляли на темі, тим більше її рекламували — і тим реальнішою вона здавалася."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/East_side_of_stela_C%2C_Quirigua.PNG",
+            "page": "https://commons.wikimedia.org/wiki/File:East_side_of_stela_C,_Quirigua.PNG",
+            "w": 251,
+            "h": 579,
+            "caption": "Напис на стелі C у Кірігуа з датою створення світу за календарем мая. Прорис.",
+            "author": "Maudslay",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "barcode-666",
@@ -1149,7 +1224,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Апокаліптичні пророцтва дають сенс сучасним змінам. Коли технології контролюють покупки, слова з Одкровення про неможливість «купувати чи продавати» звучать актуально.",
             "Візуальна схожість смуг з кодуванням шістки створює простий «доказ», який легко показати і передати."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/GeorgeLaurer1987.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:GeorgeLaurer1987.jpg",
+            "w": 235,
+            "h": 323,
+            "caption": "Джордж Лорер, винахідник штрихкоду UPC.",
+            "author": "PhilFree",
+            "license": "CC BY 1.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/1.0"
+          }
         },
         {
           "id": "nostradamus",
@@ -1284,7 +1369,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Людям хочеться знати майбутнє, особливо в часи кризи. Пророцтва дають відчуття, що історія має сценарій, а значить, у хаосі є сенс. Нострадамус ідеально підходить: він давній, загадковий, а його тексти можна читати безкінечно.",
             "Також діє ефект підтвердження: ми запам'ятовуємо дивовижні збіги і забуваємо промахи. Кожна велика подія породжує вірусні статті «Нострадамус передбачив...», але ніхто не пише статей про сотні катренів, які нічого не передбачили."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Nostradamus_by_Cesar.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Nostradamus_by_Cesar.jpg",
+            "w": 833,
+            "h": 1024,
+            "caption": "Нострадамус. Портрет роботи його сина Сезара.",
+            "author": "César de Notre-Dame",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "camping-2011",
@@ -1414,7 +1508,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Апокаліптичні пророцтва дають відчуття контролю і мети: якщо знаєш дату, можеш підготуватися. Для людей, які шукають сенс, точна дата звучить як відкриття.",
             "Кемпінг мав авторитет багаторічного радіопроповідника, і для своїх слухачів він був надійним джерелом."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Judgment_Bus_New_Orleans_2011.jpg/960px-Judgment_Bus_New_Orleans_2011.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Judgment_Bus_New_Orleans_2011.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Автобус із попередженням про Судний день, Новий Орлеан, 2011 рік.",
+            "author": "Bart Everson",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         },
         {
           "id": "blood-moons",
@@ -1536,7 +1640,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Кривавий місяць виглядає вражаюче і зловісно. Біблійні слова про «місяць, що обернеться на кров», надають йому духовного значення.",
             "Пророцтва, які прив'язані до реальних астрономічних подій, звучать переконливіше, ніж просто вигадані дати. Але астрономічні явища передбачувані на століття вперед, і їх легко пов'язати з будь-якими подіями."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Lunar_eclipse_04-15-2014_by_R_Jay_GaBany.jpg/960px-Lunar_eclipse_04-15-2014_by_R_Jay_GaBany.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Lunar_eclipse_04-15-2014_by_R_Jay_GaBany.jpg",
+            "w": 960,
+            "h": 960,
+            "caption": "Повне місячне затемнення 15 квітня 2014 року.",
+            "author": "Robert Jay GaBany",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         }
       ]
     },
@@ -1673,7 +1787,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Нерозшифрований текст з дивними малюнками дає ідеальне полотно для уяви. Кожен може побачити в ньому те, що хоче: магію, науку чи прибульців.",
             "Невдачі найкращих криптографів роблять рукопис загадковим. Якщо його не змогли прочитати професіонали, здається, що він містить щось надзвичайне."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Voynich_Manuscript_%2832%29.jpg/960px-Voynich_Manuscript_%2832%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(32).jpg",
+            "w": 960,
+            "h": 1290,
+            "caption": "Сторінка манускрипту Войнича.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "dead-sea-scrolls",
@@ -1795,7 +1918,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Повільна публікація і закритий доступ десятиліттями справді створювали враження, що щось приховують. Це обурювало навіть вчених.",
             "Ватикан як символ влади і таємниць легко стає мішенню підозр. Історія давніх рукописів поєднує археологію з релігійною інтригою."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Kumeran4.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Kumeran4.jpg",
+            "w": 900,
+            "h": 600,
+            "caption": "Кумранські печери, де знайшли сувої.",
+            "author": "Tamarah",
+            "license": "CC BY-SA 2.5",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+          }
         },
         {
           "id": "bible-code",
@@ -1913,7 +2046,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ідея, що священний текст має приховані послання, приваблива для віруючих. Комп'ютерні методи і статистика роблять її наче науковою.",
             "Публікація статті в рецензованому журналі надала теорії авторитету. Мало хто стежив за пізнішими спростуваннями."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/SeferTorah.jpg/960px-SeferTorah.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:SeferTorah.jpg",
+            "w": 960,
+            "h": 1280,
+            "caption": "Сефардський сувій Тори.",
+            "author": "NYC Guru",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "lost-tribes",
@@ -2039,7 +2181,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Біблійні пророцтва обіцяють повернення колін, і це надихає пошуки. Для деяких спільнот зв'язок з Ізраїлем — частина ідентичності.",
             "Історична загадка зниклих людей приваблює. Кожен може уявити, що його народ має давнє і особливе походження."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Samaritans_marking_Passover_on_Mount_Gerizim%2C_West_Bank_-_20060418.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Samaritans_marking_Passover_on_Mount_Gerizim,_West_Bank_-_20060418.jpg",
+            "w": 800,
+            "h": 531,
+            "caption": "Самаритяни святкують Песах на горі Герізім, 2006 рік.",
+            "author": "Edkaprov (Edward Kaprov)",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "rennes-le-chateau",
@@ -2161,7 +2313,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Історія бідного священника, який раптово розбагатів, вже сама по собі інтригує. Химерні прикраси церкви підсилюють враження таємниці.",
             "Легенда поєднує тамплієрів, катарів, вестготів і Грааль — найпопулярніші теми містичної історії Франції."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Rennes-le-Ch%C3%A2teau.jpg/960px-Rennes-le-Ch%C3%A2teau.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Rennes-le-Ch%C3%A2teau.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Вежа Магдала в селі Ренн-ле-Шато, Франція.",
+            "author": "Chosovi",
+            "license": "CC BY-SA 2.5",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+          }
         },
         {
           "id": "christmas-pagan",
@@ -2291,7 +2453,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Багато звичаїв справді схожі на язичницькі, а історики довго підтримували гіпотезу про свято Сонця. Тому теорія частково правдива.",
             "Протестанти і деякі сучасні групи використовують цю ідею, щоб критикувати традиції або відмовлятися від святкування."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Saturnalia_by_Antoine_Callet.jpg/960px-Saturnalia_by_Antoine_Callet.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Saturnalia_by_Antoine_Callet.jpg",
+            "w": 960,
+            "h": 962,
+            "caption": "«Сатурналії». Картина Антуана Калле.",
+            "author": "Themadchopper, Antoine-François Callet",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          }
         }
       ]
     },
@@ -2428,7 +2600,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Насильство над дітьми — реальна проблема, і страх за дітей дуже сильний. Коли влада і «експерти» підтримують звинувачення, людям важко сумніватися.",
             "Релігійні тривоги про сатану, рок-музику і рольові ігри створювали атмосферу, в якій такі історії здавалися правдоподібними."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/D%26D_Game_1.jpg/960px-D%26D_Game_1.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:D%26D_Game_1.jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Гра Dungeons & Dragons, яку в 1980-х звинувачували в сатанізмі.",
+            "author": "Philip Mitchell",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
         },
         {
           "id": "jonestown-cia",
@@ -2550,7 +2732,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Масштаб трагедії важко пояснити. Ідея, що за нею стояли спецслужби, здається логічнішою, ніж те, що люди могли піти за одним лідером на смерть.",
             "Розкриття МК-Ультра і інших програм ЦРУ в 1970-х роках підірвало довіру до спецслужб. Тому версія про експеримент звучала правдоподібно."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Jonestown_entrance.jpg/960px-Jonestown_entrance.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Jonestown_entrance.jpg",
+            "w": 960,
+            "h": 677,
+            "caption": "В'їзд до Джонстауна, Гаяна.",
+            "author": "Mosedschurte",
+            "license": "вільне використання із зазначенням автора"
+          }
         }
       ]
     },
@@ -2683,7 +2874,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Слово «секретний» у назві і обмежений доступ створюють образ прихованих таємниць. Популярні романи, як «Ангели і демони», підсилюють цей образ.",
             "Ватикан справді мав історію приховування інформації, зокрема про сексуальне насильство в церкві. Тому люди не довіряють йому і в інших питаннях."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Melozzo_da_Forl%C3%AC_001.jpg/960px-Melozzo_da_Forl%C3%AC_001.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Melozzo_da_Forl%C3%AC_001.jpg",
+            "w": 960,
+            "h": 1142,
+            "caption": "Папа Сикст IV призначає префекта Ватиканської бібліотеки. Фреска Мелоццо да Форлі.",
+            "author": "Melozzo da Forlì",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "fatima",
@@ -2809,7 +3009,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ватикан роками зберігав таємницю, хоча обіцяв оприлюднити. Тому люди підозрюють, що й зараз щось приховують.",
             "Пророцтва Фатіми містять апокаліптичні образи, а для віруючих вони мають велике значення. Таємниця від небесного послання здається занадто важливою, щоб бути простою."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Newspaper_fatima_353.jpg/960px-Newspaper_fatima_353.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Newspaper_fatima_353.jpg",
+            "w": 960,
+            "h": 1474,
+            "caption": "Натовп у Фатімі дивиться на «диво сонця». Сторінка журналу, жовтень 1917 року.",
+            "author": "Avelino de Almeida, O Século",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "pope-joan",
@@ -2935,7 +3144,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ідея жінки, яка обманом досягла найвищої посади в церкві, вражає уяву. Вона кидає виклик традиційним уявленням про ролі жінок.",
             "Легенда протягом століть вважалася правдою навіть католиками, що робить її правдоподібною для сучасних читачів."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Papesse_Jeanne_BnF_Fran%C3%A7ais_599_fol._88.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Papesse_Jeanne_BnF_Fran%C3%A7ais_599_fol._88.jpg",
+            "w": 305,
+            "h": 306,
+            "caption": "Папеса Іоанна. Мініатюра з французького рукопису.",
+            "author": "Robinet Testard",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "vatican-lucifer",
@@ -3061,7 +3279,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ватикан, Люцифер і прибульці — три теми, які окремо збуджують уяву. Разом вони створюють захопливий сюжет.",
             "Сам факт, що Ватикан має астрономів, дивує багатьох людей, і це робить історію загадковою."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/LBT_Pinaleno_Mountains.40936.JPG/960px-LBT_Pinaleno_Mountains.40936.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:LBT_Pinaleno_Mountains.40936.JPG",
+            "w": 960,
+            "h": 521,
+            "caption": "Великий бінокулярний телескоп (біла будівля на вершині), Аризона.",
+            "author": "Wars",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         }
       ]
     }

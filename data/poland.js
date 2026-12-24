@@ -145,7 +145,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Поляки пережили поділи, окупації й десятиліття, коли їхню історію справді фальшували, — згадаймо радянську брехню про Катинь. Після цього фраза «від вас приховали минуле» звучить правдоподібно.",
             "Крім того, теорія лестить: замість складної історії вона дає славних предків і винуватців, які їх украли. Подібні міфи є в багатьох народів, і в українців теж."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Chronica_Polonorum_Lech_%26_Czech.jpg/960px-Chronica_Polonorum_Lech_%26_Czech.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Chronica_Polonorum_Lech_%26_Czech.jpg",
+            "w": 960,
+            "h": 983,
+            "caption": "Легендарні Лех і Чех. Ілюстрація з «Chronica Polonorum».",
+            "author": "Maciej Miechowita",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "potato-beetle",
@@ -281,7 +290,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Кожен міг вийти в поле й побачити ворога на власні очі. Коли перша половина розповіді очевидно правдива, другу перевіряють рідше.",
             "Іншої версії люди майже не чули: преса, радіо й кіно належали державі. Хоча багато хто не вірив, і «жук-диверсант» швидко став героєм анекдотів."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Colorado_potato_beetle.jpg/960px-Colorado_potato_beetle.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Colorado_potato_beetle.jpg",
+            "w": 960,
+            "h": 623,
+            "caption": "Колорадський жук.",
+            "author": "Scott Bauer, USDA ARS",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "emilcin",
@@ -421,7 +439,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Вольський не схожий на шахрая: літній селянин, якого сусіди вважали чесним. Нам легше повірити, що сталося диво, ніж що чесна людина могла помилитися.",
             "До того ж обидва пояснення звучать неймовірно: і прибульці, і таємний гіпнотизер. Коли простої відповіді немає, кожен обирає ту, що йому ближча."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Emilcin-pomnik.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Emilcin-pomnik.jpg",
+            "w": 818,
+            "h": 1228,
+            "caption": "Пам'ятник НЛО в Емільцині.",
+            "author": "Lukke at Polish Wikipedia",
+            "license": "CC BY-SA 2.5",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+          }
         }
       ]
     },
@@ -568,7 +596,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Поляки знали, що їм брехали: про Катинь союзники воліли мовчати. Тож офіційному звітові, який виключив саботаж, не назвавши причини, повірили небагато.",
             "Після Смоленської катастрофи 2010 року стара історія ожила: знову літак, знову керівник держави й знову тінь Катині. Такий збіг важко сприйняти як випадковість."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wladyslaw_Sikorski_2.jpg/960px-Wladyslaw_Sikorski_2.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Wladyslaw_Sikorski_2.jpg",
+            "w": 960,
+            "h": 1185,
+            "caption": "Генерал Владислав Сікорський.",
+            "author": "Collection of the Office of War Information",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "popieluszko",
@@ -708,7 +745,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Тут змова вже доведена, питання лише в її розмірі. Коли держава визнає, що її офіцери вбили священника, природно спитати, хто ще про це знав.",
             "Недовіру зміцнила сама влада: вона скоротила вбивцям строки, а архіви знищували. Люди бачать не випадкові прогалини, а приховування."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Jerzy_Popieluszko.jpg/960px-Jerzy_Popieluszko.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Jerzy_Popieluszko.jpg",
+            "w": 960,
+            "h": 1124,
+            "caption": "Священник Єжи Попелушко.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "jaroszewicz",
@@ -840,7 +886,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Жертва — людина, яка знала секрети держави, а докази зникли з поліцейської справи. Важко придумати кращий ґрунт для підозр.",
             "Звичайне пограбування здається надто дрібним поясненням для смерті прем'єра. Ми схильні шукати велику причину для великої події, навіть коли її немає."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Piotr_Jaroszewicz_1977.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Piotr_Jaroszewicz_1977.jpg",
+            "w": 779,
+            "h": 1011,
+            "caption": "Прем'єр Польщі Пйотр Ярошевич під час візиту до Бреди, 1977 рік.",
+            "author": "Bert Verhoeff for Anefo",
+            "license": "CC BY-SA 3.0 nl",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en"
+          }
         }
       ]
     },
@@ -1118,7 +1174,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Історія має справжні шматки: визнаний підпис, позичені з архіву папери, теку в домі генерала. З них легко скласти картину, у якій бракує лише зізнання.",
             "Багато поляків розчарувалися у змінах після 1989 року: одні збагатіли, інші втратили роботу. Думка, що головний герой був несправжнім, пояснює це розчарування."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/03.17_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C%E6%B3%A2%E8%98%AD%E5%89%8D%E7%B8%BD%E7%B5%B1%E8%8F%AF%E5%8B%92%E6%B2%99%E4%B9%99%E8%A1%8C%E3%80%8D_-_55151702432_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:03.17_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C%E6%B3%A2%E8%98%AD%E5%89%8D%E7%B8%BD%E7%B5%B1%E8%8F%AF%E5%8B%92%E6%B2%99%E4%B9%99%E8%A1%8C%E3%80%8D_-_55151702432_(cropped).jpg",
+            "w": 433,
+            "h": 548,
+            "caption": "Лех Валенса, 2026 рік.",
+            "author": "Taiwan Presidential Office",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+          }
         },
         {
           "id": "magdalenka",
@@ -1246,7 +1312,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Теорія виростає зі справжньої несправедливості: дехто з тих, хто служив режимові, після його падіння жив краще за його жертв. Таємна угода дає цьому просте пояснення.",
             "Додається й картинка. Кадри, де вчорашній в'язень цокається з учорашнім міністром, важко забути, хоч би скільки істориків пояснювали їхній контекст."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Okr%C4%85g%C5%82y_St%C3%B3%C5%82_Pa%C5%82ac_Prezydencki_2019.jpg/960px-Okr%C4%85g%C5%82y_St%C3%B3%C5%82_Pa%C5%82ac_Prezydencki_2019.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Okr%C4%85g%C5%82y_St%C3%B3%C5%82_Pa%C5%82ac_Prezydencki_2019.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Круглий стіл у Президентському палаці у Варшаві, 2019 рік.",
+            "author": "Dawid Drabik",
+            "license": "CC BY-SA 3.0 pl",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en"
+          }
         },
         {
           "id": "kielce-pogrom",
@@ -1382,7 +1458,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Комуністична влада справді фальшувала голосування, проводила показові процеси й провокації. Приписати їй іще одну здається логічним.",
             "Є й болючіша причина. Легше прийняти, що злочин спланували спецслужби, ніж те, що його скоїли сусіди."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Kielce_planty_plaque.jpg/960px-Kielce_planty_plaque.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Kielce_planty_plaque.jpg",
+            "w": 960,
+            "h": 1280,
+            "caption": "Меморіальна дошка на будинку по вулиці Планти, 7 у Кельцях.",
+            "author": "Halibutt, Ely1 (The new version)",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
         }
       ]
     }

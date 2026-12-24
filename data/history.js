@@ -152,7 +152,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Атлантида приваблює ідеєю «золотого віку»: колись люди знали більше, ніж зараз, і ці знання втрачено. Це романтична історія, яка робить минуле таємничим і цікавим.",
             "Крім того, вона дає просте пояснення складних речей. Замість тисячоліть повільного розвитку культур — одна загублена цивілізація, яка все пояснює. Такі історії легко продавати в книжках і телешоу, а сумнів археологів легко подати як «змову академічної науки»."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Atlantis_Kircher_Mundus_subterraneus_1678.jpg/960px-Atlantis_Kircher_Mundus_subterraneus_1678.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Atlantis_Kircher_Mundus_subterraneus_1678.jpg",
+            "w": 960,
+            "h": 638,
+            "caption": "Вигадана карта Атлантиди з книжки Атанасіуса Кірхера, 1678 рік. Південь — угорі.",
+            "author": "Athanasius Kircher",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "tartaria",
@@ -283,7 +292,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Тартарія дає відчуття відкриття: можна гуляти містом і «бачити» сліди загубленої цивілізації в кожному старому будинку. Візуальна природа теорії ідеально пасує до TikTok та Instagram.",
             "Водночас вона несе імперський підтекст. Ідея, що колись існувала велика держава від Європи до Америки з центром у Росії, зручна для російської пропаганди, яка будує міфи про «велику історію». Тому критичне ставлення до Тартарії — не лише питання історичної точності, а й інформаційної гігієни."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/1806_Cary_Map_of_Tartary_or_Central_Asia_-_Geographicus_-_Tartary-cary-1806.jpg/960px-1806_Cary_Map_of_Tartary_or_Central_Asia_-_Geographicus_-_Tartary-cary-1806.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:1806_Cary_Map_of_Tartary_or_Central_Asia_-_Geographicus_-_Tartary-cary-1806.jpg",
+            "w": 960,
+            "h": 877,
+            "caption": "Карта Тартарії, або Центральної Азії, Джона Кері, 1806 рік.",
+            "author": "John Cary",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "lemuria",
@@ -402,7 +420,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ідея загубленого раю і давньої мудрої раси повторюється в міфах багатьох народів. Лемурія пропонує цю історію з «науковим» корінням, яке робить її правдоподібнішою.",
             "Мало хто знає, що гіпотеза була відкинута. Людина, яка читає, що «науковці колись припускали Лемурію», може подумати, що вона досі актуальна."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Hypothetical_sketch_of_the_monophylitic_origin_and_of_the_diffusion_of_the_12_varieties_of_men_from_Lemuria_over_the_earth_LCCN2014649358_%28cropped%29.jpg/960px-Hypothetical_sketch_of_the_monophylitic_origin_and_of_the_diffusion_of_the_12_varieties_of_men_from_Lemuria_over_the_earth_LCCN2014649358_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Hypothetical_sketch_of_the_monophylitic_origin_and_of_the_diffusion_of_the_12_varieties_of_men_from_Lemuria_over_the_earth_LCCN2014649358_(cropped).jpg",
+            "w": 960,
+            "h": 581,
+            "caption": "Гіпотетична карта розселення людства з Лемурії, XIX століття.",
+            "author": "Popular Graphic Arts",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -527,7 +554,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Раннє Середньовіччя справді маловідоме широкій публіці, а самі історики називають його «темними віками». Це створює враження, що про той час нічого не відомо, і його легко «викреслити».",
             "Гіпотеза пропонує захопливу інтелектуальну гру: сумнів у фундаментальних датах, які всі приймають на віру. Це приваблює людей, яким подобається думати, що вони бачать те, чого не помічають інші."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Charlemagne_denier_Mayence_812_814.jpg/960px-Charlemagne_denier_Mayence_812_814.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg",
+            "w": 960,
+            "h": 960,
+            "caption": "Денарій Карла Великого, 812–814 роки — саме з «вигаданих» століть.",
+            "author": "Національна бібліотека Франції",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "shakespeare",
@@ -656,7 +692,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Теорія спирається на інтуїцію: геній має бути незвичайною людиною з незвичайною біографією. Звичайне життя провінційного актора здається невідповідним для автора «Гамлета».",
             "Дослідники також зазначають класовий підтекст: ідея, що син рукавичника не міг стати найбільшим письменником, а ним мав бути аристократ. Ця упередженість виникла саме в XIX столітті, коли культ генія зустрівся з класовими уявленнями."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/William_Shakespeare_-_First_Folio_1623.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_-_First_Folio_1623.jpg",
+            "w": 900,
+            "h": 1450,
+            "caption": "Титульна сторінка Першого фоліо Шекспіра, 1623 рік.",
+            "author": "William Shakespeare",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "mozart-salieri",
@@ -781,7 +826,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Історія ідеальна для драми: геній, заздрісник, отрута, таємниця. Мистецтво підсилює її, бо «Амадей» — блискучий фільм, і глядачі сприймають його як біографію.",
             "Смерть молодого генія завжди здається несправедливою і вимагає пояснення. Ідея, що його вбили, дає ворога, якого можна звинуватити, замість безглуздої хвороби."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Antonio_Salieri_painted_by_Joseph_Willibrord_M%C3%A4hler.jpg/960px-Antonio_Salieri_painted_by_Joseph_Willibrord_M%C3%A4hler.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Antonio_Salieri_painted_by_Joseph_Willibrord_M%C3%A4hler.jpg",
+            "w": 960,
+            "h": 1243,
+            "caption": "Антоніо Сальєрі. Портрет роботи Йозефа Вілліброрда Мелера.",
+            "author": "Joseph Willibrord Mähler",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "nero-rome",
@@ -899,7 +953,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Нерон мав жахливу репутацію: він убив власну матір і дружину. Тиранові з такою біографією легко приписати будь-який злочин.",
             "Історію пишуть переможці, а після смерті Нерона нові імператори зацікавлені в тому, щоб очорнити його. Сенаторська аристократія, яка писала історію, ненавиділа його, і її погляд став загальноприйнятим."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Robert%2C_Hubert_-_Incendie_%C3%A0_Rome_-.jpg/960px-Robert%2C_Hubert_-_Incendie_%C3%A0_Rome_-.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Robert,_Hubert_-_Incendie_%C3%A0_Rome_-.jpg",
+            "w": 960,
+            "h": 764,
+            "caption": "«Пожежа Рима». Картина Юбера Робера.",
+            "author": "Hubert Robert",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "great-wall-space",
@@ -1009,7 +1072,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Міф поєднує захоплення двома великими досягненнями — Великою стіною і космічними польотами. Він звучить як цікавий факт, який хочеться переказати.",
             "Більшість людей ніколи не бувала в космосі, тож перевірити твердження неможливо. А довжина стіни інтуїтивно здається достатнім аргументом, хоча фізика видимості працює інакше."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+            "w": 960,
+            "h": 638,
+            "caption": "Велика китайська стіна, ділянка Цзіньшаньлін.",
+            "author": "Severin.stalder",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "piltdown",
@@ -1131,7 +1204,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Пілтдаун — доведена фальсифікація, і його часто використовують креаціонисти як аргумент проти еволюції. Логіка така: якщо вчені помилилися тут, то й інші знахідки можуть бути підробками.",
             "Але насправді Пілтдаун показує протилежне. Підробку викрили самі вчені, а сотні справжніх знахідок, від неандертальців до австралопітеків, перевірені різними методами і різними дослідниками по всьому світу."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Piltdown_gang_%28dark%29.jpg/960px-Piltdown_gang_%28dark%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Piltdown_gang_(dark).jpg",
+            "w": 960,
+            "h": 701,
+            "caption": "Дослідники вивчають «пілтдаунський череп». Картина Джона Кука, 1915 рік.",
+            "author": "John Cooke",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "london-fire",
@@ -1257,7 +1339,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "У кризові моменти люди шукають винного серед «чужих». Пожежа, війна і релігійна ворожнеча створили ідеальні умови, щоб звинуватити католиків та іноземців.",
             "Офіційне визнання на Монументі майже 150 років надавало версії ваги. Те, що закарбовано в камені в центрі столиці, сприймається як історична правда."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Great_Fire_London.jpg/960px-Great_Fire_London.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Great_Fire_London.jpg",
+            "w": 960,
+            "h": 559,
+            "caption": "Велика лондонська пожежа 1666 року. Картина невідомого художника.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "lincoln-kennedy",
@@ -1367,7 +1458,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Обидва вбивства стали національними травмами, і люди шукали в них глибшого сенсу. Список збігів натякає на якийсь вищий порядок, що приховується за трагедіями.",
             "Людський мозок погано оцінює ймовірності і запам'ятовує збіги, а не відмінності. Тому такі списки здаються неймовірними, хоча статистично вони цілком звичайні."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/960px-Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+            "w": 960,
+            "h": 1237,
+            "caption": "Авраам Лінкольн, 1863 рік.",
+            "author": "Alexander Gardner",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -1503,7 +1603,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Друга світова війна дала світу радар, атомну бомбу і реактивні літаки. Ідея, що секретні лабораторії могли зробити ще дивовижнішу річ, здається правдоподібною.",
             "Легенда також пов'язана з ім'ям Ейнштейна, який консультував ВМС. Прихильники стверджують, що експеримент перевіряв його «єдину теорію поля», хоча Ейнштейн працював над вибухівкою, а єдину теорію поля так і не створив."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/USS_Eldridge_%28DE-173%29_underway%2C_circa_in_1944.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:USS_Eldridge_(DE-173)_underway,_circa_in_1944.jpg",
+            "w": 729,
+            "h": 398,
+            "caption": "Есмінець «Елдрідж», близько 1944 року.",
+            "author": "U.S. Navy",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "pearl-harbor",
@@ -1634,7 +1743,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Перл-Гарбор був шоком для країни, яка вважала себе захищеною океанами. Коли з'ясувалося, що спецслужби читали японські коди, багатьом здалося неймовірним, що атака стала несподіванкою. Пояснення «провал розвідки» звучить гірше, ніж «свідома жертва заради великої мети».",
             "Теорію також підтримували політичні мотиви: ізоляціоністи і противники Рузвельта використовували її, щоб довести, що він втягнув США у війну обманом. Пізніше вона стала шаблоном для інших теорій, наприклад про 11 вересня."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Attack_on_Pearl_Harbor_Japanese_planes_view.jpg/960px-Attack_on_Pearl_Harbor_Japanese_planes_view.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Attack_on_Pearl_Harbor_Japanese_planes_view.jpg",
+            "w": 960,
+            "h": 681,
+            "caption": "Перл-Гарбор під час атаки, знято з японського літака.",
+            "author": "Imperial Japanese Navy",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "lusitania",
@@ -1756,7 +1874,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Справжні факти — боєприпаси на борту, заперечення уряду, лист Черчилля і відсутність супроводу — складаються в переконливу картину. Коли уряд бреше про одне, легко повірити, що він приховує щось більше.",
             "До того ж «Лузітанія» стала інструментом пропаганди, яка допомогла налаштувати американців проти Німеччини. Наслідки виглядають як мотив, хоча США вступили у війну лише через два роки і з інших причин."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/RMS_Lusitania_coming_into_port%2C_possibly_in_New_York%2C_1907-13-crop.jpg/960px-RMS_Lusitania_coming_into_port%2C_possibly_in_New_York%2C_1907-13-crop.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:RMS_Lusitania_coming_into_port,_possibly_in_New_York,_1907-13-crop.jpg",
+            "w": 960,
+            "h": 617,
+            "caption": "«Лузітанія» заходить у порт.",
+            "author": "George Grantham Bain",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "titanic-olympic",
@@ -1894,7 +2021,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "«Титанік» — одна з найвідоміших катастроф в історії, і чим більше про неї говорять, тим сильніше бажання знайти «справжню» історію. Теорія підміни перетворює трагедію на детектив із шахрайством і жадібністю.",
             "Вона також використовує реальні деталі: схожість кораблів, аварію «Олімпіка», відсутність Моргана на борту. Коли кожен окремий факт правдивий, легко повірити, що й висновок, зроблений з них, правильний."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Olympic_and_Titanic.jpg/960px-Olympic_and_Titanic.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Olympic_and_Titanic.jpg",
+            "w": 960,
+            "h": 724,
+            "caption": "«Олімпік» і «Титанік» (праворуч) поруч у Белфасті, 6 березня 1912 року.",
+            "author": "автор не вказаний",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "nazi-gold-train",
@@ -2011,7 +2147,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Наприкінці війни нацисти справді ховали цінності, і частину з них досі не знайдено. Це робить кожну нову історію про скарб правдоподібною.",
             "Ажіотаж 2015 року підтримували і медіа, і місцева влада, і туристичний бізнес. Коли заступник міністра каже про «99% впевненості», люди вірять, навіть якщо згодом знахідка не підтверджується."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Komplex_Os%C3%B3wka_in_2014_%2815%29.JPG/960px-Komplex_Os%C3%B3wka_in_2014_%2815%29.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:Komplex_Os%C3%B3wka_in_2014_(15).JPG",
+            "w": 960,
+            "h": 1360,
+            "caption": "Підземний комплекс Осувка — частина нацистського проєкту «Різе».",
+            "author": "Chmee2",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "katyn",
@@ -2138,7 +2284,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Десятиліттями державна пропаганда СРСР і комуністичної Польщі повторювала версію про німецький злочин. Люди виростали, не чуючи іншої версії, а ті, хто знав правду, мовчали.",
             "Сьогодні заперечення Катині пов'язане з ширшим небажанням визнавати злочини радянського режиму. Воно повторює ту саму логіку, що й заперечення Голодомору."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Kyiv_Bykivnia_central_monument.JPG/960px-Kyiv_Bykivnia_central_monument.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:Kyiv_Bykivnia_central_monument.JPG",
+            "w": 960,
+            "h": 711,
+            "caption": "Центральний пам'ятник на Биківнянських могилах у Києві.",
+            "author": "Levchuk Volodymyr (UAWeBeR)",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         }
       ]
     },
@@ -2271,7 +2427,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Піраміди вражають масштабом і точністю, і багатьом важко повірити, що їх збудували без сучасних технологій. Ідея прихованих знань здається логічнішою, ніж праця тисяч людей протягом десятиліть.",
             "Телепередачі з красивими кадрами і впевненими експертами роблять ці теорії переконливими. Пояснення єгиптологів складніші і рідше звучать на екрані."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Dendera_Krypta_48_%28cropped%29.jpg/960px-Dendera_Krypta_48_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Dendera_Krypta_48_(cropped).jpg",
+            "w": 960,
+            "h": 612,
+            "caption": "Рельєф у крипті храму Гатор у Дендері, який називають «лампою».",
+            "author": "Olaf Tausch",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+          }
         },
         {
           "id": "antikythera",
@@ -2385,7 +2551,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Механізм справді не має відомих аналогів, і його складність шокує. Людям здається неможливим, що античні греки могли створити щось подібне до годинника XVIII століття.",
             "Це питання недооцінки давніх людей. Ми звикли думати про технологічний прогрес як про лінійний рух, тому все складне в минулому здається загадкою. Насправді давні суспільства мали власні вершини знань, які потім втрачалися."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Antikythera_Fragment_A_%28Front%29.webp/960px-Antikythera_Fragment_A_%28Front%29.webp",
+            "page": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Front).webp",
+            "w": 960,
+            "h": 960,
+            "caption": "Найбільший фрагмент Антикітерського механізму.",
+            "author": "Logg Tandy",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+          }
         },
         {
           "id": "pyramids-slaves",
@@ -2503,7 +2679,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Образ рабів під батогами поєднує античні тексти, Біблію і Голлівуд. Він став настільки звичним, що мало хто сумнівається в ньому.",
             "Важко уявити, що таку грандіозну споруду можна збудувати без примусу. Але сучасна археологія показує, що організація і забезпечення робітників були ефективнішими, ніж жорстокість."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg/960px-Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+            "w": 960,
+            "h": 540,
+            "caption": "Піраміда Хуфу в Гізі.",
+            "author": "Douwe C. van der Zee",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "vikings-america",
@@ -2625,7 +2811,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "У цьому випадку вірити варто: факти підтверджені. Але популярність теми породжує і хибні «докази», наприклад Кенсінгтонський рунічний камінь у Міннесоті чи «Карту Вінланду», які виявилися підробками.",
             "Справжні факти про вікінгів часто змішують з вигадками, тому важливо розрізняти підтверджене поселення на Ньюфаундленді і сумнівні знахідки на території США."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Authentic_Viking_recreation.jpg/960px-Authentic_Viking_recreation.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Authentic_Viking_recreation.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Реконструкція поселення вікінгів у Ньюфаундленді, Канада.",
+            "author": "Dylan Kereluk from White Rock, Canada",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         },
         {
           "id": "medieval-flat",
@@ -2747,7 +2943,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Міф пропонує просту історію прогресу: темне Середньовіччя, а потім світле Відродження. Така схема зручна для навчання і популярної культури.",
             "Деякі середньовічні автори справді вірили в пласку Землю, наприклад Лактанцій і Козьма Індикоплов. Але вони були винятками, і їх цитують, щоб узагальнити на всю епоху."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Sacrobosco_Lunar_eclipse.jpg/960px-Sacrobosco_Lunar_eclipse.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Sacrobosco_Lunar_eclipse.jpg",
+            "w": 960,
+            "h": 964,
+            "caption": "Пояснення місячного затемнення у підручнику Сакробоско: Земля — куля.",
+            "author": "автор не вказаний",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -2883,7 +3088,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Нерозкрита справа залишає порожнечу, яку хочеться заповнити. Чим відоміший підозрюваний, тим захопливіша історія.",
             "Версія про королівську родину також відображала соціальну напругу: бідні жінки гинуть, а еліта, ймовірно, прикриває своїх. Ця ідея резонувала з реальною несправедливістю вікторіанського Лондона."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/JacktheRipper1888.jpg/960px-JacktheRipper1888.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:JacktheRipper1888.jpg",
+            "w": 960,
+            "h": 1017,
+            "caption": "Ілюстрація з Illustrated London News, жовтень 1888 року.",
+            "author": "R. Taylor",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "earhart",
@@ -3009,7 +3223,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ергарт була однією з найвідоміших жінок свого часу, символом сміливості і незалежності. Її зникнення без сліду здається несправедливим і вимагає пояснення.",
             "Кілька версій мають справжні непрямі докази, а пошуки досі тривають. Це підтримує інтерес: здається, що відповідь от-от знайдуть."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra%2C_small_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra,_small_(cropped).jpg",
+            "w": 689,
+            "h": 926,
+            "caption": "Амелія Ергарт біля свого літака «Локгід Електра».",
+            "author": "Underwood & Underwood",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "roanoke",
@@ -3131,7 +3354,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Таємниця має всі елементи трагедії: зникла колонія, перша англійська дитина в Америці і загадкове слово на стовпі. Тому вона стала частиною американського фольклору і надихає фільми й серіали.",
             "Надприродні версії з'являються, бо відповіді досі немає. Але реальні пояснення цілком логічні і пов'язані з виживанням у важких умовах."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/William_Ludwell_Sheppard_%26_William_James_Linton_-_CROATOAN%2C_The_Lost_Colony_%28John_White%29.jpg/960px-William_Ludwell_Sheppard_%26_William_James_Linton_-_CROATOAN%2C_The_Lost_Colony_%28John_White%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:William_Ludwell_Sheppard_%26_William_James_Linton_-_CROATOAN,_The_Lost_Colony_(John_White).jpg",
+            "w": 960,
+            "h": 598,
+            "caption": "Джон Вайт знаходить напис CROATOAN. Гравюра XIX століття.",
+            "author": "William Ludwell Sheppard, William James Linton",
+            "license": "без відомих обмежень",
+            "licenseUrl": "https://www.flickr.com/commons/usage/"
+          }
         },
         {
           "id": "mary-celeste",
@@ -3248,7 +3481,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Порожній корабель посеред океану — один з найсильніших образів таємниці. Він залишає місце для уяви, і кожен може запропонувати власну версію.",
             "Художні деталі Конан Дойла зробили історію ще загадковішою. Без них таємниця не здавалася б такою неймовірною."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Mary_Celeste_as_Amazon_in_1861_%28cropped%29.jpg/960px-Mary_Celeste_as_Amazon_in_1861_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Mary_Celeste_as_Amazon_in_1861_(cropped).jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Майбутня «Мері Селест», тоді ще «Амазонка», 1861 рік.",
+            "author": "ймовірно, Оноре Пеллегрен",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "princes-tower",
@@ -3374,7 +3616,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Історія двох дітей, що зникли у фортеці, глибоко зворушує. Вона викликає емоції, і люди хочуть знайти винного.",
             "Шекспірівський Річард — один з найвідоміших лиходіїв у літературі. Його образ сформував уявлення мільйонів, хоча реальний Річард, можливо, був не таким."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Princes_in_the_Tower_by_John_Everett_Millais_%281878%29.png/960px-The_Princes_in_the_Tower_by_John_Everett_Millais_%281878%29.png",
+            "page": "https://commons.wikimedia.org/wiki/File:The_Princes_in_the_Tower_by_John_Everett_Millais_(1878).png",
+            "w": 960,
+            "h": 1593,
+            "caption": "«Принци в Тауері». Картина Джона Еверетта Мілле, 1878 рік.",
+            "author": "John Everett Millais",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "napoleon-poison",
@@ -3496,7 +3747,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Наполеон мав багато ворогів, а британці тримали його в полоні. Ідея, що його повільно отруїли, здається логічною політичною мотивацією.",
             "Хімічний аналіз здається науковим доказом, а пояснення, чому миш'як був у волоссі всіх людей того часу, складніше і менш відоме."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Longwood_House.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Longwood_House.jpg",
+            "w": 488,
+            "h": 481,
+            "caption": "Лонгвуд-гаус на острові Святої Єлени, де Наполеон прожив останні роки.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "ninth-legion",
@@ -3626,7 +3886,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Образ римського легіону, що зник у тумані, надзвичайно кінематографічний. Роман Сатклифф став класикою дитячої літератури, і його читали покоління британців.",
             "Відсутність точної відповіді дає простір для уяви. А романтична версія звучить цікавіше за сухі дані про переведення легіону на інший кордон."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Reading_Museum_%287690312264%29.jpg/960px-Reading_Museum_%287690312264%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Reading_Museum_(7690312264).jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Сілчестерський орел у музеї Редінга.",
+            "author": "Carole Raddato from FRANKFURT, Germany",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+          }
         }
       ]
     },
@@ -3771,7 +4041,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Смерть Гітлера була відома лише зі слів людей у бункері та з радянських документів, які роками ховали. Коли немає тіла, яке можна показати світові, з'являється простір для сумнівів.",
             "Крім того, історія про втечу дає відчуття, що справедливість не настала, а зло вислизнуло. Це поєднується з реальними історіями нацистів, які прожили спокійне життя в Південній Америці, — і робить міф емоційно переконливим."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Stars_%26_Stripes_%26_Hitler_Dead2.jpg/960px-Stars_%26_Stripes_%26_Hitler_Dead2.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Stars_%26_Stripes_%26_Hitler_Dead2.jpg",
+            "w": 960,
+            "h": 1369,
+            "caption": "Газета Stars and Stripes повідомляє про смерть Гітлера, травень 1945 року.",
+            "author": "US Army",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "billy-kid",
@@ -3893,7 +4172,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Біллі Кід — легенда, і багато хто хоче, щоб він вижив. Історія про те, що молодий бандит обдурив шерифа і прожив довге життя, звучить як фінал фільму.",
             "Відсутність ДНК-аналізу залишає формальне місце для сумніву. А в містечку Ніко, де жив Браші Білл, є музей на його честь, що підтримує легенду."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Billy_the_Kid_tintype%2C_Fort_Sumner%2C_1879-80-Edit2.jpg/960px-Billy_the_Kid_tintype%2C_Fort_Sumner%2C_1879-80-Edit2.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Billy_the_Kid_tintype,_Fort_Sumner,_1879-80-Edit2.jpg",
+            "w": 960,
+            "h": 1516,
+            "caption": "Єдиний загальновизнаний портрет Біллі Кіда, 1879–1880 роки.",
+            "author": "Ben Wittick",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "jesse-james",
@@ -4018,7 +4306,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Легенди про героїв, які обдурили смерть, з'являються навколо багатьох відомих людей. Вони продовжують історію і дають надію, що героя не вдалося знищити.",
             "Джессі Джеймс був народним героєм для багатьох жителів Півдня після Громадянської війни. Ідея, що він вижив і обдурив владу, мала для них символічне значення."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Jesse_James_NYPost.jpg/960px-Jesse_James_NYPost.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Jesse_James_NYPost.jpg",
+            "w": 960,
+            "h": 1224,
+            "caption": "Джессі Джеймс.",
+            "author": "автор невідомий, Бібліотека Конгресу США",
+            "license": "суспільне надбання"
+          }
         }
       ]
     }

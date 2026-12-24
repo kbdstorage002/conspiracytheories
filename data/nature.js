@@ -147,7 +147,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Бігфут — образ дикої природи, яку ще не підкорила людина. Віра в нього підтримує романтичне уявлення, що в лісах є таємниці, яких наука ще не розгадала.",
             "Також це спільнота й хобі: пошуки Бігфута — привід ходити в ліс, обговорювати знахідки, дивитися шоу. Для багатьох це радше розвага, ніж серйозне переконання, але вона підтримує легенду живою."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Patterson%E2%80%93Gimlin_film_-_Frame_352.png/960px-Patterson%E2%80%93Gimlin_film_-_Frame_352.png",
+            "page": "https://commons.wikimedia.org/wiki/File:Patterson%E2%80%93Gimlin_film_-_Frame_352.png",
+            "w": 960,
+            "h": 678,
+            "caption": "Кадр 352 із фільму Паттерсона — Гімліна.",
+            "author": "Roger Patterson and Robert Gimlin",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "chupacabra",
@@ -265,7 +274,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Фермери, які втрачають худобу, хочуть знайти пояснення. Таємничий звір здається логічнішим, ніж звичайна собака.",
             "Легенда стала частиною латиноамериканської культури, з'являється у фільмах, мультфільмах і піснях. Це підтримує її популярність."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Dogmangeeee.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Dogmangeeee.jpg",
+            "w": 597,
+            "h": 444,
+            "caption": "Собака з коростою: таких тварин часто приймають за чупакабру.",
+            "author": "PER9000",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "yeti",
@@ -391,7 +409,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Гімалаї — одне з найменш досліджених місць на Землі. Ідея, що там може ховатися невідома істота, здається можливою.",
             "Легенди шерпів і повідомлення відомих альпіністів надають теорії авторитету."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Medv%C4%9Bd_plav%C3%BD_%28Ursus_arctos_isabellinus%29.jpg/960px-Medv%C4%9Bd_plav%C3%BD_%28Ursus_arctos_isabellinus%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Medv%C4%9Bd_plav%C3%BD_(Ursus_arctos_isabellinus).jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Гімалайський бурий ведмідь — ймовірне джерело багатьох «слідів єті».",
+            "author": "Zoo Hluboka",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "mothman",
@@ -516,7 +544,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Збіг спостережень з трагедією на мосту створює враження зловісного пророцтва. Люди шукають знаки, які могли б пояснити несподівані катастрофи.",
             "Книжка Кіла і фільм 2002 року надали легенді атмосфери таємниці і зробили її відомою у світі."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Silver_Bridge%2C_1928.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Silver_Bridge,_1928.jpg",
+            "w": 286,
+            "h": 154,
+            "caption": "Срібний міст у Пойнт-Плезант, 1928 рік.",
+            "author": "автор не вказаний",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "thylacine",
@@ -642,7 +679,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Тасманія має великі дикі території, де тварина могла б ховатися. Деякі інші тварини, які вважалися вимерлими, були знайдені знову.",
             "Тилацин — символ втрати через людську діяльність. Віра в його виживання — це надія, що помилку можна виправити."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Thylacinus_cropped.png/960px-Thylacinus_cropped.png",
+            "page": "https://commons.wikimedia.org/wiki/File:Thylacinus_cropped.png",
+            "w": 960,
+            "h": 683,
+            "caption": "Самець і самиця тасманійського тигра.",
+            "author": "E.J. Keller",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "cattle-mutilations",
@@ -764,7 +810,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Для фермерів втрата худоби — великий удар, а «хірургічні» рани виглядають надто дивно, щоб бути природними.",
             "Чутки про НЛО і таємні програми уряду були поширені в 1970-х. Каліцтва вписувалися в цей образ."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cow_%28Fleckvieh_breed%29_Oeschinensee_Slaunger_2009-07-07.jpg/960px-Cow_%28Fleckvieh_breed%29_Oeschinensee_Slaunger_2009-07-07.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Cow_(Fleckvieh_breed)_Oeschinensee_Slaunger_2009-07-07.jpg",
+            "w": 960,
+            "h": 643,
+            "caption": "Корова на пасовищі.",
+            "author": "Kim Hansen",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         }
       ]
     },
@@ -884,7 +940,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ніхто серйозно не вірить, що птахи — дрони. Але рух показує, як теорії змови будуються на «доказах», які легко підігнати.",
             "Люди долучаються до руху, бо він дає відчуття спільноти і гумору в світі, переповненому дезінформацією."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/%22Birds_Aren%27t_Real%22_billboard_in_Memphis_%28cropped%29.jpg/960px-%22Birds_Aren%27t_Real%22_billboard_in_Memphis_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:%22Birds_Aren%27t_Real%22_billboard_in_Memphis_(cropped).jpg",
+            "w": 960,
+            "h": 503,
+            "caption": "Білборд руху «Птахи несправжні» в Мемфісі.",
+            "author": "Andrewj0131",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "finland",
@@ -997,7 +1063,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Мало хто вірить у це всерйоз. Але жарт привабливий через свою абсурдну «логіку».",
             "Він також висміює теорії змови, які мають схожу структуру: беруть реальні факти і вплітають їх у неймовірну історію."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Suomenlinna_%28cropped%29.jpg/960px-Suomenlinna_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Suomenlinna_(cropped).jpg",
+            "w": 960,
+            "h": 540,
+            "caption": "Фортеця Суоменлінна біля Гельсінкі.",
+            "author": "Michal Pise, Michal.Pise",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         },
         {
           "id": "drop-bears",
@@ -1111,7 +1187,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Туристи чують про небезпечних тварин Австралії і готові повірити в ще одну. Серйозний тон розповідачів робить жарт переконливим.",
             "Жарт став частиною культури, і його підтримують навіть офіційні установи, що додає йому «автентичності»."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Koala_climbing_tree.jpg/960px-Koala_climbing_tree.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg",
+            "w": 960,
+            "h": 944,
+            "caption": "Звичайна коала, національний парк Грейт-Отвей, Австралія.",
+            "author": "Diliff",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "jackalope",
@@ -1221,7 +1307,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Реальні кролики з наростами можуть виглядати як рогаті зайці, і це надає легенді реальної основи.",
             "Сувеніри і жартівливі «ліцензії» підтримують гру, у яку охоче грають і місцеві, і туристи."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Unlucky_Jackalope_4891624513.jpg/960px-Unlucky_Jackalope_4891624513.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Unlucky_Jackalope_4891624513.jpg",
+            "w": 960,
+            "h": 824,
+            "caption": "Опудало джекалопа.",
+            "author": "CGP Grey",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         },
         {
           "id": "spiders-sleep",
@@ -1335,7 +1431,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "«Факт» звучить неприємно, але правдоподібно. Ми не знаємо, що відбувається, поки спимо, тож здається, що це можливо.",
             "Повторення у списках «дивних фактів» створює враження, що це загальновідома істина."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Araneus_diadematus_%28Clerck%2C_1757%29.JPG/960px-Araneus_diadematus_%28Clerck%2C_1757%29.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:Araneus_diadematus_(Clerck,_1757).JPG",
+            "w": 960,
+            "h": 618,
+            "caption": "Павук-хрестовик.",
+            "author": "Michael Gäbler",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         }
       ]
     },
@@ -1476,7 +1582,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Бермудський трикутник — класична історія, яку легко розповідати: невідоме, таємничі зникнення, безмежний океан. Книжки й фільми 1970-х зробили його брендом, і «трикутник» став синонімом таємниці.",
             "Також діє ефект підтвердження: кожну нову аварію в районі одразу пов'язують з легендою, а аналогічні аварії деінде залишаються непоміченими. Через це складається враження, що «трикутник» особливий."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Bermuda_Triangle.png",
+            "page": "https://commons.wikimedia.org/wiki/File:Bermuda_Triangle.png",
+            "w": 528,
+            "h": 396,
+            "caption": "Бермудський трикутник на карті.",
+            "author": "Alphaios, Majestic",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "denver-airport",
@@ -1602,7 +1717,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Незвична архітектура, дивні фрески і масонська табличка створюють атмосферу таємниці. Перевищення бюджету на мільярди доларів виглядає підозріло.",
             "Аеропорт став «культовим» місцем для конспірологів, і кожен новий відвідувач шукає «докази»."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/DenverAirport2023.jpg/960px-DenverAirport2023.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:DenverAirport2023.jpg",
+            "w": 960,
+            "h": 540,
+            "caption": "Міжнародний аеропорт Денвера, 2023 рік.",
+            "author": "Murphpics",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "seed-vault",
@@ -1854,7 +1979,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Антарктида далека і малодоступна для звичайних людей. Тому легко повірити, що там є щось приховане.",
             "Теорія є частиною ширшого руху «пласкої Землі», який пропонує альтернативну картину світу і спільноту для своїх прихильників."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Vernadsky_Station_in_January_2014.JPG/960px-Vernadsky_Station_in_January_2014.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:Vernadsky_Station_in_January_2014.JPG",
+            "w": 960,
+            "h": 540,
+            "caption": "Українська антарктична станція «Академік Вернадський», січень 2014 року.",
+            "author": "Lewnwdc77",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "skinwalker",
@@ -1979,7 +2114,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Участь Пентагону і мільярдера надає історії серйозності. Якщо уряд фінансував дослідження, здається, що там щось є.",
             "Віддалене місце, індіанські легенди і телешоу створюють привабливий образ «містичного» місця."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Skinwalker_Ranch_%2810393732103%29.jpg/960px-Skinwalker_Ranch_%2810393732103%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Skinwalker_Ranch_(10393732103).jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Біля в'їзду на Ранчо Скінвокер.",
+            "author": "Paul from USA",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+          }
         },
         {
           "id": "bloop",
@@ -2097,7 +2242,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Океан великий і загадковий, а більшість його глибин не досліджені. Ідея невідомої гігантської тварини здається можливою.",
             "Зв'язок з Лавкрафтом і Ктулху надав звуку культового статусу серед фанатів горору."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Bloop.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Bloop.jpg",
+            "w": 316,
+            "h": 203,
+            "caption": "Спектрограма звуку «Блуп».",
+            "author": "National Oceanic and Atmospheric Administration",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "yellowstone",
@@ -2231,7 +2385,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Супервиверження — реальна загроза в далекому майбутньому, і його наслідки були б катастрофічними. Ця реальність робить страхи природними.",
             "Недовіра до урядів підживлює підозри, що дані приховують, хоча вони відкриті для всіх."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Yellowstone_River_in_Hayden_Valley.jpg/960px-Yellowstone_River_in_Hayden_Valley.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Yellowstone_River_in_Hayden_Valley.jpg",
+            "w": 960,
+            "h": 632,
+            "caption": "Річка Єллоустоун у долині Гейден.",
+            "author": "Ed Austin/Herb Jones",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "fish-rain",
@@ -2349,7 +2512,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Це не теорія змови, а реальне явище, яке звучить неймовірно. Його включили до каталогу як приклад того, що не все дивне є вигадкою.",
             "Біблійні образи «кари з неба» і давні описи роблять явище містичним в очах багатьох."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/20292-water_spout_%2833100811810%29.jpg/960px-20292-water_spout_%2833100811810%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:20292-water_spout_(33100811810).jpg",
+            "w": 960,
+            "h": 639,
+            "caption": "Водяний смерч.",
+            "author": "oliver.dodd",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         }
       ]
     },
@@ -2486,7 +2659,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Для деяких людей існування динозаврів суперечить буквальному прочитанню Біблії. Заперечення динозаврів — спосіб захистити свої переконання.",
             "Недовіра до науки і «офіційних джерел» підживлює ідею, що всі вчені змовилися."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/FMNH_SUE_Trex.jpg/960px-FMNH_SUE_Trex.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:FMNH_SUE_Trex.jpg",
+            "w": 960,
+            "h": 641,
+            "caption": "Скелет тиранозавра Сью у Філдівському музеї, Чикаго.",
+            "author": "Evolutionnumber9",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "giants-smithsonian",
@@ -2608,7 +2791,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Міфи про велетнів є в багатьох культурах, і релігійні тексти надають їм авторитету.",
             "Фото з розкопок виглядають переконливо, а історії про «приховування» роблять їх ще цікавішими."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Cardiff_giant_exhumed_1869.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Cardiff_giant_exhumed_1869.jpg",
+            "w": 512,
+            "h": 354,
+            "caption": "«Кардіффського велетня» викопують із землі, 1869 рік.",
+            "author": "автор не вказаний",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -2753,7 +2945,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Нессі — легенда з душею: мила, загадкова, не страшна. Її люблять не лише як таємницю, а як символ Шотландії. Для багатьох віра в Нессі — радше гра і приємна таємниця, ніж серйозне переконання.",
             "Легенду підтримує і економіка: туризм, сувеніри, музеї. Місцеві мешканці і бізнеси зацікавлені в тому, щоб історія жила. А кожен новий «доказ» гарантує увагу медіа."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/LochNessUrquhart.jpg/960px-LochNessUrquhart.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:LochNessUrquhart.jpg",
+            "w": 960,
+            "h": 636,
+            "caption": "Озеро Лох-Несс і замок Еркарт.",
+            "author": "Sam Fentress",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+          }
         },
         {
           "id": "megalodon",
@@ -2878,7 +3080,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Океан глибокий і погано досліджений, і там дійсно відкривають нові види. Тому ідея, що там ховається гігантська акула, здається можливою.",
             "Фільми і псевдодокументальні шоу роблять мегалодона знайомим і «реальним» для мільйонів людей."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Megalodon_jaw%2C_Tellus_Science_Museum.jpg/960px-Megalodon_jaw%2C_Tellus_Science_Museum.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Megalodon_jaw,_Tellus_Science_Museum.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Реконструкція щелеп мегалодона в музеї Теллус, Джорджія.",
+            "author": "JJonahJackalope",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "kraken",
@@ -3003,7 +3215,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Легенда має реальну основу, тому віра в кракена частково виправдана. Гігантські кальмари реальні, хоч і не такі великі, як у легендах.",
             "Розповіді моряків про величезних тварин, яких вони не могли пояснити, створили образ морського чудовиська."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Giant_squid_Ranheim.jpg/960px-Giant_squid_Ranheim.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Giant_squid_Ranheim.jpg",
+            "w": 960,
+            "h": 1440,
+            "caption": "Гігантський кальмар, знайдений біля Тронгейма, 1954 рік.",
+            "author": "NTNU Vitenskapsmuseet",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         },
         {
           "id": "mermaids",
@@ -3125,7 +3347,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Русалки — частина культури і мистецтва, і віра в них має романтичну привабливість.",
             "Псевдодокументальні фільми використовують наукову мову і серйозний тон, що робить вигадку переконливою."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/John_William_Waterhouse_A_Mermaid.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_A_Mermaid.jpg",
+            "w": 825,
+            "h": 1200,
+            "caption": "«Русалка». Картина Джона Вільяма Вотергауса.",
+            "author": "John William Waterhouse",
+            "license": "суспільне надбання"
+          }
         }
       ]
     }

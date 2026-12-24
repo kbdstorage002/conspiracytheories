@@ -160,7 +160,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "11 вересня стало приводом для двох воєн, масового стеження і мільярдних контрактів. Коли згодом з'ясувалося, що аргумент про зброю масового знищення в Іраку був хибним, багатьом стало легко повірити, що й саму атаку «використали» чи навіть організували.",
             "Крім того, побачене в прямому ефірі — вежі, що складаються вниз, — виглядало як контрольований знос, знайомий з телевізора. Інтуїція підказувала «вибухівку», а інженерні пояснення були складними. Інтернет-фільми дали готову відповідь, яку легко запам'ятати."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/World_Trade_Center%2C_New_York_City_-_aerial_view_%28March_2001%29.jpg/960px-World_Trade_Center%2C_New_York_City_-_aerial_view_%28March_2001%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:World_Trade_Center,_New_York_City_-_aerial_view_(March_2001).jpg",
+            "w": 960,
+            "h": 1357,
+            "caption": "Всесвітній торговельний центр у березні 2001 року, за пів року до терактів.",
+            "author": "Jeffmock",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "oklahoma",
@@ -290,7 +299,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Події в Рубі-Рідж і Вейко, де дії федеральних агентів призвели до загибелі людей, серйозно підірвали довіру до уряду. Для тих, хто вже вірив у злочинний уряд, ідея, що він міг організувати теракт, здавалася логічною.",
             "Конспірологія також дає змогу уникнути незручної правди: теракт вчинив білий ветеран армії, натхненний ідеями, поширеними в певних колах. Простіше повірити, що це підстава, ніж визнати проблему."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Oklahomacitybombing-DF-ST-98-01356.jpg/960px-Oklahomacitybombing-DF-ST-98-01356.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Oklahomacitybombing-DF-ST-98-01356.jpg",
+            "w": 960,
+            "h": 1409,
+            "caption": "Зруйнована вибухом федеральна будівля в Оклахома-Сіті.",
+            "author": "Staff Sergeant Preston Chasteen",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "reichstag-fire",
@@ -425,7 +443,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Підпал Рейхстагу ідеально вписується в те, що ми знаємо про нацистів: брехня, провокації та готовність на все заради влади. У 1939 році вони інсценують напад на радіостанцію в Ґляйвіці, щоб почати війну, — тож версія про підпал виглядає логічною.",
             "Водночас і версія одинака мала свої політичні мотиви: у ФРН 1950–60-х, де багато колишніх нацистів залишалися на посадах, зручно було вважати, що Рейхстаг підпалив божевільний голландець. Тому суперечка про пожежу — також суперечка про те, як Німеччина згадує своє минуле."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Reichstagsbrand.jpg/960px-Reichstagsbrand.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Reichstagsbrand.jpg",
+            "w": 960,
+            "h": 1183,
+            "caption": "Пожежники гасять Рейхстаг, 1933 рік.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "gleiwitz",
@@ -543,7 +570,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Гляйвіц — не теорія, а доведений факт. Це один з найвідоміших прикладів операції під фальшивим прапором, і його часто наводять як доказ, що уряди здатні на такі дії.",
             "Але сам факт, що Гляйвіц доведений, не доводить, що будь-яка інша подія — операція під фальшивим прапором. Кожен випадок потрібно перевіряти окремо, на основі доказів."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Radiostacja_Gliwice_-_przemasban101.png/960px-Radiostacja_Gliwice_-_przemasban101.png",
+            "page": "https://commons.wikimedia.org/wiki/File:Radiostacja_Gliwice_-_przemasban101.png",
+            "w": 960,
+            "h": 1141,
+            "caption": "Вежа радіостанції у Глівіце (колишній Гляйвіц).",
+            "author": "Przemasban",
+            "license": "CC BY-SA 3.0 pl",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en"
+          }
         },
         {
           "id": "ryazan-1999",
@@ -803,7 +840,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Справа мала політичний контекст: під час війни в Перській затоці 1990–1991 років США і Британія потребували підтримки Сирії, а версія про Лівію, за словами критиків, відводила увагу від Дамаска і Тегерана. Деякі родини загиблих, зокрема британець Джим Свайр, вважають, що правду приховали.",
             "Ключові докази справді викликають питання, а звільнення аль-Меграхі збіглося з нафтовими угодами Британії з Лівією. Усе це підтримує недовіру до офіційної версії."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Pan_Am_Flight_103._Crashed_Lockerbie%2C_Scotland%2C_21_December_1988.jpg/960px-Pan_Am_Flight_103._Crashed_Lockerbie%2C_Scotland%2C_21_December_1988.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Pan_Am_Flight_103._Crashed_Lockerbie,_Scotland,_21_December_1988.jpg",
+            "w": 960,
+            "h": 692,
+            "caption": "Уламки рейсу Pan Am 103 біля Локербі, грудень 1988 року.",
+            "author": "Air Accident Investigation Branch",
+            "license": "OGL 2",
+            "licenseUrl": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/2"
+          }
         }
       ]
     },
@@ -941,7 +988,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "У епоху, коли смартфон завжди знає, де ми, здається неймовірним, що величезний пасажирський літак може просто зникнути. Ця неймовірність штовхає до пошуку прихованої «правди».",
             "Хаос перших тижнів підсилив недовіру: Малайзія змінювала версії, пошуки йшли не там, а інформацію подавали непослідовно. Без уламків і самописців офіційна версія залишається гіпотезою — а гіпотези завжди мають конкурентів."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Boeing_777-200ER_Malaysia_AL_%28MAS%29_9M-MRO_-_color.jpg/960px-Boeing_777-200ER_Malaysia_AL_%28MAS%29_9M-MRO_-_color.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Boeing_777-200ER_Malaysia_AL_(MAS)_9M-MRO_-_color.jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Той самий Boeing 777 з бортовим номером 9M-MRO злітає в Парижі.",
+            "author": "Laurent Errera, Soerfm",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+          }
         },
         {
           "id": "twa800",
@@ -1063,7 +1120,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Свідчення про «ракету» від сотень людей здаються переконливими. Важко повірити, що так багато свідків помилилися.",
             "Катастрофа сталася в період посиленої уваги до тероризму, за два дні до відкриття Олімпіади в Атланті. Ідея, що уряд приховує ракетний удар, щоб уникнути паніки чи відповідальності, здавалася правдоподібною."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/TWA800reconstruction.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:TWA800reconstruction.jpg",
+            "w": 747,
+            "h": 528,
+            "caption": "Фюзеляж літака TWA 800, який слідчі зібрали з уламків.",
+            "author": "Skybunny",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "hindenburg",
@@ -1185,7 +1251,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Дирижабль із свастиками на хвості був пропагандистським символом нацистської Німеччини. У світі, де багато людей ненавиділи нацистів, ідея диверсії здавалася цілком імовірною.",
             "Катастрофа була вражаючою, зафіксованою на плівку, і сталася за кілька секунд. Такі події вимагають чіткої причини, а «статична електрика» звучить надто просто."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Hindenburg_disaster.jpg/960px-Hindenburg_disaster.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg",
+            "w": 960,
+            "h": 767,
+            "caption": "«Гінденбург» горить біля причальної щогли в Лейкгерсті, 6 травня 1937 року.",
+            "author": "Sam Shere",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "challenger",
@@ -1328,7 +1403,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія підтверджена: попередження ігнорували, а тиск графіка переважив безпеку. Тому вона показує, як справжні проблеми в організаціях можуть виглядати як змова мовчання.",
             "Водночас деякі конспірологи стверджують, що астронавти вижили або що катастрофу підлаштували. Ці версії не мають підстав і є образою для пам'яті загиблих."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Challenger_explosion.jpg/960px-Challenger_explosion.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Challenger_explosion.jpg",
+            "w": 960,
+            "h": 777,
+            "caption": "Руйнування шатла «Челленджер» невдовзі після старту, 28 січня 1986 року.",
+            "author": "Kennedy Space Center",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "smolensk",
@@ -1454,7 +1538,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Загибель президента і верхівки держави на російській землі, по дорозі на вшанування жертв радянського злочину, звучить як символічна трагедія. Багато поляків не вірять, що Росія могла бути непричетною.",
             "Відмова повернути уламки, плутанина в перших російських звітах і політична поляризація в Польщі роблять тему болючою. Для частини суспільства версія замаху стала елементом політичної ідентичності."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Katastrofa_w_Smole%C5%84sku.jpg/960px-Katastrofa_w_Smole%C5%84sku.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Katastrofa_w_Smole%C5%84sku.jpg",
+            "w": 960,
+            "h": 483,
+            "caption": "Уламки польського Ту-154 на місці катастрофи, 2010 рік.",
+            "author": "See ticket for details.",
+            "license": "CC BY-SA 2.5",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+          }
         }
       ]
     },
@@ -1575,7 +1669,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "У 2019 році Францію сколихнула серія актів вандалізму в церквах. На тлі цього пожежа символу французької культури здавалася продовженням атак.",
             "Велика трагедія викликає потребу в чіткому винуватці. Ідея випадкової пожежі через недопалок здається надто буденною для такої втрати."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Incendie_Notre_Dame_de_Paris.jpg/960px-Incendie_Notre_Dame_de_Paris.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Incendie_Notre_Dame_de_Paris.jpg",
+            "w": 960,
+            "h": 1280,
+            "caption": "Пожежа на даху Нотр-Даму, 15 квітня 2019 року.",
+            "author": "LeLaisserPasserA38",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "katrina-levees",
@@ -1697,7 +1801,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Історична пам'ять про 1927 рік, коли бідних справді пожертвували, робить версію правдоподібною. Для афроамериканців Нового Орлеана це не абстрактна теорія, а повторення досвіду попередніх поколінь.",
             "Реакція влади під час «Катріни» підтвердила, що бідні та чорношкірі жителі отримують менше захисту. Недовіра до влади має реальні підстави, навіть якщо конкретна версія про вибухи не підтверджена."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Katrina_2005-08-28_1700Z.jpg/960px-Katrina_2005-08-28_1700Z.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Katrina_2005-08-28_1700Z.jpg",
+            "w": 960,
+            "h": 1280,
+            "caption": "Ураган «Катріна» над Мексиканською затокою, 28 серпня 2005 року.",
+            "author": "NASA",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "fukushima-ocean",
@@ -1823,7 +1936,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Радіація невидима, і людям важко оцінити ризик. Слово «радіоактивний» викликає страх незалежно від кількості.",
             "Компанія TEPCO, власник станції, у перші роки після аварії неодноразово приховувала інформацію і применшувала проблеми. Це дає реальні підстави для недовіри."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Fukushima_Daiichi_nuclear_plant._Two_types_of_above-ground_water_tanks_and_underground_pool.jpg/960px-Fukushima_Daiichi_nuclear_plant._Two_types_of_above-ground_water_tanks_and_underground_pool.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Fukushima_Daiichi_nuclear_plant._Two_types_of_above-ground_water_tanks_and_underground_pool.jpg",
+            "w": 960,
+            "h": 638,
+            "caption": "Резервуари для забрудненої води на АЕС «Фукусіма-1».",
+            "author": "IAEA Imagebank",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+          }
         },
         {
           "id": "maui-laser",
@@ -1937,7 +2060,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Масштаб руйнувань і швидкість пожежі вражали. Фото вигорілих будинків поруч із неушкодженими деревами здавалися неможливими для звичайної пожежі.",
             "Мешканці Гаваїв мають історично обґрунтовану недовіру до великих компаній і забудовників, які роками скуповували землю. Ідея, що трагедію використають для «розчищення» території, резонувала з цією недовірою."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Coast_Guard_Station_Maui_-_7964748.jpg/960px-Coast_Guard_Station_Maui_-_7964748.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Coast_Guard_Station_Maui_-_7964748.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Пожежа на Мауї, знята Береговою охороною США, серпень 2023 року.",
+            "author": "Petty Officer 3rd Class David Graham",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "beirut-nuke",
@@ -2059,7 +2191,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Вибух виглядав апокаліптично, і багато людей ніколи не бачили нічого подібного, крім кадрів ядерних випробувань. Грибоподібна хмара автоматично асоціюється з атомною бомбою.",
             "Ліван перебуває в постійній напрузі з Ізраїлем, і версія про атаку здавалася логічною в регіональному контексті. Але розслідування не знайшли доказів зовнішнього удару."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Damages_after_2020_Beirut_explosions_1.jpg/960px-Damages_after_2020_Beirut_explosions_1.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Damages_after_2020_Beirut_explosions_1.jpg",
+            "w": 960,
+            "h": 590,
+            "caption": "Руйнування в Бейруті після вибуху, 2020 рік.",
+            "author": "Mahdi Shojaeian",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+          }
         },
         {
           "id": "chicago-fire",
@@ -2181,7 +2323,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Історія з коровою проста і запам'ятовувана, і вона закріпилася в піснях, фільмах і дитячих книжках. Ірландські іммігранти були об'єктом упереджень, і звинувачення жінки-ірландки відповідало настроям часу.",
             "Ідея про комету привабливіша для людей, які шукають зв'язок між одночасними катастрофами. Збіг кількох великих пожеж у ту саму ніч здається надто дивним для випадковості."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Chicago_in_Flames_by_Currier_%26_Ives%2C_1871_%28cropped%29.jpg/960px-Chicago_in_Flames_by_Currier_%26_Ives%2C_1871_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Chicago_in_Flames_by_Currier_%26_Ives,_1871_(cropped).jpg",
+            "w": 960,
+            "h": 645,
+            "caption": "Люди тікають від пожежі через міст. Літографія Currier & Ives, 1871 рік.",
+            "author": "Currier and Ives",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -2314,7 +2465,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "ФРС — постійна мішень для конспірологів, а «Титанік» — найвідоміша морська катастрофа. Поєднання двох тем створює захоплюючу історію, яка легко поширюється в соцмережах.",
             "Теорія також експлуатує недовіру до банкірів і великих фінансів. Морган — символ «грошової влади», тому його зручно робити лиходієм."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/J.P._Morgan_%28cropped%29.jpg/960px-J.P._Morgan_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:J.P._Morgan_(cropped).jpg",
+            "w": 960,
+            "h": 1269,
+            "caption": "Банкір Джон Пірпонт Морган.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "titanic-coal-fire",
@@ -2428,7 +2588,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Пожежа — справжній, задокументований факт, і він додає нового виміру до знайомої історії. Ідея, що компанія знала про небезпеку і приховувала її, резонує з недовірою до корпорацій.",
             "Документальні фільми з новими «доказами» добре продаються, і глядачі сприймають їх як остаточні відкриття, а не гіпотези."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/RMS_Titanic_3_%28cropped_to_ship%29.jpg/960px-RMS_Titanic_3_%28cropped_to_ship%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg",
+            "w": 960,
+            "h": 588,
+            "caption": "«Титанік» відпливає із Саутгемптона, 10 квітня 1912 року.",
+            "author": "Francis Godolphin Osbourne Stuart",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "estonia-ferry",
@@ -2550,7 +2719,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Таємні військові перевезення, заборона занурень і рішення залити уламок бетоном — усе це виглядає як спроба приховати правду. Родини загиблих роками вимагали нового розслідування.",
             "Контекст 1994 року, коли Балтійські країни щойно звільнилися від радянської окупації, а російські війська залишали Естонію, робить версії про зовнішнє втручання психологічно правдоподібними."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/MS_Estonia.png",
+            "page": "https://commons.wikimedia.org/wiki/File:MS_Estonia.png",
+            "w": 737,
+            "h": 426,
+            "caption": "Пором «Естонія».",
+            "author": "Blahaaaaaaaa69420",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         }
       ]
     }

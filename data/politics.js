@@ -159,7 +159,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Світ складний, а пояснення «за всім стоїть одна група» робить його зрозумілим і навіть заспокійливим: якщо хтось усе контролює, значить, хаосу немає. Психологи пов'язують віру в такі теорії з відчуттям безсилля і втрати контролю.",
             "Крім того, теорія ілюмінатів не має «точки спростування». Будь-яку подію можна приписати їм, а брак доказів пояснити їхньою майстерністю. Вона поглинає і переживає будь-які спростування — і тому живе вже понад 200 років."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Johann_Adam_Weishaupt.jpg/960px-Johann_Adam_Weishaupt.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Johann_Adam_Weishaupt.jpg",
+            "w": 960,
+            "h": 1248,
+            "caption": "Адам Вейсгаупт, засновник ордену ілюмінатів.",
+            "author": "Friedrich Rossmassler",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "masons",
@@ -302,7 +311,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Масонство поєднує таємність і впливовість — ідеальну пару для підозр. Людина бачить, що серед масонів були президенти й банкіри, що вони мають закриті ритуали і символи, — і легко робить висновок, що все це пов'язано.",
             "Свою роль відіграла пропаганда. Католицька церква, нацисти і радянська влада роками зображали масонів таємними ворогами. Деякі з тих наративів і досі циркулюють у пострадянському просторі майже без змін."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Les_Myst%C3%A8res_de_la_franc-ma%C3%A7onnerie_d%C3%A9voil%C3%A9s_par_L%C3%A9o_Taxil.jpg/960px-Les_Myst%C3%A8res_de_la_franc-ma%C3%A7onnerie_d%C3%A9voil%C3%A9s_par_L%C3%A9o_Taxil.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Les_Myst%C3%A8res_de_la_franc-ma%C3%A7onnerie_d%C3%A9voil%C3%A9s_par_L%C3%A9o_Taxil.jpg",
+            "w": 960,
+            "h": 1331,
+            "caption": "Афіша антимасонської книжки містифікатора Лео Таксіля.",
+            "author": "Imp. Edw. Ancourt & Cie",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "bilderberg",
@@ -417,7 +435,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Більдерберг — ідеальна мішень для конспірології: справжні могутні люди, закриті двері і жодних звітів. Відсутність інформації заповнюється уявою, а пізніші кар'єрні успіхи учасників сприймаються як підтвердження.",
             "До того ж теорія дає простий образ складного світу. Набагато легше повірити, що світ керується зустріччю в готелі, ніж розбиратися в тисячах конкуруючих інтересів держав, корпорацій і виборців."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Bilderberg_-_Oosterbeek.jpg/960px-Bilderberg_-_Oosterbeek.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Bilderberg_-_Oosterbeek.jpg",
+            "w": 960,
+            "h": 588,
+            "caption": "Готель «Більдерберг» в Остербеку, Нідерланди.",
+            "author": "Michiel1972",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "skull-bones",
@@ -534,7 +562,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Список відомих членів товариства вражає, а сама організація зберігає секретність. Коли кандидати в президенти відмовляються говорити про своє членство, це викликає природну підозру.",
             "Теорія також відображає реальну проблему: нерівний доступ до влади. Діти з елітних родин справді мають більше можливостей, і «Череп і кістки» стає символом цієї несправедливості."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/Bones_logo.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Bones_logo.jpg",
+            "w": 346,
+            "h": 328,
+            "caption": "Емблема товариства «Череп і кістки».",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "bohemian-grove",
@@ -648,7 +685,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Закритий клуб багатих чоловіків з дивними ритуалами в лісі — ідеальний матеріал для конспірології. Відео з людьми в мантіях біля палаючого вогнища підтверджує найгірші підозри.",
             "До того ж люди відчувають, що еліти мають неформальний вплив, недоступний звичайним громадянам. Богемський гай стає символом цієї нерівності."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Owl_Shrine.jpg/960px-Owl_Shrine.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Owl_Shrine.jpg",
+            "w": 960,
+            "h": 674,
+            "caption": "Статуя сови в Богемському гаю.",
+            "author": "Aarkwilde",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "templars",
@@ -774,7 +821,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Історія тамплієрів справді драматична: могутні лицарі, багатство, несправедливий процес, страта магістра з прокляттям на вустах. Така історія вимагає продовження.",
             "Масова культура від романів до відеоігор зробила тамплієрів символом таємних знань. Для багатьох людей фантастичні версії відоміші за справжню історію ордену."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Pergamino_de_chinon.jpg/960px-Pergamino_de_chinon.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Pergamino_de_chinon.jpg",
+            "w": 960,
+            "h": 1001,
+            "caption": "Шинонський пергамент про відпущення гріхів тамплієрам.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -928,7 +984,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Психологи називають це принципом пропорційності: здається неможливим, щоб подія такого масштабу мала таку дрібну причину. Вбивство наймогутнішої людини світу одним невдахою з дешевою гвинтівкою виглядає неправильним — і мозок шукає «гідну» причину.",
             "Крім того, змова — це «правда частково»: спецслужби справді брехали, приховували документи і вели таємні операції. Коли людина дізнається про це, межа між «приховували незручне» і «організували вбивство» розмивається."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Warren_commission_cover.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Warren_commission_cover.jpg",
+            "w": 586,
+            "h": 753,
+            "caption": "Супровідний лист до звіту Комісії Воррена, 1964 рік.",
+            "author": "Warren commission",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "diana",
@@ -1067,7 +1132,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Діана була найпопулярнішою жінкою світу, а її конфлікт із королівською родиною — відкритим. Коли така людина гине у звичайній, безглуздій аварії, багатьом здається, що це надто «дрібна» причина для такої трагедії.",
             "Теорію роками підживлював Мохаммед аль-Файєд, який мав гроші, медіа і особистий біль. Йому було важче прийняти, що його син загинув через помилку співробітника його ж готелю, ніж повірити у змову найвищого рівня."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/View_into_eastbound_Pont_de_L%27Alma_tunnel%2C_Paris.jpg/960px-View_into_eastbound_Pont_de_L%27Alma_tunnel%2C_Paris.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:View_into_eastbound_Pont_de_L%27Alma_tunnel,_Paris.jpg",
+            "w": 960,
+            "h": 619,
+            "caption": "В'їзд до тунелю Альма в Парижі.",
+            "author": "Daniel Case",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "mlk",
@@ -1201,7 +1276,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "ФБР справді ненавиділо Кінга і намагалося його знищити: прослуховування, анонімні листи, компромат. Коли держава так відверто воює з людиною, підозра, що вона причетна до її вбивства, природна.",
             "Віра родини Кінга надає теорії моральної ваги. Важко ігнорувати позицію близьких, які вивчали справу десятиліттями і дійшли висновку, що Рей не діяв сам."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Mlk-uncovered-letter.png/960px-Mlk-uncovered-letter.png",
+            "page": "https://commons.wikimedia.org/wiki/File:Mlk-uncovered-letter.png",
+            "w": 960,
+            "h": 1248,
+            "caption": "Анонімний лист із погрозами, який ФБР надіслало Кінгу 1964 року.",
+            "author": "FBI, presumably William C. Sullivan",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "epstein",
@@ -1332,7 +1416,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Справа Епштейна — рідкісний випадок, коли теорія змови об'єднує людей із протилежних політичних таборів. Кожна сторона знаходить серед знайомих Епштейна «своїх» ворогів. А реальна історія — злочини, м'яке покарання, впливові друзі — підтверджує базове відчуття, що для багатих існують інші правила.",
             "Коли суспільство вже має досвід, що влада захищала Епштейна раніше, будь-які збої в її поведінці сприймаються як навмисні. Тут недовіра має реальні підстави, і саме тому теорію так важко спростувати."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/MCC_New_York_jeh.JPG/960px-MCC_New_York_jeh.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:MCC_New_York_jeh.JPG",
+            "w": 960,
+            "h": 765,
+            "caption": "Виправний центр у Мангеттені, де помер Епштейн.",
+            "author": "Jim.henderson",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          }
         },
         {
           "id": "hammarskjold",
@@ -1457,7 +1551,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія має набагато міцнішу основу, ніж більшість конспірологічних версій. Свідчення, мотиви і поведінка влад спонукали навіть ООН визнати, що атака можлива.",
             "Слова Трумена про те, що Гаммаршельда «вбили», і небажання держав відкривати архіви підтримують переконання, що правду знають, але не говорять."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Dag_Hammarskj%C3%B6ld.jpg/960px-Dag_Hammarskj%C3%B6ld.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Dag_Hammarskj%C3%B6ld.jpg",
+            "w": 960,
+            "h": 1361,
+            "caption": "Даг Гаммаршельд, генеральний секретар ООН.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "lincoln",
@@ -1579,7 +1682,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Вбивство Лінкольна сталося в момент тріумфу, і його трагічність вимагала масштабного пояснення. Ідея, що кілька фанатиків змогли вбити президента, що переміг у війні, здається недостатньою.",
             "Справжні дивні деталі — відсутня охорона, сторінки щоденника, затримки з погонею — підживлюють підозри. У будь-якому великому розслідуванні є хаос, і його легко прочитати як навмисне приховування."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/John_Wilkes_Booth-portrait.jpg/960px-John_Wilkes_Booth-portrait.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:John_Wilkes_Booth-portrait.jpg",
+            "w": 960,
+            "h": 1320,
+            "caption": "Джон Вілкс Бут, убивця Лінкольна.",
+            "author": "Alexander Gardner",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "rfk",
@@ -1701,7 +1813,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Вбивство Роберта Кеннеді сталося через п'ять років після вбивства його брата і за два місяці після вбивства Мартіна Лютера Кінга. На тлі цих подій ідея змови здавалася природною.",
             "Розбіжності в доказах — відстань пострілу, кількість куль, втрата речових доказів — реальні. А позиція сина сенатора додає теорії ваги, адже він вивчав справу особисто."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/SWPC-RFK-C020-010.jpg/960px-SWPC-RFK-C020-010.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:SWPC-RFK-C020-010.jpg",
+            "w": 960,
+            "h": 990,
+            "caption": "Роберт Кеннеді виступає перед натовпом.",
+            "author": "Sven Walnum",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          }
         },
         {
           "id": "palme",
@@ -1826,7 +1948,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Коли вбивцю прем'єра не можуть знайти 34 роки, думка про змову стає майже неминучою. Провальне розслідування створило враження, що хтось навмисно заважав пошуку правди.",
             "До того ж Пальме мав могутніх ворогів по всьому світу, і кожна версія вбивства відповідає певній картині його політики. Висновок 2020 року без суду не переконав людей, які чекали відповіді десятиліттями."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Palme_Trauer_1986.jpg/960px-Palme_Trauer_1986.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Palme_Trauer_1986.jpg",
+            "w": 960,
+            "h": 746,
+            "caption": "Мешканці Стокгольма вшановують Улофа Пальме на місці вбивства, 1986 рік.",
+            "author": "Holger Ellgaard",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         }
       ]
     },
@@ -1963,7 +2095,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Глобалізація принесла реальні зміни, які багато людей відчувають як втрату контролю: закриття заводів, міграцію, рішення міжнародних організацій. Теорія пропонує пояснення: це не безособові процеси, а план конкретних людей.",
             "Політики справді іноді вживають гучні вислови на кшталт «новий світовий порядок» чи «великий перезапуск». Вирвані з контексту, вони звучать як зізнання."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Great_Seal_of_the_United_States_%28reverse%29.svg/960px-Great_Seal_of_the_United_States_%28reverse%29.svg.png",
+            "page": "https://commons.wikimedia.org/wiki/File:Great_Seal_of_the_United_States_(reverse).svg",
+            "w": 960,
+            "h": 960,
+            "caption": "Зворотний бік Великої печатки США. Novus ordo seclorum — «новий порядок віків».",
+            "author": "Ipankonin",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "mk-ultra",
@@ -2109,7 +2250,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Тут питання не в тому, чому вірять, а в тому, чому так довго не вірили. Розповіді жертв у 1960-х сприймали як марення. MK-Ultra стала доказом, що найнеймовірніші історії про спецслужби іноді виявляються правдою.",
             "Але правда тут має межі. Програма була реальною, жорстокою і провальною — вона не створила супершпигунів і не навчилася керувати людьми. Багато сучасних теорій використовують MK-Ultra як «доказ» усього, від програмування знаменитостей до масових розстрілів, хоча до справжньої історії це не має стосунку."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/DeclassifiedMKULTRA.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:DeclassifiedMKULTRA.jpg",
+            "w": 553,
+            "h": 713,
+            "caption": "Розсекречений документ програми МК-Ультра.",
+            "author": "Central Intelligence Agency",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "great-reset",
@@ -2235,7 +2385,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Пандемія справді змінила життя: локдауни, обмеження, нові правила. Люди відчували, що рішення ухвалюють без них, а гучні гасла з Давосу посилювали враження, що еліти використовують кризу.",
             "ВЕФ сам дав конспірологам матеріал. Пафосна назва, провокаційні відео і розмиті обіцянки змінити світ звучали як план, навіть якщо за ними не стояло реальних механізмів."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Klaus_Schwab_-_World_Economic_Forum_Annual_Meeting_2011.jpg/960px-Klaus_Schwab_-_World_Economic_Forum_Annual_Meeting_2011.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Klaus_Schwab_-_World_Economic_Forum_Annual_Meeting_2011.jpg",
+            "w": 960,
+            "h": 1440,
+            "caption": "Клаус Шваб на форумі в Давосі, 2011 рік.",
+            "author": "World Economic Forum",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+          }
         },
         {
           "id": "qanon",
@@ -2366,7 +2526,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "QAnon пропонує відчуття сенсу і героїчної ролі: ти не просто читаєш новини, а «досліджуєш» і бачиш правду, яку не бачать інші. Для людей, які відчувають самотність чи безсилля, особливо під час пандемії, це потужний магніт.",
             "Сюжет «злі еліти шкодять дітям» б'є по найглибших інстинктах. Важко бути «проти» порятунку дітей — і через це рух легко поширювався через нейтральні на вигляд хештеги на кшталт «Врятуйте дітей», заманюючи людей, які нічого не знали про Q."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Virginia_2nd_Amendment_Rally_%282020_Jan%29_-_49416341132.jpg/960px-Virginia_2nd_Amendment_Rally_%282020_Jan%29_-_49416341132.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Virginia_2nd_Amendment_Rally_(2020_Jan)_-_49416341132.jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Прапор QAnon на мітингу в Ричмонді, січень 2020 року.",
+            "author": "Anthony Crider",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         },
         {
           "id": "deep-state",
@@ -2489,7 +2659,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Для політика термін зручний: будь-яку невдачу можна пояснити саботажем «глибинної держави». Для прихильників він пояснює, чому обіцяні зміни не відбуваються.",
             "Реальні скандали зі спецслужбами роблять теорію правдоподібною. Якщо ФБР колись стежило за Кінгом, чому б йому не стежити за сучасними політиками? Межа між обґрунтованою критикою і конспірологією легко розмивається."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/960px-US_Capitol_east_side.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+            "w": 960,
+            "h": 510,
+            "caption": "Капітолій у Вашингтоні.",
+            "author": "Martin Falbisoner",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         }
       ]
     },
@@ -2633,7 +2813,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Це не теорія змови, а доведений факт. Але його важливість у тому, що він довгий час виглядав як параноя активістів. Люди, які скаржилися на стеження і провокації, отримували відповідь, що вони вигадують.",
             "COINTELPRO досі використовують як аргумент на користь інших теорій змов. Він показує, що держава може таємно діяти проти власних громадян, але не доводить, що кожна підозра обґрунтована."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/COINTELPRO_-_Jean_Seberg.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:COINTELPRO_-_Jean_Seberg.jpg",
+            "w": 687,
+            "h": 809,
+            "caption": "Документ COINTELPRO з планом дискредитації акторки Джин Сіберг.",
+            "author": "Richard W. Held",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "watergate",
@@ -2768,7 +2957,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Вотергейт — найсильніший аргумент тих, хто вважає, що влада здатна на змови. Якщо президент США організував незаконне стеження і приховував це, чому не вірити в інші змови?",
             "Але Вотергейт водночас показує, як працює викриття реальної змови: документи, свідки, записи, суди. Це протилежність теоріям, де доказів немає і їх відсутність пояснюють приховуванням."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Watergate_complex.jpg/960px-Watergate_complex.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Watergate_complex.jpg",
+            "w": 960,
+            "h": 734,
+            "caption": "Комплекс «Вотергейт» у Вашингтоні.",
+            "author": "U.S. District Court for the District of Columbia",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "iran-contra",
@@ -2890,7 +3088,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Як і Вотергейт, Іран-контрас — доведений факт, який показує, що уряди здатні на таємні незаконні операції. Його часто згадують, щоб обґрунтувати недовіру до державних заяв.",
             "Окрема теорія пов'язує контрас з торгівлею кокаїном у США. Розслідування Сенату (комітет Керрі) знайшло, що частина контрас мала зв'язки з наркоторгівцями, а уряд про це знав. Версію про те, що ЦРУ свідомо організувало кокаїнову епідемію, не довели."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/President_Ronald_Reagan_meets_with_aides_on_Iran-Contra_%28cropped%29.jpg/960px-President_Ronald_Reagan_meets_with_aides_on_Iran-Contra_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_meets_with_aides_on_Iran-Contra_(cropped).jpg",
+            "w": 960,
+            "h": 642,
+            "caption": "Рональд Рейган обговорює з радниками справу «Іран-контрас».",
+            "author": "White House Photographic Collection",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "mockingbird",
@@ -3017,7 +3224,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Задокументовані факти справді шокують. Якщо ЦРУ колись мало сотні журналістів-співробітників, підозра, що щось подібне триває, логічна.",
             "Однаковість новин у різних медіа часто пояснюється простіше: агенції новин, спільні джерела, конкуренція за ті самі теми. Але для людини, яка не довіряє медіа, ця однаковість виглядає як координація."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Aerial_view_of_CIA_headquarters%2C_Langley%2C_Virginia_14760v.jpg/960px-Aerial_view_of_CIA_headquarters%2C_Langley%2C_Virginia_14760v.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_CIA_headquarters,_Langley,_Virginia_14760v.jpg",
+            "w": 960,
+            "h": 633,
+            "caption": "Штаб-квартира ЦРУ в Ленглі.",
+            "author": "Carol M. Highsmith",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "pentagon-papers",
@@ -3142,7 +3358,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "«Документи Пентагону» — доведений приклад того, що уряди можуть роками систематично брехати громадянам про війну. Це один з головних аргументів на користь скептичного ставлення до офіційних заяв.",
             "Водночас історія показує силу незалежних інституцій: газети опублікували документи, а суд захистив їх. Змова уряду була викрита не завдяки теоріям, а завдяки документам."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Daniel_Ellsberg_at_1972_press_conference_%28cropped_3%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Daniel_Ellsberg_at_1972_press_conference_(cropped_3).jpg",
+            "w": 946,
+            "h": 1157,
+            "caption": "Деніел Еллсберг на пресконференції, 1972 рік.",
+            "author": "Bernard Gotfryd",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "paperclip",
@@ -3275,7 +3500,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Це доведена історія, і саме тому вона живить інші теорії. Якщо США таємно ввезли нацистів і приховали їхнє минуле, люди припускають, що нацистські ідеї могли проникнути й у американські програми.",
             "Але дослідники попереджають від перебільшень: учасники «Скріпки» працювали над технологіями, а не керували країною. Моральна проблема полягала в тому, що держава закрила очі на злочини заради вигоди."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/JFK_Tour_of_KSC_-_GPN-2000-000605.jpg/960px-JFK_Tour_of_KSC_-_GPN-2000-000605.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:JFK_Tour_of_KSC_-_GPN-2000-000605.jpg",
+            "w": 960,
+            "h": 649,
+            "caption": "Президент Кеннеді й Вернер фон Браун на мисі Канаверал.",
+            "author": "NASA",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -3408,7 +3642,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Документ шокує, бо його автори — найвищі військові США. Він доводить, що думка про фальшиві теракти не лише теоретична, а її обговорювали на найвищому рівні.",
             "Для людей, які вже підозрюють уряд, «Нортвудс» став «доказом прецеденту». Справжній документ надає вагу всім іншим теоріям, навіть тим, для яких доказів немає."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/NorthwoodsMemorandum.jpg/960px-NorthwoodsMemorandum.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:NorthwoodsMemorandum.jpg",
+            "w": 960,
+            "h": 1302,
+            "caption": "Меморандум «Нортвудс», 1962 рік.",
+            "author": "автор не вказаний",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "gulf-tonkin",
@@ -3534,7 +3777,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Тонкінський інцидент став класичним прикладом того, як помилкові розвіддані можуть розпочати війну. Він постійно виникає в дискусіях про Ірак, Сирію чи інші конфлікти.",
             "Питання про навмисність залишається відкритим. Межа між помилкою, вибірковим поданням даних і свідомою брехнею тонка, і саме ця неоднозначність живить теорії."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Tonkingunboats.jpg/960px-Tonkingunboats.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Tonkingunboats.jpg",
+            "w": 960,
+            "h": 575,
+            "caption": "Північнов'єтнамські катери, знято з есмінця «Меддокс», 2 серпня 1964 року.",
+            "author": "U.S. Navy sailor aboard USS Maddox (DD-731)",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "iraq-wmd",
@@ -3669,7 +3921,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Війна в Іраку забрала сотні тисяч життів, а її головний привід виявився хибним. Цей факт глибоко підірвав довіру до урядів і розвідок, і досі впливає на ставлення до будь-яких офіційних заяв.",
             "Тому «Ірак» став символом: коли уряди говорять про загрозу, люди згадують пробірку Павелла. Але правильний урок — не вірити всьому чи нічому, а вимагати перевірюваних доказів."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Powell_UN_Iraq_presentation%2C_alleged_Mobile_Production_Facilities.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Powell_UN_Iraq_presentation,_alleged_Mobile_Production_Facilities.jpg",
+            "w": 600,
+            "h": 450,
+            "caption": "Слайд Коліна Павелла в ООН: нібито пересувні лабораторії Іраку, 2003 рік.",
+            "author": "Держдепартамент США",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "gladio",
@@ -3796,7 +4057,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "«Гладіо» — підтверджений факт існування таємних збройних структур у демократичних країнах. Коли такі мережі діють без відома парламентів, підозри щодо їхньої участі в насильстві цілком обґрунтовані.",
             "Італійська історія політичного насильства досі має багато незакритих справ, а участь окремих спецслужбістів у приховуванні доказів доведена. Тому версія про ширшу змову має реальне підґрунтя, навіть якщо остаточних доказів бракує."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Stragedibologna-2.jpg/960px-Stragedibologna-2.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Stragedibologna-2.jpg",
+            "w": 960,
+            "h": 629,
+            "caption": "Вокзал Болоньї після теракту 1980 року.",
+            "author": "Beppe Briguglio, Patrizia Pulga, Medardo Pedrini, Marco Vaccari",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
         }
       ]
     }

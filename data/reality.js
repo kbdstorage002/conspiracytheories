@@ -145,7 +145,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ми живемо в епоху, коли ігри та віртуальні світи стають дедалі реалістичнішими. Порівняння реальності з програмою здається природним, бо це головна технологічна метафора нашого часу, як колись годинниковий механізм у XVIII столітті.",
             "Гіпотеза також відповідає на питання сенсу: якщо світ створено, у ньому може бути задум. Вона дає відчуття, що за хаосом стоїть хтось розумний, — і водночас звучить науково, а не релігійно."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Platon_Cave_Sanraedam_1604.jpg/960px-Platon_Cave_Sanraedam_1604.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Platon_Cave_Sanraedam_1604.jpg",
+            "w": 960,
+            "h": 700,
+            "caption": "«Печера Платона». Гравюра Яна Санредама, 1604 рік.",
+            "author": "Jan Saenredam / After Cornelis van Haarlem",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "mandela",
@@ -276,7 +285,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Людина звикла довіряти своїй пам'яті, особливо коли спогад яскравий і впевнений. Почути, що вона помиляється, неприємно, тому пояснення «реальність змінилася» може здаватися менш образливим, ніж «я помиляюся».",
             "Ефект Мандели також дає відчуття належності до спільноти «тих, хто помітив». Коли тисячі людей в інтернеті «пам'ятають» те саме, це підсилює віру, а складні пояснення психологів програють захопливій історії про паралельні світи."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/960px-Nelson_Mandela_1994.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg",
+            "w": 960,
+            "h": 1242,
+            "caption": "Нельсон Мандела у Вашингтоні, жовтень 1994 року.",
+            "author": "Kingkongphoto & www.celebrity-photos.com from Laurel",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+          }
         },
         {
           "id": "reptilians",
@@ -407,7 +426,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Рептилоїди — крайній вираз відчуття, що еліти «не такі, як ми». Коли політики й мільярдери поводяться так, ніби не розуміють звичайних людей, метафора «вони інші істоти» стає зрозумілою — і для частини людей перестає бути метафорою.",
             "Також ця теорія — частина ширшого світогляду, у який людина входить поступово. Спершу недовіра до влади, потім ілюмінати, потім «кровні лінії» — і рептилоїди стають лише логічним завершенням ланцюжка, у якому кожен попередній крок уже здавався прийнятним."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/David_Icke_in_2013.jpg/960px-David_Icke_in_2013.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:David_Icke_in_2013.jpg",
+            "w": 960,
+            "h": 1028,
+            "caption": "Девід Айк, 2013 рік.",
+            "author": "Tyler Merbler",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         }
       ]
     },
@@ -536,7 +565,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Кожен, хто бачив ботів у коментарях чи ШІ-зображення в стрічці, відчуває, що теорія має сенс. Вона описує реальні зміни.",
             "Теорія також відображає ностальгію за «старим» інтернетом, де люди спілкувалися на форумах і блогах."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Shrimp_Jesus_example.jpg/960px-Shrimp_Jesus_example.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Shrimp_Jesus_example.jpg",
+            "w": 960,
+            "h": 960,
+            "caption": "Приклад «креветкового Ісуса» — зображення, створеного ШІ.",
+            "author": "Microsoft Copilot",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "cicada-3301",
@@ -650,7 +688,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Головоломки були справжніми і надзвичайно складними, тому здається, що за ними стоїть серйозна організація.",
             "Анонімність організаторів і відсутність ясної мети дають простір для будь-яких припущень."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Cicada3301%27s_First_Message.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Cicada3301%27s_First_Message.jpg",
+            "w": 509,
+            "h": 503,
+            "caption": "Перше послання Cicada 3301.",
+            "author": "Cicada 3301",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "polybius",
@@ -772,7 +819,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Легенда спирається на реальні новини про ФБР і гравців, які знепритомніли. Це надає їй правдоподібності.",
             "Таємні урядові експерименти, як МК-Ультра, були реальними, тому ідея, що уряд міг використовувати ігри, не здається неймовірною."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Daikeien_amusement_arcade_2018-05-10.jpg/960px-Daikeien_amusement_arcade_2018-05-10.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Daikeien_amusement_arcade_2018-05-10.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Зал ігрових автоматів у Японії.",
+            "author": "Asanagi",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          }
         },
         {
           "id": "momo",
@@ -1004,7 +1061,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ідея, що на картах є щось неправдиве, звучить як теорія змови. Але насправді це правда: острів не існував.",
             "Історія показує, як помилки можуть зберігатися, якщо ніхто не перевіряє дані."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Sandy_Island_%28Alleged_Location%29_2002-01-10%2C_Landsat_7_ETM%2B.png/960px-Sandy_Island_%28Alleged_Location%29_2002-01-10%2C_Landsat_7_ETM%2B.png",
+            "page": "https://commons.wikimedia.org/wiki/File:Sandy_Island_(Alleged_Location)_2002-01-10,_Landsat_7_ETM%2B.png",
+            "w": 960,
+            "h": 495,
+            "caption": "Супутниковий знімок місця, де мав бути острів Сенді: лише океан.",
+            "author": "NASA",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -1150,7 +1216,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія підтвердилася документами, тому її включено як реальну. Вона показує, що інколи «параноїдальні» підозри мають підстави.",
             "Після Сноудена люди почали серйозніше ставитися до приватності і шифрування."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Utah_Data_Center_Panorama_%28cropped%29.jpg/960px-Utah_Data_Center_Panorama_%28cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Utah_Data_Center_Panorama_(cropped).jpg",
+            "w": 960,
+            "h": 421,
+            "caption": "Дата-центр АНБ у штаті Юта.",
+            "author": "Swilsonmc",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "echelon",
@@ -1276,7 +1352,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Довгий час уряди заперечували існування ECHELON, тому його вважали теорією змови. Але докази показали, що система реальна.",
             "Історія ECHELON показує, як секретні програми можуть роками існувати, поки журналісти і парламенти не розкриють їх."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Menwith_Hill_radomes_x_26.jpg/960px-Menwith_Hill_radomes_x_26.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Menwith_Hill_radomes_x_26.jpg",
+            "w": 960,
+            "h": 560,
+            "caption": "Куполи станції Менвіт-Гілл у Північному Йоркширі.",
+            "author": "The joy of all things",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "fb-mood",
@@ -1394,7 +1480,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця теорія підтверджена самою компанією. Вона показує, що платформи можуть впливати на емоції людей і робили це без їхнього відома.",
             "Скандал посилив недовіру до соцмереж і їхніх алгоритмів."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/MarkZuckerberg.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:MarkZuckerberg.jpg",
+            "w": 453,
+            "h": 604,
+            "caption": "Марк Цукерберг, засновник Facebook.",
+            "author": "Elaine Chan and Priscilla Chan",
+            "license": "CC BY 2.5",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+          }
         },
         {
           "id": "cambridge-analytica",
@@ -1527,7 +1623,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ця історія підтверджена розслідуваннями і штрафами. Вона показала, як особисті дані можуть використовуватися без згоди для політичних цілей.",
             "Скандал змусив багатьох задуматися про те, що вони публікують у соцмережах."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Christopher_Wylie_%2847436946541%29.jpg/960px-Christopher_Wylie_%2847436946541%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Christopher_Wylie_(47436946541).jpg",
+            "w": 960,
+            "h": 960,
+            "caption": "Крістофер Вайлі, викривач Cambridge Analytica.",
+            "author": "Simon Fraser University - Communications & Marketing",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         },
         {
           "id": "smart-tv-spy",
@@ -1641,7 +1747,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Теорія підтверджена документами ЦРУ і штрафами регуляторів. Вона показує, що побутові пристрої можуть бути інструментом стеження.",
             "З розвитком розумних домів кількість пристроїв з мікрофонами зростає, і питання приватності стають гострішими."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/LG_smart_TV.jpg/960px-LG_smart_TV.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:LG_smart_TV.jpg",
+            "w": 960,
+            "h": 661,
+            "caption": "Смарт-телевізор LG.",
+            "author": "LG전자",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+          }
         },
         {
           "id": "google-blur",
@@ -1755,7 +1871,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Розмиття справді існує, і уряди справді його вимагають. Тому теорія частково правдива.",
             "Але таємниця розмиття надихає фантазії про НЛО і бази прибульців, хоча більшість об'єктів буденні."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Streisand_Estate.jpg/960px-Streisand_Estate.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Streisand_Estate.jpg",
+            "w": 960,
+            "h": 626,
+            "caption": "Маєток Барбри Стрейзанд: спроба прибрати це фото лише прославила його.",
+            "author": "© 2002 Kenneth & Gabrielle Adelman, California Coastal Records Project, www.californiacoastline.org",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "bot-farms",
@@ -2014,7 +2140,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Насильство над дітьми — реальна проблема, і люди хочуть захистити дітей. Теорія використовує цей страх.",
             "Недовіра до політичних еліт і реальні скандали, як справа Епштейна, роблять подібні теорії правдоподібними для частини людей."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Comet_Ping_Pong_Pizzagate_2016_01.jpg/960px-Comet_Ping_Pong_Pizzagate_2016_01.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Comet_Ping_Pong_Pizzagate_2016_01.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Піцерія Comet Ping Pong у Вашингтоні.",
+            "author": "Farragutful",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "jade-helm",
@@ -2132,7 +2268,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Недовіра до федерального уряду в Техасі має глибокі корені. Військові навчання на цивільній території викликають тривогу.",
             "Офіційна реакція губернатора посилила враження, що загроза реальна."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Greg_Abbott_at_NASA_2024_%283x4_cropped%29.jpg/960px-Greg_Abbott_at_NASA_2024_%283x4_cropped%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Greg_Abbott_at_NASA_2024_(3x4_cropped).jpg",
+            "w": 960,
+            "h": 1280,
+            "caption": "Ґреґ Ебботт, губернатор Техасу, який доручив стежити за навчаннями.",
+            "author": "NASA Johnson Space Center / NASA-JSC/ROBERT MARKOWITZ",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "fema-camps",
@@ -2254,7 +2399,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Історія з японськими таборами показує, що уряд може ув'язнювати громадян. Тому страх перед повторенням зрозумілий.",
             "Секретні плани на випадок надзвичайних ситуацій справді існують, і їхня секретність підживлює підозри."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Woodland%2C_California._Evacuees_of_Japanese_ancestry_are_boarding_a_special_train_for_Merced_Assembl_._._._-_NARA_-_537818_%28cropped2%29.jpg/960px-Woodland%2C_California._Evacuees_of_Japanese_ancestry_are_boarding_a_special_train_for_Merced_Assembl_._._._-_NARA_-_537818_%28cropped2%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Woodland,_California._Evacuees_of_Japanese_ancestry_are_boarding_a_special_train_for_Merced_Assembl_._._._-_NARA_-_537818_(cropped2).jpg",
+            "w": 960,
+            "h": 755,
+            "caption": "Американці японського походження сідають у потяг до табору, Каліфорнія, 1942 рік.",
+            "author": "Dorothea Lange",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "subliminal-ads",
@@ -2380,7 +2534,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ідея, що нами можна керувати непомітно, лякає, і тому її легко запам'ятати. Заява Вікарі отримала широке висвітлення, а його зізнання — ні.",
             "Реклама справді маніпулює емоціями, тому підозри щодо прихованих методів здаються логічними."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Popcorn_-_Studio_-_2011.jpg/960px-Popcorn_-_Studio_-_2011.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Popcorn_-_Studio_-_2011.jpg",
+            "w": 960,
+            "h": 639,
+            "caption": "Кукурудза для попкорну, який нібито рекламували прихованими кадрами.",
+            "author": "Bill Ebbesen",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         }
       ]
     },
@@ -2493,7 +2657,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Багато людей помічали, що кнопка не працює. Це підтверджує їхні підозри.",
             "Ідея «бутафорських» кнопок цікава і змушує задуматися про інші пристрої, які можуть не працювати."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Spalding_Building%2C_Portland%2C_Oregon_%282012%29_-_15.JPG/960px-Spalding_Building%2C_Portland%2C_Oregon_%282012%29_-_15.JPG",
+            "page": "https://commons.wikimedia.org/wiki/File:Spalding_Building,_Portland,_Oregon_(2012)_-_15.JPG",
+            "w": 960,
+            "h": 720,
+            "caption": "Ліфти в Spalding Building, Портленд.",
+            "author": "Another Believer",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "crosswalk-button",
@@ -2603,7 +2777,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Теорія частково правдива, і багато людей помічали, що кнопка нічого не змінює. Дослідження в Нью-Йорку підтвердили це.",
             "Кнопки-плацебо — цікавий приклад того, як міська інфраструктура може впливати на психологію."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Pelican_crossing%2C_Mytton_Oak_Road%2C_Shrewsbury%2C_August_2025.jpg/960px-Pelican_crossing%2C_Mytton_Oak_Road%2C_Shrewsbury%2C_August_2025.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Pelican_crossing,_Mytton_Oak_Road,_Shrewsbury,_August_2025.jpg",
+            "w": 960,
+            "h": 871,
+            "caption": "Пішохідний перехід із кнопкою, Шрусбері, Велика Британія.",
+            "author": "Tk420",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "office-thermostat",
@@ -2713,7 +2897,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Багато працівників помічали, що термостат нічого не змінює. Статті підтвердили, що фальшиві термостати існують.",
             "Теорія показує, як роботодавці можуть керувати сприйняттям працівників, і це викликає цікавість і обурення."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Lux_Products_TX9600TS_Thermostat.jpg/960px-Lux_Products_TX9600TS_Thermostat.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Lux_Products_TX9600TS_Thermostat.jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Кімнатний термостат.",
+            "author": "Dennis Murphy",
+            "license": "GFDL",
+            "licenseUrl": "https://www.gnu.org/copyleft/fdl.html"
+          }
         }
       ]
     }

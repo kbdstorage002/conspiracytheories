@@ -148,7 +148,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Тесла — ідеальний герой для теорії змови: геній, ексцентрик, бідний наприкінці життя, суперник Едісона та банкірів. Його життя саме по собі схоже на драму про те, як система знищує винахідника, що випередив свій час.",
             "Ідея «вільної енергії» також відповідає сучасним тривогам щодо енергетики та клімату. Віра в те, що рішення давно існує, але його ховають, перетворює складну технологічну проблему на просту моральну: злі корпорації проти добрих винахідників."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Tesla_Broadcast_Tower_1904.jpeg",
+            "page": "https://commons.wikimedia.org/wiki/File:Tesla_Broadcast_Tower_1904.jpeg",
+            "w": 472,
+            "h": 512,
+            "caption": "Вежа Ворденкліф, 1904 рік.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "water-car",
@@ -269,7 +278,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ідея дешевого палива з води надзвичайно приваблива, особливо коли ціни на бензин зростають. Вона також підтримує недовіру до нафтових компаній, які мають реальну історію зловживань.",
             "Демонстрації «водяних» авто часто виглядають переконливо для неспеціалістів. Електроліз справді виділяє горючий газ, і без розуміння енергетичного балансу важко помітити підступ."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Electrolyser_1884.png",
+            "page": "https://commons.wikimedia.org/wiki/File:Electrolyser_1884.png",
+            "w": 566,
+            "h": 650,
+            "caption": "Електролізер із патенту 1884 року.",
+            "author": "Henry M Paine",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "edison-tesla",
@@ -402,7 +420,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Історія Тесли трагічна: він помер у бідності, а Едісон — багатим і знаменитим. Ця несправедливість вимагає лиходія, і Едісон підходить на цю роль.",
             "Сучасна культура цінує «справжніх» винахідників більше, ніж бізнесменів. Тесла — символ чистої науки, а Едісон — комерції, тому симпатії на боці першого."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Thomas_Edison2.jpg/960px-Thomas_Edison2.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg",
+            "w": 960,
+            "h": 1229,
+            "caption": "Томас Едісон.",
+            "author": "Louis Bachrach",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "cold-fusion",
@@ -524,7 +551,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Холодний синтез обіцяв безмежну дешеву енергію. Коли таке обіцяне відкриття не підтверджується, легко повірити, що його знищили ті, кому воно загрожувало.",
             "Флейшман був шанованим електрохіміком, і його заяви мали вагу. Публічна суперечка, яку спостерігали журналісти, здавалася конфліктом між новаторами і консервативною наукою."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/EAST_Tokamak_plasma_image3.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:EAST_Tokamak_plasma_image3.jpg",
+            "w": 485,
+            "h": 569,
+            "caption": "Плазма в токамаку EAST — приклад «гарячого» синтезу.",
+            "author": "Xiang Gao, Yao Yang, Tao Zhang та ін.",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+          }
         },
         {
           "id": "carburetor",
@@ -642,7 +679,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Легенда задовольняє бажання вірити, що прості рішення існують, але їх приховують. Вона пояснює, чому бензин дорогий, а машини не стають кращими так швидко, як хотілося б.",
             "Історії про сусіда чи родича, який нібито бачив таку машину, неможливо перевірити, тому вони живуть десятиліттями."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Holley_2280.jpg/960px-Holley_2280.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Holley_2280.jpg",
+            "w": 960,
+            "h": 931,
+            "caption": "Карбюратор Holley 2280.",
+            "author": "Scheinwerfermann",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "mileva",
@@ -772,7 +818,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Історія жінок у науці сповнена прикладів, коли їхні досягнення приписували чоловікам, наприклад Розалінд Франклін. Тому версія про Мілеву здається правдоподібною.",
             "Передача Нобелівської премії і слова «наша робота» в листах звучать як непрямі визнання. Для багатьох це достатній доказ."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Mileva_Maric.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Mileva_Maric.jpg",
+            "w": 900,
+            "h": 1024,
+            "caption": "Мілева Марич.",
+            "author": "автор невідомий",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "death-ray",
@@ -894,7 +949,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Тесла створив справді революційні винаходи, тож віра в те, що він міг створити й надзброю, природна. Його ексцентричні заяви в старості підтримували образ генія, який знав більше за інших.",
             "Вилучення паперів урядом здається підозрілим, хоча під час війни це була стандартна процедура для документів іноземних громадян."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Tesla_circa_1890.jpeg",
+            "page": "https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg",
+            "w": 940,
+            "h": 1260,
+            "caption": "Нікола Тесла, близько 1890 року.",
+            "author": "Napoleon Sarony",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -1028,7 +1092,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Сліди на небі видно всім, щодня, і вони справді бувають різними. Для людини без знань фізики атмосфери «таємне обприскування» — інтуїтивно зрозуміле пояснення, а «сублімація кристалів льоду за низької відносної вологості» — ні.",
             "Теорія також виражає реальну тривогу: люди не контролюють того, що відбувається з повітрям, водою, їжею. Відкриті розмови про геоінженерію додають підозр: якщо науковці обговорюють, як змінювати атмосферу, чому б не вірити, що це вже роблять таємно?"
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Contrail.fourengined.arp.jpg/960px-Contrail.fourengined.arp.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Contrail.fourengined.arp.jpg",
+            "w": 960,
+            "h": 651,
+            "caption": "Конденсаційні сліди чотиридвигунного Airbus A340 над Лондоном.",
+            "author": "Adrian Pingstone (Arpingstone)",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "haarp",
@@ -1155,7 +1228,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "HAARP поєднує все, що підживлює теорії змови: військові гроші, незрозумілу назву, поле антен посеред глушини Аляски і роки мовчання. Для людини, яка не знає, що таке іоносфера, слова «нагрівання атмосфери» звучать як керування погодою.",
             "Крім того, катастрофи породжують потребу знайти винного. Природа — безлика, а «секретна станція» дає конкретного ворога. Після 2024 року ці страхи підхопили політики, і теорія перестала бути маргінальною — що вдарило по метеорологах, яким почали погрожувати."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/High_Frequency_Active_Auroral_Research_Program_site.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:High_Frequency_Active_Auroral_Research_Program_site.jpg",
+            "w": 400,
+            "h": 266,
+            "caption": "Антенне поле HAARP на Алясці.",
+            "author": "United States Federal Government",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "cloud-seeding",
@@ -1277,7 +1359,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Засівання хмар — реальна технологія, і уряди справді використовували її у війні. Тому віра в те, що вони таємно керують погодою, має підґрунтя.",
             "Коли трапляється стихійне лихо, люди шукають відповідального. Ідея, що хтось керує погодою, дає винуватця замість безособової природи."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/UAE_Flood_April_2024.jpg/960px-UAE_Flood_April_2024.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:UAE_Flood_April_2024.jpg",
+            "w": 960,
+            "h": 476,
+            "caption": "Затоплена дорога в ОАЕ, квітень 2024 року.",
+            "author": "CherryPie94",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          }
         },
         {
           "id": "climate-hoax",
@@ -1416,7 +1508,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Зміна клімату вимагає дорогих змін в економіці і способі життя. Для багатьох людей простіше повірити, що проблема вигадана, ніж прийняти незручні наслідки.",
             "Тема стала політичною, і позиція щодо клімату часто визначається партійною належністю, а не науковими даними. Кампанії сумнівів десятиліттями підтримували цю поляризацію."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/McCarty_Glacier.jpg/960px-McCarty_Glacier.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:McCarty_Glacier.jpg",
+            "w": 960,
+            "h": 679,
+            "caption": "Льодовик Маккарті на Алясці: порівняння знімків різних років.",
+            "author": "Ulysses Sherman Grant, Bruce F. Molnia / USGS",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "ozone-hoax",
@@ -1546,7 +1647,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Теорія поєднує недовіру до великих корпорацій з недовірою до глобальних екологічних угод. Аргумент «хтось на цьому заробив» звучить переконливо, навіть якщо не пояснює науки.",
             "Озонову діру неможливо побачити чи відчути безпосередньо. Через це вона здається абстрактною, а наукові докази доступні лише спеціалістам."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Ozone_Hole_2024_Update.webp/960px-Ozone_Hole_2024_Update.webp",
+            "page": "https://commons.wikimedia.org/wiki/File:Ozone_Hole_2024_Update.webp",
+            "w": 960,
+            "h": 987,
+            "caption": "Озонова діра над Антарктидою, 2024 рік. Візуалізація NASA.",
+            "author": "NASA",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -1680,7 +1790,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Нові технології завжди лякають, бо їх не видно і не відчутно. Радіохвилі проходять крізь стіни і наше тіло, і це створює відчуття вразливості. Коли технологія впроваджується швидко, без пояснень, страх лише посилюється.",
             "Пандемія створила ідеальні умови для поширення теорії: ізоляція, невизначеність, багато часу в соцмережах. 5G з'явився саме тоді, коли люди шукали пояснення загрози, — і став зручним «видимим» ворогом."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Anti_5g_conspiracy_sticker_luxembourg.jpg/960px-Anti_5g_conspiracy_sticker_luxembourg.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Anti_5g_conspiracy_sticker_luxembourg.jpg",
+            "w": 960,
+            "h": 720,
+            "caption": "Наліпка проти 5G у Люксембурзі.",
+            "author": "Amin",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "phone-listening",
@@ -1806,7 +1926,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Майже кожен мав досвід, коли реклама здавалася надто точною. Особистий досвід переконує сильніше за дослідження.",
             "Технологічні компанії справді збирають величезні обсяги даних і не завжди чесні щодо цього. Скандали, як Cambridge Analytica, підтвердили, що недовіра має підстави."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Wikipedia_homepage_on_a_large_Android_phone%2C_2015-04-16.jpg/960px-Wikipedia_homepage_on_a_large_Android_phone%2C_2015-04-16.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Смартфон у руці.",
+            "author": "Sage Ross",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "tiktok-spy",
@@ -1932,7 +2062,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Китайський уряд відомий масовим стеженням за власними громадянами, і закони зобов'язують компанії співпрацювати з ним. Тому побоювання щодо китайської платформи, якою користуються сотні мільйонів людей за кордоном, мають логічні підстави.",
             "Справа журналістів показала, що доступ до даних справді використовували неналежно. Один підтверджений випадок робить ширші підозри правдоподібними."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/ByteDance_1733_Commercial_Space_%2820240731145554%29.jpg/960px-ByteDance_1733_Commercial_Space_%2820240731145554%29.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:ByteDance_1733_Commercial_Space_(20240731145554).jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Офіс ByteDance, власника TikTok, у Пекіні.",
+            "author": "N509FZ",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
         },
         {
           "id": "wifi-harm",
@@ -2050,7 +2190,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Радіохвилі невидимі і всюди. Слово «випромінювання» асоціюється з атомними бомбами і Чорнобилем, хоча фізично це зовсім різні явища.",
             "Люди, які страждають від симптомів, шукають пояснення. Ідея, що причина в Wi-Fi, дає зрозумілу відповідь і план дій, навіть якщо вона не підтверджується."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/D-Link_DI-524.jpg/960px-D-Link_DI-524.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:D-Link_DI-524.jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Wi-Fi роутер.",
+            "author": "Weihao Chiu @ Chinese Wikipedia",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
         },
         {
           "id": "darpa-lifelog",
@@ -2172,7 +2322,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Збіг дат вражає, а описи LifeLog справді схожі на те, що робить Facebook. Для багатьох це виглядає як доказ.",
             "Скандали з даними, від PRISM до Cambridge Analytica, показали, що Facebook пов'язаний зі стеженням. Теорія про DARPA пропонує просте пояснення цього зв'язку."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Total_Information_Awareness_--_system_diagram.gif",
+            "page": "https://commons.wikimedia.org/wiki/File:Total_Information_Awareness_--_system_diagram.gif",
+            "w": 576,
+            "h": 360,
+            "caption": "Схема програми Total Information Awareness, розробленої в DARPA.",
+            "author": "Information Awareness Office",
+            "license": "суспільне надбання"
+          }
         }
       ]
     },
@@ -2309,7 +2468,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Сучасні чат-боти розмовляють настільки природно, що багато користувачів відчувають з ними емоційний зв'язок. Особистий досвід переконує сильніше, ніж аргументи експертів.",
             "Технологічні компанії справді не розкривають усіх деталей своїх систем. Ця закритість дає простір для підозр, що вони приховують щось важливе."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Weizenbaum_1982.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Weizenbaum_1982.jpg",
+            "w": 692,
+            "h": 1017,
+            "caption": "Джозеф Вейценбаум, автор чат-бота ELIZA, 1982 рік.",
+            "author": "Rochester Institute of Technology",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "y2k",
@@ -2435,7 +2603,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Медіа наприкінці 1990-х поширювали апокаліптичні прогнози про падіння літаків і крах цивілізації. Коли цього не сталося, люди відчули себе обдуреними.",
             "Компанії справді заробили на консалтингу щодо Y2K. Це створює враження, що паніку роздули заради грошей."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Bug_de_l%27an_2000.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Bug_de_l%27an_2000.jpg",
+            "w": 640,
+            "h": 480,
+            "caption": "Табло показує січень 1900 року замість січня 2000-го.",
+            "author": "Bug de l'an 2000",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "time-traveler-photo",
@@ -2553,7 +2731,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Ідея подорожей у часі захоплює, а фото дає нібито реальний доказ. Візуальні «докази» переконують сильніше за текст.",
             "Мало хто знає моду 1940-х в деталях. Тому окуляри чи светр, схожі на сучасні, здаються неможливими для того часу."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Folding_camera_unfolded_jpg.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Folding_camera_unfolded_jpg.jpg",
+            "w": 291,
+            "h": 392,
+            "caption": "Складана камера: портативні фотоапарати були й у 1940-х.",
+            "author": "Ericd",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
         },
         {
           "id": "john-titor",
@@ -2675,7 +2863,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Тайтор говорив упевнено і давав технічні деталі, які здавалися правдоподібними. Інтернет-спільнота початку 2000-х була менш досвідченою в розпізнаванні розіграшів.",
             "Його історія — гарна наукова фантастика, і багато людей хотіли в неї вірити. Теорія множинних світів дозволяла пояснити будь-яку невідповідність."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/IBM_5100_-_MfK_Bern.jpg/960px-IBM_5100_-_MfK_Bern.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:IBM_5100_-_MfK_Bern.jpg",
+            "w": 960,
+            "h": 703,
+            "caption": "Комп'ютер IBM 5100.",
+            "author": "Sandstein",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "lhc-doom",
@@ -2801,7 +2999,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Фізика частинок складна і незрозуміла більшості людей. Словосполучення «чорна діра» звучить загрозливо, а пояснення науковців здаються абстрактними.",
             "Страх перед наукою, що «грає в Бога», має давні корені в культурі, від Франкенштейна до атомної бомби. Колайдер став новим символом цього страху."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/CMS_Higgs-event.jpg/960px-CMS_Higgs-event.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg",
+            "w": 960,
+            "h": 885,
+            "caption": "Змодельована подія з бозоном Гіггса в детекторі CMS.",
+            "author": "Lucas Taylor / CERN",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         }
       ]
     },
@@ -2941,7 +3149,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Картель «Фебус» — доведений факт, і він підтверджує загальні підозри щодо запланованого зносу. Коли одна змова документально доведена, люди схильні вірити, що інші теж існують.",
             "Сучасні товари справді часто складно ремонтувати, а виробники заробляють на заміні. Історія «Фебуса» дає цій недовірі історичне підґрунтя."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Livermore_Centennial_Light_Bulb.jpg/960px-Livermore_Centennial_Light_Bulb.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Livermore_Centennial_Light_Bulb.jpg",
+            "w": 960,
+            "h": 1440,
+            "caption": "«Столітня лампа» в пожежній частині Лівермора, Каліфорнія.",
+            "author": "LPS.1",
+            "license": "CC0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+          }
         },
         {
           "id": "apple-throttling",
@@ -3066,7 +3284,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Підозра підтвердилася: компанія справді сповільнювала телефони і не повідомляла про це. Це надає вагу й іншим підозрам щодо запланованого зносу.",
             "Те, що Apple заробляє на продажі нових телефонів, створює очевидний мотив. Навіть якщо технічна причина була реальною, побічний ефект збігся з комерційним інтересом."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Li_ion_laptop_battery.jpg/960px-Li_ion_laptop_battery.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Li_ion_laptop_battery.jpg",
+            "w": 960,
+            "h": 585,
+            "caption": "Літій-іонний акумулятор ноутбука.",
+            "author": "Kristoferb",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+          }
         },
         {
           "id": "printer-chips",
@@ -3191,7 +3419,16 @@ window.CATALOG.push({
           "whyBelieve": [
             "Багато людей мали досвід, коли принтер відмовлявся друкувати через «порожній» картридж або чужий чип. Особистий досвід підтверджують судові рішення і штрафи.",
             "Висока ціна чорнила порівняно з собівартістю робить мотив виробників очевидним. Це один з випадків, коли підозри здебільшого підтверджуються."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Ink-jet_printer_inside-cartridges.jpg/960px-Ink-jet_printer_inside-cartridges.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Ink-jet_printer_inside-cartridges.jpg",
+            "w": 960,
+            "h": 851,
+            "caption": "Картриджі всередині струменевого принтера.",
+            "author": "Julo",
+            "license": "суспільне надбання"
+          }
         },
         {
           "id": "ev1",
@@ -3324,7 +3561,17 @@ window.CATALOG.push({
           "whyBelieve": [
             "Знищення машин, які любили власники, виглядає безглуздо з погляду бізнесу. Якщо компанія знищує продукт, а не продає його, здається, що вона щось приховує.",
             "Автовиробники і нафтові компанії справді лобіювали проти екологічних норм. Ці реальні факти роблять теорію змови переконливою."
-          ]
+          ],
+          "photo": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/EV1A014_%281%29_cropped.jpg/960px-EV1A014_%281%29_cropped.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:EV1A014_(1)_cropped.jpg",
+            "w": 960,
+            "h": 640,
+            "caption": "Електромобіль General Motors EV1.",
+            "author": "RightBrainPhotography (Rick Rowen), Mariordo",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+          }
         }
       ]
     }
