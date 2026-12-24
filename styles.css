@@ -278,6 +278,11 @@ body:has(.detail) h1 { font-size: clamp(40px, 6.8vw, 92px); }
 .vpanel .s { width: 92px; margin-top: auto; background: var(--on); }
 .verdict-box p { margin: 0; padding: 24px 26px; align-self: center; font-size: 18px; line-height: 1.55; }
 
+.photo { margin: 72px 0 0; }
+.photo img { display: block; width: auto; max-width: 100%; height: auto; max-height: 640px; border-radius: 6px; background: #fff; }
+.photo figcaption { margin-top: 12px; font-size: 16px; line-height: 1.45; text-wrap: pretty; }
+.photo figcaption span { display: block; color: var(--muted); font-size: 15px; overflow-wrap: anywhere; }
+
 .sec { margin-top: 96px; }
 .sec h2 { margin: 0 0 28px; font-size: clamp(36px, 4.4vw, 54px); line-height: 1; letter-spacing: -.03em; }
 .prose p, .origin p { margin: 0 0 18px; font-size: 18.5px; line-height: 1.65; text-wrap: pretty; }
@@ -395,6 +400,8 @@ html.search-open { overflow: hidden; }
   .vpanel .s { position: absolute; right: 18px; top: 18px; width: 60px; }
   .vlabel { font-size: 40px; padding-right: 70px; }
   .verdict-box p { padding: 18px; font-size: 17px; }
+  .photo { margin-top: 48px; }
+  .photo img { max-height: 70vh; }
   .sec { margin-top: 72px; }
   .claim { grid-template-columns: 1fr; }
   .claim small { margin-bottom: 8px; }

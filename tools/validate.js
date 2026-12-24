@@ -33,6 +33,11 @@ for (const cat of CATALOG) {
       if (!VERDICTS[t.verdict]) errors.push(`${where}: невідомий вердикт "${t.verdict}"`);
       if (!t.short) errors.push(`${where}: немає short`);
       if (!t.facts || !t.facts.length) errors.push(`${where}: немає facts`);
+      if (t.photo) {
+        const p = t.photo;
+        for (const k of ["src", "page", "w", "h", "caption", "author", "license"]) if (!p[k]) errors.push(`${where}: photo без ${k}`);
+        if (!/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\//.test(p.src || "")) errors.push(`${where}: photo.src не з Вікісховища`);
+      }
       const isFull = t.essence && t.origin && t.claims && t.verdictNote && t.sources;
       if (isFull) full++;
       else if (t.essence || t.claims) warns.push(`${where}: розширена сторінка неповна`);

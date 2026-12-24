@@ -246,6 +246,19 @@
       };
     }
 
+    // Фото з Вікісховища: пряме посилання на upload.wikimedia.org, під ним — автор і ліцензія (цього вимагають CC)
+    // Якщо файл зник із Вікісховища, onerror прибирає весь блок
+    const photo = (p) => {
+      if (!p) return "";
+      const by = [p.author, p.license].filter(Boolean).map(esc);
+      if (p.licenseUrl && p.license) by[by.length - 1] = `<a href="${esc(p.licenseUrl)}" target="_blank" rel="noopener">${esc(p.license)}</a>`;
+      return `
+        <figure class="photo">
+          <img src="${esc(p.src)}" width="${p.w}" height="${p.h}" alt="${esc(p.caption)}" decoding="async" onerror="this.parentNode.remove()">
+          <figcaption>${esc(p.caption)} <span>Фото: ${by.join(", ")}, <a href="${esc(p.page)}" target="_blank" rel="noopener">Вікісховище</a></span></figcaption>
+        </figure>`;
+    };
+
     function theory(cat, sub, t, href) {
       const v = VERDICTS[t.verdict];
       const d = t; // розширені поля живуть прямо в теорії
@@ -282,6 +295,8 @@
           </div>
           ${d.verdictNote ? `<p>${esc(d.verdictNote)}</p>` : ""}
         </div>
+
+        ${photo(d.photo)}
 
         ${d.essence ? section("Суть", `<div class="prose">${d.essence.map((p) => `<p>${esc(p)}</p>`).join("")}</div>`, "essence") : ""}
 

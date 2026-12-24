@@ -100,7 +100,7 @@ const itemList = (url, items) => ({
 const uniq = (arr) => [...new Map(arr.filter(Boolean).map((k) => [k.toLowerCase(), k])).values()];
 // Усі слова тексту теорії (без службових полів) — для wordCount
 const words = (v, key) => {
-  if (["id", "verdict", "related", "sources"].includes(key)) return 0;
+  if (["id", "verdict", "related", "sources", "photo"].includes(key)) return 0;
   if (typeof v === "string") return v.split(/\s+/).filter(Boolean).length;
   if (Array.isArray(v)) return v.reduce((a, x) => a + words(x), 0);
   if (v && typeof v === "object") return Object.entries(v).reduce((a, [k, x]) => a + words(x, k), 0);
